@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
@@ -542,6 +541,7 @@ namespace DesktopHeart.Rebuild
                 return;
             }
 
+            _lastExpression = id;
             _lastShapeNote = "unmapped (skipped)";
             if (_skippedExpressions.Add(id))
                 Debug.Log("[AIGameBootstrap] EXPRESSION " + id + " has no matching blendShape/trigger; skipped");

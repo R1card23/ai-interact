@@ -213,6 +213,9 @@ namespace DesktopHeart.Rebuild
             {
                 var boot = go.AddComponent<AIGameBootstrap>();
                 check(boot.AiMode, "AiMode defaults to true");
+                // The exported character only exposes a couple of blend shapes, so give the
+                // self-test the canonical expression catalog to exercise the rule tier.
+                boot.Engine.SetAvailableExpressions(new[] { "Normal", "Shy", "Angry", "Aroused", "Happy", "Tired" });
                 check(boot.Policy.BlockNative, "TakeoverPolicy blocks native while AI mode is on");
 
                 string lineHead = boot.SimulateTouch("Head", "Stroke", 1.5, 300.0, 8);
