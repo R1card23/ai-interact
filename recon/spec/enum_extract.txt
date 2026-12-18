@@ -1,0 +1,70 @@
+== MiniActionKind ==
+public enum MiniActionKind // TypeDefIndex: 1432
+{
+	// Fields
+	public int value__; // 0x0
+	public const MiniActionKind BreastPressToScreen = 0;
+	public const MiniActionKind ButtPressToScreen = 1;
+	public const MiniActionKind CrotchPressToScreen = 2;
+	public const MiniActionKind KissToScreen = 3;
+	public const MiniActionKind CrotchMasturbationShow = 4;
+	public const MiniActionKind FellatioMime = 5;
+	public const MiniActionKind AnalMasturbationShow = 6;
+	public const MiniActionKind EnemaSplash = 7;
+	public const MiniActionKind HolyWaterSplash = 8;
+	public const MiniActionKind BreastPressToFace = 9;
+	public const MiniActionKind CrotchPressToFace = 10;
+	public const MiniActionKind ButtPressToFace = 11;
+}
+== ContentEntitlementSource ==
+public enum ContentEntitlementSource // TypeDefIndex: 1197
+{
+	// Fields
+	public int value__; // 0x0
+	public const ContentEntitlementSource AllOwned = 0;
+	public const ContentEntitlementSource BaseGameOnly = 1;
+	public const ContentEntitlementSource Local = 2;
+}
+== GazeMode ==
+public enum GazeMode // TypeDefIndex: 2278
+{
+	// Fields
+	public int value__; // 0x0
+	public const GazeMode None = 0;
+	public const GazeMode Camera = 1;
+	public const GazeMode Cursor = 2;
+}
+== AudioLipSyncMode ==
+public enum AudioLipSyncMode // TypeDefIndex: 752
+{
+	// Fields
+	public int value__; // 0x0
+	public const AudioLipSyncMode Chat = 0;
+	public const AudioLipSyncMode YouTube = 1;
+	public const AudioLipSyncMode Music = 2;
+	public const AudioLipSyncMode Game = 3;
+	public const AudioLipSyncMode HVoice = 4;
+	public const AudioLipSyncMode Microphone = 5;
+}
+== PhotoShotSize ==
+public enum PhotoShotSize // TypeDefIndex: 1185
+{
+	// Fields
+	public int value__; // 0x0
+	public const PhotoShotSize FullBody = 0;
+	public const PhotoShotSize UpperBody = 1;
+	public const PhotoShotSize BustUp = 2;
+	public const PhotoShotSize Face = 3;
+	public const PhotoShotSize Crotch = 4;
+	public const PhotoShotSize Chest = 5;
+	public const PhotoShotSize Butt = 6;
+}
+== AvatarPoseGame ==
+public enum AvatarPoseGame.Kind // TypeDefIndex: 879
+{
+	// Fields
+	public int value__; // 0x0
+	public const AvatarPoseGame.Kind None = 0;
+	public const AvatarPoseGame.Kind Stretch = 1;
+	public const AvatarPoseGame.Kind Dance = 2;
+}
