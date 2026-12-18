@@ -1,0 +1,41 @@
+# --- secrets / local config ---
+**/config.json
+!**/config.example.json
+state_store.json
+state_store.json.tmp
+*.userbak*
+ai_said.log
+sidecar.log
+manual_err.txt
+manual_out.txt
+*.err
+# --- user data / screenshots ---
+save_backup/
+*.png
+# --- build outputs ---
+bin/
+obj/
+**/bin/
+**/obj/
+# --- logs / caches ---
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+# --- binaries & archives ---
+*.zip
+*.7z
+*.exe
+*.dll
+*.so
+*.nupkg
+# --- large local reconstruction artifacts (kept on H: drive, not in git) ---
+recon/export/
+recon/engines/
+recon/UnityProject/
+recon/decompiled/cpp2il_*/
+recon/decompiled/il2cppdumper/
+recon/tools/AssetRipper*/
+recon/tools/*.zip
+recon/tools/*.json
+*.tgz

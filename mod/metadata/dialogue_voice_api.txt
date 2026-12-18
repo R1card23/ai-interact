@@ -1,0 +1,194 @@
+
+===== CompanionVoiceLine (T792) f=3 m=9 =====
+FIELDS: MenuVoicePrioritySeconds, cachedPresentation, lastMenuVoiceAt
+  ResetStatics() -> void rva=0x40ed70
+  Pick(System.Collections.Generic.IReadOnlyList<string> lines, string avoid) -> string rva=0x40ec20
+  SayOneOf(System.Collections.Generic.IReadOnlyList<string> lines, string avoid, DesktopCompanionMvp.VoiceCategory category, float volumeMultiplier, DesktopCompanionMvp.CharacterReactionAudioController audio, DesktopCompanionMvp.DesktopCompanionPresentationController presentation) -> string rva=0x40ef10
+  Say(string japanese, DesktopCompanionMvp.VoiceCategory category, float volumeMultiplier, DesktopCompanionMvp.CharacterReactionAudioController audio, DesktopCompanionMvp.DesktopCompanionPresentationController presentation, UnityEngine.AudioClip fallbackVoice) -> DesktopCompanionMvp.VoiceResult rva=0x40f470
+  SayShown(string japanese, string shown, DesktopCompanionMvp.VoiceCategory category, float volumeMultiplier, DesktopCompanionMvp.CharacterReactionAudioController audio, DesktopCompanionMvp.DesktopCompanionPresentationController presentation, UnityEngine.AudioClip fallbackVoice) -> DesktopCompanionMvp.VoiceResult rva=0x40f130
+  MarkMenuVoice() -> void rva=0x40eba0
+  IsMenuVoiceRecent() -> bool rva=0x40eb20
+  ResolvePresentation() -> DesktopCompanionMvp.DesktopCompanionPresentationController rva=0x40edf0
+  .cctor() -> void rva=0x40f540
+
+===== VoiceArbiter (T855) f=3 m=7 =====
+FIELDS: NoticeQueueSeconds, IntimateClimaxSubPriority, IntimateLineSubPriority
+  IntimateCategoryFor(int subPriority) -> DesktopCompanionMvp.VoiceCategory rva=0x43fa20
+  IsAdultScene(DesktopCompanionMvp.VoiceCategory category) -> bool rva=0x43fa40
+  Decide(DesktopCompanionMvp.VoiceChannelState& state, DesktopCompanionMvp.VoiceRequest& request) -> DesktopCompanionMvp.VoiceDecision rva=0x43f950
+  QueueSecondsFor(DesktopCompanionMvp.VoiceRequest& request) -> float rva=0x43fa60
+  ShowsBubble(DesktopCompanionMvp.VoiceResult result) -> bool rva=0x43faa0
+  ShowsBubble(DesktopCompanionMvp.VoiceDecision decision) -> bool rva=0x43fa90
+  ToResult(DesktopCompanionMvp.VoiceDecision decision) -> DesktopCompanionMvp.VoiceResult rva=0x43fab0
+
+===== VoiceResult (T858) f=5 m=0 =====
+FIELDS: value__, Played, Queued, Dropped, Blocked
+
+===== VoiceDecision (T859) f=5 m=0 =====
+FIELDS: value__, Play, Drop, Queue, Blocked
+
+===== VoiceRequest (T860) f=13 m=2 =====
+FIELDS: Clip, Category, SubPriority, InterruptCurrent, Interruptible, VolumeMultiplier, Pitch, RandomPitchRange, DelaySeconds, QueueSeconds, Owner, OnStart, WaitForSpokenLine
+  .ctor(UnityEngine.AudioClip clip, DesktopCompanionMvp.VoiceCategory category, float volumeMultiplier, int subPriority, bool interruptCurrent, bool interruptible, float pitch, float randomPitchRange, float delaySeconds, float queueSeconds, UnityEngine.Object owner, System.Action onStart, bool waitForSpokenLine) -> void rva=0x43fbe0
+  Intimate(UnityEngine.AudioClip clip, int subPriority, bool interruptCurrent, bool interruptible, float queueSeconds, UnityEngine.Object owner, System.Action onStart, bool waitForSpokenLine) -> DesktopCompanionMvp.VoiceRequest rva=0x43fb10
+
+===== VoiceChannelState (T861) f=6 m=1 =====
+FIELDS: IsPlaying, Category, SubPriority, Interruptible, IsSpokenLine, Blocked
+  .ctor(bool isPlaying, DesktopCompanionMvp.VoiceCategory category, int subPriority, bool interruptible, bool isSpokenLine, bool blocked) -> void rva=0x43fae0
+
+===== VoiceText (T863) f=1 m=3 =====
+FIELDS: japaneseByShown
+  Baked(string japanese) -> string rva=0x43fca0
+  Remember(string shown, string japanese) -> void rva=0x43fe20
+  FindJapanese(string shown) -> string rva=0x43fce0
+
+===== CharacterReactionController (T1017) f=356 m=480 =====
+FIELDS: AmaeModeGateName, AmaeRewardReason, amaeRewardPoints, amaeFirstTimeMultiplier, amaeIdleTimeoutSeconds, amaeFinaleSeconds, amaePhase, amaeKind, amaeStepIndex, amaeDeadline, amaeRoutine, amaeOnEnded, amaeInBeatCallback, amaeModeSubscribed, lastAmaeKindId, amaeGateProbe, amaePresentation, amaeActivity, <LastAmaeModeResult>k__BackingField, <LastAmaeRewardPoints>k__BackingField, AmaeModeEnded, sessionWeakSpot, sessionWeakSpotDiscovered, lastClickSpotKey, sameSpotStreak, lastClickSpotChanged, <LastClickWeak>k__BackingField, <LastClickNearNextStage>k__BackingField, <LastClickFirstWeak>k__BackingField, <LastClickSpotScale>k__BackingField, <LastClickFlinchScale>k__BackingField, clickComboLastAt, clickComboCount, criticalExtraChance, criticalForceNext, flinchIgnorePending, gateFreeStageScratch, <LastClickCritical>k__BackingField, <LastClickIgnoredFlinch>k__BackingField, <LastClickAfterIgnore>k__BackingField, <LastGateFreeReplyPlayed>k__BackingField, <LastGateFreeReplySummary>k__BackingField, <LastClickShakeBoostRequested>k__BackingField, <ClickCriticalCount>k__BackingField, <ClickFlinchIgnoreCount>k__BackingField, gateFreeDataScratch, lastDecayCueAt, seenDecayRunCount, decayComebackOpen, generatedDecayCueSound, <DecayCueCount>k__BackingField, <LastDecayCueDecision>k__BackingField, <LastDecayCueVoice>k__BackingField, <DecayComebackCount>k__BackingField, <LastDecayComebackPoints>k__BackingField, ClickShakeDefaultSqueezeForce, ClickShakeDefaultSqueezeFrequency, ClickShakeDefaultMaximumFor
+  get_IsAmaeModeEdition() -> bool rva=0x342c10
+  get_AmaePhase() -> DesktopCompanionMvp.AmaeModePhase rva=0x371cc0
+  get_IsAmaeModeActive() -> bool rva=0x598540
+  get_CurrentAmaeKind() -> DesktopCompanionMvp.AmaeModeKind rva=0x36d220
+  get_AmaeStepIndex() -> int rva=0x39e950
+  get_LastAmaeModeResult() -> string rva=0x45cb80
+  set_LastAmaeModeResult(string value) -> void rva=0x3ea660
+  get_LastAmaeRewardPoints() -> int rva=0x5785e0
+  set_LastAmaeRewardPoints(int value) -> void rva=0x5b28f0
+  add_AmaeModeEnded(System.Action<DesktopCompanionMvp.AmaeModeKind, DesktopCompanionMvp.AmaeModeEndReason, int> value) -> void rva=0x5b1580
+  remove_AmaeModeEnded(System.Action<DesktopCompanionMvp.AmaeModeKind, DesktopCompanionMvp.AmaeModeEndReason, int> value) -> void rva=0x5b2440
+  TryStartAmaeMode(System.Action<DesktopCompanionMvp.AmaeModeEndReason> onEnded, string kindId) -> bool rva=0x5af340
+  CancelAmaeMode() -> void rva=0x594110
+  IsAmaeModeBusy() -> bool rva=0x598540
+  TryHoldAmaeClick(DesktopCompanionMvp.CharacterTouchEvent touchEvent) -> bool rva=0x5ac7e0
+  PlayAmaeBeat(DesktopCompanionMvp.AmaeModeBeat beat) -> void rva=0x59e740
+  AmaeWatchRoutine() -> System.Collections.IEnumerator rva=0x58f200
+  CompleteAmaeMode() -> void rva=0x5951e0
+  EndAmaeMode(DesktopCompanionMvp.AmaeModeEndReason reason, int rewardedPoints) -> void rva=0x595d00
+  HandleAmaeModeChanged(DesktopCompanionMvp.DesktopCompanionFeatureMode previous, DesktopCompanionMvp.DesktopCompanionFeatureMode current) -> void rva=0x597140
+  ResetClickWeakSpotStatics() -> void rva=0x5a3920
+  get_SessionWeakSpot() -> DesktopCompanionMvp.CharacterClickTouchProfile+WeakSpot rva=0x5b22e0
+  get_SessionWeakSpotDiscovered() -> bool rva=0x5b2290
+  get_LastClickWeak() -> bool rva=0x5b2030
+  set_LastClickWeak(bool value) -> void rva=0x5b2a20
+  get_LastClickNearNextStage() -> bool rva=0x5b1f90
+  set_LastClickNearNextStage(bool value) -> void rva=0x5b29a0
+  get_LastClickFirstWeak() -> bool rva=0x5b1f40
+  set_LastClickFirstWeak(bool value) -> void rva=0x5b2940
+  get_LastClickSpotScale() -> float rva=0x470b30
+  set_LastClickSpotScale(float value) -> void rva=0x5b29d0
+  get_LastClickFlinchScale() -> float rva=0x58a890
+  set_LastClickFlinchScale(float value) -> void rva=0x5b2950
+  get_LastClickSameSpotStreak() -> int rva=0x5b1fa0
+  SetSessionWeakSpotForProbe(DesktopCompanionMvp.CharacterClickTouchProfile+WeakSpot spot) -> void rva=0x5a6bc0
+  SetClickTrainingBranchPhaseForProbe(DesktopCompanionMvp.ClickTrainingBranchPhase phase) -> void rva=0x5a6bb0
+  EnsureSessionWeakSpot(DesktopCompanionMvp.CharacterClickTouchProfile profile) -> DesktopCompanionMvp.CharacterClickTouchProfile+WeakSpot rva=0x5965c0
+  UpdateSameSpot(DesktopCompanionMvp.CharacterTouchEvent touchEvent, DesktopCompanionMvp.CharacterClickTouchProfile+WeakSpot spot, DesktopCompanionMvp.CharacterClickTouchProfile profile) -> float rva=0x5afd40
+  get_ClickComboCount() -> int rva=0x5b1a30
+  get_LastClickCritical() -> bool rva=0x5b1f30
+  set_LastClickCritical(bool value) -> void rva=0x5b2930
+  get_LastClickIgnoredFlinch() -> bool rva=0x5b1f50
+  set_LastClickIgnoredFlinch(bool value) -> void rva=0x5b2960
+  get_LastClickAfterIgnore() -> bool rva=0x5b1f20
+  set_LastClickAfterIgnore(bool value) -> void rva=0x5b2920
+  get_LastGateFreeReplyPlayed() -> bool rva=0x5b2090
+  set_LastGateFreeReplyPlayed(bool value) -> void rva=0x5b2aa0
+  get_LastGateFreeReplySummary() -> string rva=0x3b0f70
+  set_LastGateFreeReplySummary(string value) -> void rva=0x3b14e0
+  get_LastClickShakeBoostRequested() -> float rva=0x58a880
+  set_LastClickShakeBoostRequested(float value) -> void rva=0x5b29b0
+  get_ClickCriticalCount() -> int rva=0x5b1a40
+  set_ClickCriticalCount(int value) -> void rva=0x5b2840
+  get_ClickFlinchIgnoreCount() -> int rva=0x5b1a50
+  set_ClickFlinchIgnoreCount(int value) -> void rva=0x5b2850
+  ForceNextClickCritical() -> void rva=0x596fd0
+  CancelForcedNextClickCritical() -> void rva=0x5941d0
+  get_IsNextClickCriticalForced() -> bool rva=0x3e94c0
+  GetClickCriticalChance(DesktopCompanionMvp.CharacterBodyPartType part) -> float rva=0x596fe0
+  RollClickCritical(DesktopCompanionMvp.CharacterTouchEvent touchEvent, float& shakeMultiplier) -> bool rva=0x5a64b0
+
+===== ConversationReactionSpeaker (T1278) f=6 m=14 =====
+FIELDS: HoldSeconds, lastSpokeAt, lastPriority, <LastReactionId>k__BackingField, <LastUsedReaction>k__BackingField, <SuppressedCount>k__BackingField
+  get_LastReactionId() -> string rva=0x6dedc0
+  set_LastReactionId(string value) -> void rva=0x6deeb0
+  get_LastUsedReaction() -> bool rva=0x6dee10
+  set_LastUsedReaction(bool value) -> void rva=0x6def20
+  get_SuppressedCount() -> int rva=0x6dee60
+  set_SuppressedCount(int value) -> void rva=0x6def80
+  ResetStatics() -> void rva=0x6de440
+  Say(string text, DesktopCompanionMvp.ConversationReactionPriority priority, DesktopCompanionMvp.ConversationReactionFilter& filter, DesktopCompanionMvp.DesktopCompanionPresentationController fallback, DesktopCompanionMvp.ConversationReactionParts parts, System.Nullable<DesktopCompanionMvp.VoiceCategory> category) -> bool rva=0x6de740
+  CategoryFor(DesktopCompanionMvp.ConversationReactionPriority priority) -> DesktopCompanionMvp.VoiceCategory rva=0x6de2f0
+  Say(string text, DesktopCompanionMvp.ConversationReactionPriority priority, DesktopCompanionMvp.ReactionEmotion emotion, DesktopCompanionMvp.DesktopCompanionPresentationController fallback, DesktopCompanionMvp.ConversationReactionParts parts, System.Nullable<DesktopCompanionMvp.VoiceCategory> category) -> bool rva=0x6de5b0
+  CanSpeak(DesktopCompanionMvp.ConversationReactionPriority priority) -> bool rva=0x6de240
+  Mark(DesktopCompanionMvp.ConversationReactionPriority priority) -> void rva=0x6de3c0
+  ClearHold() -> void rva=0x6de310
+  .cctor() -> void rva=0x6ded40
+
+===== DialogueView (T1286) f=60 m=34 =====
+FIELDS: conversationController, reactionController, characterAnchor, viewCamera, interactionController, contextMenu, uiTheme, activityTracker, saveManager, closeReplyOnOutsideClick, footOffsetPixels, followSmoothing, bubbleWidth, avoidCharacterBody, bodyGapPixels, charactersPerSecond, FootAnchorName, LockedChoiceFallbackPrefix, footAnchor, smoothedGuiPosition, positionInitialized, typingStartTime, typingCharactersPerSecond, typingText, typingCompleted, bubbleRect, textStyle, choiceStyle, subscribed, measuredContent, measuredText, measuredWidth, measuredFontSize, measuredHeight, smoothingAdvancedFrame, placedSize, placedScreen, placedFootPosition, placedFootScale, placedForCloseUp, placedPalette, placedPreview, placedPaletteDockedBottom, placedUserPlaced, placedUserOffset, latchedTrainingBodyBottomGui, TrainingBodyBottomRiseGuiPixels, TrainingBodyBottomDropGuiPixels, TrainingBodyBottomGapPixels, BubbleDragStartPixels, UserPlacedVisibleMargin, bubblePressed, bubbleDragMoved, suppressBubbleClick, bubblePressScreen, bubbleGrabGui, closeUpManualHold, bottomPlacer, modeControllerForGuard, userPlacedKeeper
+  get_DialogScale() -> float rva=0x6e3c40
+  get_ContentScale() -> float rva=0x6e3bf0
+  SetTheme(DesktopCompanionMvp.DesktopCompanionUITheme theme) -> void rva=0x6e2800
+  Configure(DesktopCompanionMvp.ConversationController conversation, DesktopCompanionMvp.CharacterReactionController reactions, UnityEngine.Transform anchor, UnityEngine.Camera cameraToUse, DesktopCompanionMvp.CharacterInteractionController interaction, DesktopCompanionMvp.CharacterContextMenu menu) -> void rva=0x6dfd90
+  Start() -> void rva=0x6e2850
+  get_IsWaitingForOutsideClose() -> bool rva=0x6e3c90
+  CloseIfWaitingForOutsideClose() -> void rva=0x6df770
+  OnEnable() -> void rva=0x6e12b0
+  OnDisable() -> void rva=0x6e1240
+  Subscribe() -> void rva=0x6e2b40
+  Unsubscribe() -> void rva=0x6e2fe0
+  IsPointerOverUi(UnityEngine.Vector2 screenPosition) -> bool rva=0x6e0c50
+  HandleStateChanged(DesktopCompanionMvp.DialogueState next) -> void rva=0x6e0b20
+  HandleCharacterClickUnhandled(DesktopCompanionMvp.CharacterTouchEvent touchEvent) -> void rva=0x6e08f0
+  HandleAdvanceClick() -> void rva=0x6e0300
+  CompleteTyping() -> void rva=0x6df810
+  Update() -> void rva=0x6e3a00
+  GetVisibleCharacterCount() -> int rva=0x6e0240
+  Awake() -> void rva=0x3fcd00
+  OnGUI() -> void rva=0x6e12c0
+  MeasureTextHeight(string text, float width) -> float rva=0x6e1030
+  UpdateBubblePosition(float width, float height) -> void rva=0x6e3140
+  ComputeTargetGuiPosition(float width, float height, UnityEngine.Vector2 logicalScreenSize) -> UnityEngine.Vector2 rva=0x6df850
+  ResolveSettings() -> DesktopCompanionMvp.DesktopCompanionUserSettingsData rva=0x6e2760
+  ResetUserPlacement() -> void rva=0x6e23d0
+  TryGetFootAxisGui(UnityEngine.Vector2& axisGui) -> bool rva=0x6e2e50
+  TryComputeUserPlacedGuiPosition(float width, float height, UnityEngine.Vector2 logicalScreen, UnityEngine.Vector2& position) -> bool rva=0x6e2cb0
+  HandleBubbleDrag() -> void rva=0x6e0360
+  EndBubbleDrag() -> void rva=0x6dfeb0
+  CancelBubbleDrag() -> void rva=0x6df710
+  LatchTrainingBodyBottom(bool closeUp, bool forceRelatch) -> bool rva=0x6e0d90
+  ResolveFootAnchor() -> UnityEngine.Transform rva=0x6e2540
+  EnsureStyles() -> void rva=0x6e0010
+  .ctor() -> void rva=0x6e3ac0
+
+===== ReactionMonologueController (T1295) f=39 m=31 =====
+FIELDS: monologueEnabled, intervalSecondsMin, intervalSecondsMax, minimumIdleSeconds, weightDelight, weightAccept, weightCheer, weightConfess, presentationController, modeController, placementMode, inputActivity, audioController, affectionLevel, lotteryWeight, nextAt, referencesResolved, weights, <LastLine>k__BackingField, <LastId>k__BackingField, lotteryLine, recordedLineChance, RecordedMonologueLines, RecordedCallLines, RecordedSexyCallLines, RecordedColdLines, RecordedColdCallLines, RecordedHotLines, recordedLineBuffer, stageLineChance, stageMiddleLevel, stageHighLevel, StageLines, voiceOnlyChance, voiceOnlyVolume, VoiceOnlyLines, VoiceOnlyExistingIds, voiceOnlyClipBuffer, voiceOnlyLineBuffer
+  get_LastLine() -> string rva=0x3b7ff0
+  set_LastLine(string value) -> void rva=0x706260
+  get_LastId() -> string rva=0x6023a0
+  set_LastId(string value) -> void rva=0x706240
+  get_SecondsUntilNext() -> float rva=0x706210
+  OnEnable() -> void rva=0x7039f0
+  OnDisable() -> void rva=0x7039a0
+  get_LotterySourceId() -> string rva=0x706110
+  get_LotteryTier() -> DesktopCompanionMvp.ReactionTier rva=0x373810
+  get_LotteryKinds() -> DesktopCompanionMvp.AutomaticEventKind rva=0x366010
+  get_LotterySpeaks() -> bool rva=0x3e9af0
+  get_LotteryWeight() -> float rva=0x706200
+  CanStartFromLottery() -> bool rva=0x703970
+  TryStartFromLottery() -> bool rva=0x704e50
+  get_LotteryRunning() -> bool rva=0x706010
+  get_LotteryStopReason() -> string rva=0x706140
+  Update() -> void rva=0x704f40
+  CanSpeak() -> bool rva=0x703750
+  TrySpeak() -> bool rva=0x704db0
+  TrySpeakReactionMonologue() -> bool rva=0x703df0
+  Schedule() -> void rva=0x703d80
+  ResolveReferences() -> void rva=0x703aa0
+  IsColdMonth(int month) -> bool rva=0x703980
+  IsHotMonth(int month) -> bool rva=0x703990
+  TrySpeakRecordedLine() -> bool rva=0x7041e0
+  get_CurrentStage() -> int rva=0x705f30
+  ResolveStage(int level, int middleLevel, int highLevel) -> int rva=0x703d60
+  TrySpeakStageLine() -> bool rva=0x7046b0
+  TrySpeakVoiceOnly() -> bool rva=0x7048d0
+  .ctor() -> void rva=0x705ce0
+  .cctor() -> void rva=0x705010

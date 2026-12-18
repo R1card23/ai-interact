@@ -1,0 +1,749 @@
+0x18081c030: mov byte ptr [rsp + 0x18], r8b
+0x18081c035: push rbx
+0x18081c036: push rbp
+0x18081c037: push rsi
+0x18081c038: push rdi
+0x18081c039: push r15
+0x18081c03b: sub rsp, 0x80
+0x18081c042: cmp byte ptr [rip + 0x2853b9e], 0
+0x18081c049: mov rbp, r9
+0x18081c04c: movzx r15d, r8b
+0x18081c050: mov rdi, rdx
+0x18081c053: mov rbx, rcx
+0x18081c056: jne 0x18081c12f
+0x18081c05c: lea rcx, [rip + 0x262aecd]
+0x18081c063: call 0x18024bda0  ; 0x24bda0
+0x18081c068: lea rcx, [rip + 0x25e0c69]
+0x18081c06f: call 0x18024bda0  ; 0x24bda0
+0x18081c074: lea rcx, [rip + 0x260fffd]
+0x18081c07b: call 0x18024bda0  ; 0x24bda0
+0x18081c080: lea rcx, [rip + 0x2608951]
+0x18081c087: call 0x18024bda0  ; 0x24bda0
+0x18081c08c: lea rcx, [rip + 0x262aa2d]
+0x18081c093: call 0x18024bda0  ; 0x24bda0
+0x18081c098: lea rcx, [rip + 0x25dbc71]
+0x18081c09f: call 0x18024bda0  ; 0x24bda0
+0x18081c0a4: lea rcx, [rip + 0x2618865]
+0x18081c0ab: call 0x18024bda0  ; 0x24bda0
+0x18081c0b0: lea rcx, [rip + 0x25f5cc1]
+0x18081c0b7: call 0x18024bda0  ; 0x24bda0
+0x18081c0bc: lea rcx, [rip + 0x25bf6ad]
+0x18081c0c3: call 0x18024bda0  ; 0x24bda0
+0x18081c0c8: lea rcx, [rip + 0x25dc5d1]
+0x18081c0cf: call 0x18024bda0  ; 0x24bda0
+0x18081c0d4: lea rcx, [rip + 0x25e36cd]
+0x18081c0db: call 0x18024bda0  ; 0x24bda0
+0x18081c0e0: lea rcx, [rip + 0x25bf591]
+0x18081c0e7: call 0x18024bda0  ; 0x24bda0
+0x18081c0ec: lea rcx, [rip + 0x25f4c3d]
+0x18081c0f3: call 0x18024bda0  ; 0x24bda0
+0x18081c0f8: lea rcx, [rip + 0x26192b9]
+0x18081c0ff: call 0x18024bda0  ; 0x24bda0
+0x18081c104: lea rcx, [rip + 0x25bd28d]
+0x18081c10b: call 0x18024bda0  ; 0x24bda0
+0x18081c110: lea rcx, [rip + 0x25da4a1]
+0x18081c117: call 0x18024bda0  ; 0x24bda0
+0x18081c11c: lea rcx, [rip + 0x25c18dd]
+0x18081c123: call 0x18024bda0  ; 0x24bda0
+0x18081c128: mov byte ptr [rip + 0x2853ab8], 1
+0x18081c12f: xor edx, edx
+0x18081c131: mov rcx, rbx
+0x18081c134: call 0x18081dcc0  ; DesktopCompanionMvp.RewardSceneController::ResolveAnimationCoordinator
+0x18081c139: mov rcx, qword ptr [rip + 0x2608898]
+0x18081c140: mov rsi, qword ptr [rbx + 0x30]
+0x18081c144: cmp dword ptr [rcx + 0xe4], 0
+0x18081c14b: jne 0x18081c152
+0x18081c14d: call 0x18024c110  ; 0x24c110
+0x18081c152: xor r8d, r8d
+0x18081c155: xor edx, edx
+0x18081c157: mov rcx, rsi
+0x18081c15a: call 0x18230a930  ; UnityEngine.Object::op_Equality
+0x18081c15f: test al, al
+0x18081c161: je 0x18081c194
+0x18081c163: mov rcx, qword ptr [rip + 0x260886e]
+0x18081c16a: cmp dword ptr [rcx + 0xe4], 0
+0x18081c171: jne 0x18081c178
+0x18081c173: call 0x18024c110  ; 0x24c110
+0x18081c178: mov rcx, qword ptr [rip + 0x260fef9]
+0x18081c17f: call 0x180d66c70  ; 0xd66c70
+0x18081c184: lea rcx, [rbx + 0x30]
+0x18081c188: mov qword ptr [rbx + 0x30], rax
+0x18081c18c: mov rdx, rax
+0x18081c18f: call 0x18024b0d0  ; 0x24b0d0
+0x18081c194: mov qword ptr [rsp + 0xb8], r12
+0x18081c19c: mov qword ptr [rsp + 0x78], r13
+0x18081c1a1: mov qword ptr [rsp + 0x70], r14
+0x18081c1a6: movaps xmmword ptr [rsp + 0x60], xmm6
+0x18081c1ab: movaps xmmword ptr [rsp + 0x50], xmm7
+0x18081c1b0: movaps xmmword ptr [rsp + 0x40], xmm8
+0x18081c1b6: test rbp, rbp
+0x18081c1b9: jg 0x18081c207
+0x18081c1bb: mov rcx, qword ptr [rip + 0x2608816]
+0x18081c1c2: mov rsi, qword ptr [rbx + 0x48]
+0x18081c1c6: cmp dword ptr [rcx + 0xe4], 0
+0x18081c1cd: jne 0x18081c1d4
+0x18081c1cf: call 0x18024c110  ; 0x24c110
+0x18081c1d4: xor r8d, r8d
+0x18081c1d7: xor edx, edx
+0x18081c1d9: mov rcx, rsi
+0x18081c1dc: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c1e1: test al, al
+0x18081c1e3: je 0x18081c207
+0x18081c1e5: mov rcx, qword ptr [rbx + 0x48]
+0x18081c1e9: test rcx, rcx
+0x18081c1ec: je 0x18081cd26
+0x18081c1f2: mov r8, qword ptr [rip + 0x2618717]
+0x18081c1f9: xor r9d, r9d
+0x18081c1fc: mov rdx, rdi
+0x18081c1ff: call 0x1808ad6d0  ; DesktopCompanionMvp.CharacterAnimationCoordinator::BeginRewardRequest
+0x18081c204: mov rbp, rax
+0x18081c207: mov rcx, qword ptr [rip + 0x26087ca]
+0x18081c20e: mov rsi, qword ptr [rbx + 0x20]
+0x18081c212: cmp dword ptr [rcx + 0xe4], 0
+0x18081c219: jne 0x18081c220
+0x18081c21b: call 0x18024c110  ; 0x24c110
+0x18081c220: xor r8d, r8d
+0x18081c223: xor edx, edx
+0x18081c225: mov rcx, rsi
+0x18081c228: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c22d: test al, al
+0x18081c22f: je 0x18081cc9b
+0x18081c235: mov rcx, qword ptr [rbx + 0x20]
+0x18081c239: test rcx, rcx
+0x18081c23c: je 0x18081cd26
+0x18081c242: xor r8d, r8d
+0x18081c245: mov rdx, rdi
+0x18081c248: call 0x180822530  ; DesktopCompanionMvp.RewardSceneDatabase::Get
+0x18081c24d: mov r14, rax
+0x18081c250: test rax, rax
+0x18081c253: je 0x18081cc9b
+0x18081c259: mov rcx, qword ptr [rip + 0x25e0a78]
+0x18081c260: cmp dword ptr [rcx + 0xe4], 0
+0x18081c267: jne 0x18081c26e
+0x18081c269: call 0x18024c110  ; 0x24c110
+0x18081c26e: xor edx, edx
+0x18081c270: mov rcx, rdi
+0x18081c273: call 0x18075ba50  ; DesktopCompanionMvp.InviteSexController::BlocksSceneSwitch
+0x18081c278: xor r8d, r8d
+0x18081c27b: test al, al
+0x18081c27d: jne 0x18081cc79
+0x18081c283: xor edx, edx
+0x18081c285: mov rcx, rbx
+0x18081c288: call 0x18081d190  ; DesktopCompanionMvp.RewardSceneController::RefreshUnlocks
+0x18081c28d: xor r8d, r8d
+0x18081c290: mov rdx, rdi
+0x18081c293: mov rcx, rbx
+0x18081c296: call 0x18081bbb0  ; DesktopCompanionMvp.RewardSceneController::IsUnlocked
+0x18081c29b: test al, al
+0x18081c29d: je 0x18081cc6d
+0x18081c2a3: mov rcx, qword ptr [rip + 0x260872e]
+0x18081c2aa: mov rdi, qword ptr [rbx + 0x38]
+0x18081c2ae: cmp dword ptr [rcx + 0xe4], 0
+0x18081c2b5: jne 0x18081c2bc
+0x18081c2b7: call 0x18024c110  ; 0x24c110
+0x18081c2bc: xor r8d, r8d
+0x18081c2bf: xor edx, edx
+0x18081c2c1: mov rcx, rdi
+0x18081c2c4: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c2c9: test al, al
+0x18081c2cb: je 0x18081c30c
+0x18081c2cd: mov rcx, qword ptr [r14 + 0x48]
+0x18081c2d1: xor edx, edx
+0x18081c2d3: call 0x1810c6370  ; System.String::IsNullOrWhiteSpace
+0x18081c2d8: test al, al
+0x18081c2da: jne 0x18081c30c
+0x18081c2dc: mov rcx, qword ptr [rbx + 0x38]
+0x18081c2e0: test rcx, rcx
+0x18081c2e3: je 0x18081cd26
+0x18081c2e9: mov rdx, qword ptr [r14 + 0x48]
+0x18081c2ed: xor r8d, r8d
+0x18081c2f0: call 0x18036e400  ; DesktopCompanionMvp.CostumeController::IsUnlocked
+0x18081c2f5: test al, al
+0x18081c2f7: jne 0x18081c30c
+0x18081c2f9: mov rdx, qword ptr [r14 + 0x48]
+0x18081c2fd: xor r8d, r8d
+0x18081c300: mov rcx, qword ptr [rip + 0x25bd091]
+0x18081c307: jmp 0x18081cc83  ; 0x81cc83
+0x18081c30c: mov rcx, qword ptr [rip + 0x26086c5]
+0x18081c313: mov rdi, qword ptr [rbx + 0x30]
+0x18081c317: cmp dword ptr [rcx + 0xe4], 0
+0x18081c31e: jne 0x18081c325
+0x18081c320: call 0x18024c110  ; 0x24c110
+0x18081c325: xor r8d, r8d
+0x18081c328: xor edx, edx
+0x18081c32a: mov rcx, rdi
+0x18081c32d: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c332: test al, al
+0x18081c334: je 0x18081c36a
+0x18081c336: mov rax, qword ptr [rbx + 0x30]
+0x18081c33a: test rax, rax
+0x18081c33d: je 0x18081cd26
+0x18081c343: mov edi, dword ptr [rax + 0x38]
+0x18081c346: xor r8d, r8d
+0x18081c349: mov edx, 8
+0x18081c34e: mov rcx, rax
+0x18081c351: call 0x180b51540  ; DesktopCompanionMvp.DesktopCompanionModeController::TryEnter
+0x18081c356: test al, al
+0x18081c358: je 0x18081c3ca
+0x18081c35a: mov rax, qword ptr [rsp + 0xe8]
+0x18081c362: cmp edi, 8
+0x18081c365: setne cl
+0x18081c368: mov byte ptr [rax], cl
+0x18081c36a: mov rcx, qword ptr [rip + 0x2608667]
+0x18081c371: mov rdi, qword ptr [rbx + 0x48]
+0x18081c375: cmp dword ptr [rcx + 0xe4], 0
+0x18081c37c: jne 0x18081c383
+0x18081c37e: call 0x18024c110  ; 0x24c110
+0x18081c383: xor r8d, r8d
+0x18081c386: xor edx, edx
+0x18081c388: mov rcx, rdi
+0x18081c38b: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c390: test al, al
+0x18081c392: je 0x18081c3bb
+0x18081c394: mov rcx, qword ptr [rbx + 0x48]
+0x18081c398: test rcx, rcx
+0x18081c39b: je 0x18081cd26
+0x18081c3a1: mov r8, qword ptr [rip + 0x2618568]
+0x18081c3a8: xor r9d, r9d
+0x18081c3ab: mov rdx, rbp
+0x18081c3ae: call 0x1808ad1f0  ; DesktopCompanionMvp.CharacterAnimationCoordinator::AcceptRewardRequest
+0x18081c3b3: test al, al
+0x18081c3b5: je 0x18081ccee
+0x18081c3bb: cmp qword ptr [rbx + 0xa0], 0
+0x18081c3c3: jne 0x18081c3e4
+0x18081c3c5: xor r13b, r13b
+0x18081c3c8: jmp 0x18081c3ef  ; 0x81c3ef
+0x18081c3ca: mov r8, qword ptr [rip + 0x25f59a7]
+0x18081c3d1: xor r9d, r9d
+0x18081c3d4: mov rdx, rbp
+0x18081c3d7: mov rcx, rbx
+0x18081c3da: call 0x18081d660  ; DesktopCompanionMvp.RewardSceneController::RejectPlay
+0x18081c3df: jmp 0x18081ccf0  ; 0x81ccf0
+0x18081c3e4: cmp dword ptr [rbx + 0xa8], 0
+0x18081c3eb: seta r13b
+0x18081c3ef: test byte ptr [rsp + 0xd0], r13b
+0x18081c3f7: je 0x18081c411
+0x18081c3f9: cmp dword ptr [rbx + 0xa8], 2
+0x18081c400: jne 0x18081c411
+0x18081c402: xor esi, esi
+0x18081c404: cmp dword ptr [rbx + 0x118], 1
+0x18081c40b: sete dil
+0x18081c40f: jmp 0x18081c415  ; 0x81c415
+0x18081c411: xor esi, esi
+0x18081c413: mov edi, esi
+0x18081c415: xorps xmm8, xmm8
+0x18081c419: test dil, dil
+0x18081c41c: je 0x18081c428
+0x18081c41e: movss xmm6, dword ptr [rbx + 0x11c]
+0x18081c426: jmp 0x18081c42b  ; 0x81c42b
+0x18081c428: xorps xmm6, xmm6
+0x18081c42b: movzx r12d, byte ptr [rsp + 0xe0]
+0x18081c434: movzx eax, dil
+0x18081c438: movss xmm7, dword ptr [rip + 0x1ee67d8]
+0x18081c440: xor al, 1
+0x18081c442: test r12b, al
+0x18081c445: je 0x18081c45d
+0x18081c447: cmp byte ptr [rbx + 0x180], 0
+0x18081c44e: je 0x18081c45d
+0x18081c450: movss xmm6, dword ptr [rbx + 0x184]
+0x18081c458: mov dil, 1
+0x18081c45b: jmp 0x18081c462  ; 0x81c462
+0x18081c45d: test dil, dil
+0x18081c460: je 0x18081c4c8
+0x18081c462: mov rcx, qword ptr [rip + 0x260856f]
+0x18081c469: mov r15, qword ptr [rbx + 0x50]
+0x18081c46d: cmp dword ptr [rcx + 0xe4], 0
+0x18081c474: jne 0x18081c47b
+0x18081c476: call 0x18024c110  ; 0x24c110
+0x18081c47b: xor r8d, r8d
+0x18081c47e: xor edx, edx
+0x18081c480: mov rcx, r15
+0x18081c483: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c488: test al, al
+0x18081c48a: je 0x18081c4bf
+0x18081c48c: mov rax, qword ptr [rbx + 0x50]
+0x18081c490: test rax, rax
+0x18081c493: je 0x18081cd26
+0x18081c499: movzx r15d, byte ptr [rsp + 0xc0]
+0x18081c4a2: movaps xmm0, xmm7
+0x18081c4a5: maxss xmm0, dword ptr [rax + 0x18]
+0x18081c4aa: subss xmm0, dword ptr [rip + 0x1ee6be2]
+0x18081c4b2: comiss xmm6, xmm0
+0x18081c4b5: jb 0x18081c4c8
+0x18081c4b7: xor dil, dil
+0x18081c4ba: xorps xmm6, xmm6
+0x18081c4bd: jmp 0x18081c4c8  ; 0x81c4c8
+0x18081c4bf: movzx r15d, byte ptr [rsp + 0xc0]
+0x18081c4c8: mov eax, esi
+0x18081c4ca: test r12b, r12b
+0x18081c4cd: je 0x18081c4d6
+0x18081c4cf: movzx eax, byte ptr [rbx + 0x284]
+0x18081c4d6: test eax, eax
+0x18081c4d8: mov qword ptr [rbx + 0x184], 0
+0x18081c4e3: mov eax, dword ptr [rbx + 0xf8]
+0x18081c4e9: setne r12b
+0x18081c4ed: mov dword ptr [rsp + 0xb0], eax
+0x18081c4f4: inc eax
+0x18081c4f6: mov byte ptr [rbx + 0x180], 0
+0x18081c4fd: cmp byte ptr [rip + 0x2853702], 0
+0x18081c504: mov byte ptr [rbx + 0x284], 0
+0x18081c50b: mov dword ptr [rsp + 0x38], eax
+0x18081c50f: mov dword ptr [rbx + 0xf8], eax
+0x18081c515: mov qword ptr [rbx + 0x100], rbp
+0x18081c51c: jne 0x18081c531
+0x18081c51e: lea rcx, [rip + 0x26084b3]
+0x18081c525: call 0x18024bda0  ; 0x24bda0
+0x18081c52a: mov byte ptr [rip + 0x28536d5], 1
+0x18081c531: mov rcx, qword ptr [rip + 0x26084a0]
+0x18081c538: mov rbp, qword ptr [rbx + 0x70]
+0x18081c53c: cmp dword ptr [rcx + 0xe4], 0
+0x18081c543: jne 0x18081c54a
+0x18081c545: call 0x18024c110  ; 0x24c110
+0x18081c54a: xor r8d, r8d
+0x18081c54d: xor edx, edx
+0x18081c54f: mov rcx, rbp
+0x18081c552: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c557: test al, al
+0x18081c559: je 0x18081c56f
+0x18081c55b: mov rcx, qword ptr [rbx + 0x70]
+0x18081c55f: test rcx, rcx
+0x18081c562: je 0x18081cd26
+0x18081c568: xor edx, edx
+0x18081c56a: call 0x180593fd0  ; DesktopCompanionMvp.CharacterReactionController::CancelActiveReaction
+0x18081c56f: mov rcx, qword ptr [rbx + 0x1c0]
+0x18081c576: test rcx, rcx
+0x18081c579: je 0x18081c589
+0x18081c57b: mov rax, qword ptr [rcx + 0x18]
+0x18081c57f: mov rdx, qword ptr [rcx + 0x28]
+0x18081c583: mov rcx, qword ptr [rcx + 0x40]
+0x18081c587: call rax
+0x18081c589: mov byte ptr [rbx + 0xb5], r15b
+0x18081c590: test r13b, r13b
+0x18081c593: je 0x18081c5b5
+0x18081c595: cmp qword ptr [rbx + 0xa0], 0
+0x18081c59d: je 0x18081c5b5
+0x18081c59f: cmp qword ptr [rbx + 0xa0], r14
+0x18081c5a6: je 0x18081c5b5
+0x18081c5a8: mov rax, qword ptr [rbx + 0xa0]
+0x18081c5af: mov rdx, qword ptr [rax + 0x10]
+0x18081c5b3: jmp 0x18081c5b8  ; 0x81c5b8
+0x18081c5b5: mov rdx, rsi
+0x18081c5b8: lea rcx, [rbx + 0x178]
+0x18081c5bf: mov qword ptr [rbx + 0x178], rdx
+0x18081c5c6: call 0x18024b0d0  ; 0x24b0d0
+0x18081c5cb: lea rcx, [rbx + 0xa0]
+0x18081c5d2: mov qword ptr [rbx + 0xa0], r14
+0x18081c5d9: mov rdx, r14
+0x18081c5dc: call 0x18024b0d0  ; 0x24b0d0
+0x18081c5e1: movss xmm0, dword ptr [r14 + 0xd0]
+0x18081c5ea: movss xmm1, dword ptr [rip + 0x1ee6616]
+0x18081c5f2: comiss xmm1, xmm0
+0x18081c5f5: ja 0x18081c604
+0x18081c5f7: movss xmm1, dword ptr [rip + 0x1ee665d]
+0x18081c5ff: comiss xmm0, xmm1
+0x18081c602: jbe 0x18081c607
+0x18081c604: movaps xmm0, xmm1
+0x18081c607: movss dword ptr [rbx + 0xb0], xmm0
+0x18081c60f: mov byte ptr [rbx + 0xb4], 0
+0x18081c616: mov byte ptr [rbx + 0xb6], 0
+0x18081c61d: test dil, dil
+0x18081c620: jne 0x18081c634
+0x18081c622: xor r8d, r8d
+0x18081c625: xor edx, edx
+0x18081c627: mov rcx, rbx
+0x18081c62a: call 0x18081daf0  ; DesktopCompanionMvp.RewardSceneController::ResetSensitivityState
+0x18081c62f: jmp 0x18081c756  ; 0x81c756
+0x18081c634: cmp byte ptr [rip + 0x28535c5], 0
+0x18081c63b: jne 0x18081c650
+0x18081c63d: lea rcx, [rip + 0x2608394]
+0x18081c644: call 0x18024bda0  ; 0x24bda0
+0x18081c649: mov byte ptr [rip + 0x28535b0], 1
+0x18081c650: inc dword ptr [rbx + 0x130]
+0x18081c656: mov rcx, qword ptr [rip + 0x260837b]
+0x18081c65d: mov rdi, qword ptr [rbx + 0x50]
+0x18081c661: cmp dword ptr [rcx + 0xe4], 0
+0x18081c668: jne 0x18081c66f
+0x18081c66a: call 0x18024c110  ; 0x24c110
+0x18081c66f: xor r8d, r8d
+0x18081c672: xor edx, edx
+0x18081c674: mov rcx, rdi
+0x18081c677: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081c67c: test al, al
+0x18081c67e: je 0x18081c694
+0x18081c680: mov rax, qword ptr [rbx + 0x50]
+0x18081c684: test rax, rax
+0x18081c687: je 0x18081cd26
+0x18081c68d: maxss xmm7, dword ptr [rax + 0x18]
+0x18081c692: jmp 0x18081c69c  ; 0x81c69c
+0x18081c694: movss xmm7, dword ptr [rip + 0x1ee66cc]
+0x18081c69c: comiss xmm8, xmm6
+0x18081c6a0: ja 0x18081c6ac
+0x18081c6a2: comiss xmm6, xmm7
+0x18081c6a5: jbe 0x18081c6af
+0x18081c6a7: movaps xmm6, xmm7
+0x18081c6aa: jmp 0x18081c6af  ; 0x81c6af
+0x18081c6ac: xorps xmm6, xmm6
+0x18081c6af: movss dword ptr [rbx + 0x11c], xmm6
+0x18081c6b7: mov dword ptr [rbx + 0x120], esi
+0x18081c6bd: mov dword ptr [rbx + 0x128], 0xbf800000
+0x18081c6c7: mov dword ptr [rbx + 0x134], esi
+0x18081c6cd: mov dword ptr [rbx + 0x13c], 0
+0x18081c6d7: mov rax, qword ptr [rip + 0x28670e2]
+0x18081c6de: mov rcx, qword ptr [rax + 0xb8]
+0x18081c6e5: mov rdx, qword ptr [rcx]
+0x18081c6e8: lea rcx, [rbx + 0x150]
+0x18081c6ef: mov qword ptr [rbx + 0x150], rdx
+0x18081c6f6: call 0x18024b0d0  ; 0x24b0d0
+0x18081c6fb: mov rcx, qword ptr [rbx + 0x1e0]
+0x18081c702: mov qword ptr [rbx + 0x158], 0
+0x18081c70d: mov qword ptr [rbx + 0x160], 0
+0x18081c718: mov byte ptr [rbx + 0x168], 0
+0x18081c71f: test rcx, rcx
+0x18081c722: je 0x18081c756
+0x18081c724: movss xmm0, dword ptr [rbx + 0x11c]
+0x18081c72c: lea r8, [rsp + 0xc8]
+0x18081c734: mov rax, qword ptr [rcx + 0x18]
+0x18081c738: lea rdx, [rsp + 0x30]
+0x18081c73d: mov r9, qword ptr [rcx + 0x28]
+0x18081c741: mov rcx, qword ptr [rcx + 0x40]
+0x18081c745: movss dword ptr [rsp + 0x30], xmm0
+0x18081c74b: movss dword ptr [rsp + 0xc8], xmm7
+0x18081c754: call rax
+0x18081c756: mov rcx, qword ptr [rbx + 0x1e8]
+0x18081c75d: mov r15d, 1
+0x18081c763: mov dword ptr [rbx + 0x118], r15d
+0x18081c76a: test rcx, rcx
+0x18081c76d: je 0x18081c78d
+0x18081c76f: mov rax, qword ptr [rcx + 0x18]
+0x18081c773: lea rdx, [rsp + 0xc8]
+0x18081c77b: mov r8, qword ptr [rcx + 0x28]
+0x18081c77f: mov rcx, qword ptr [rcx + 0x40]
+0x18081c783: mov dword ptr [rsp + 0xc8], r15d
+0x18081c78b: call rax
+0x18081c78d: mov rcx, qword ptr [rbx + 0x28]
+0x18081c791: test rcx, rcx
+0x18081c794: je 0x18081c79d
+0x18081c796: xor edx, edx
+0x18081c798: call 0x180633a10  ; DesktopCompanionMvp.DesktopCharacterStateController::EnterRewardMode
+0x18081c79d: test r13b, r13b
+0x18081c7a0: je 0x18081c7cb
+0x18081c7a2: mov rcx, qword ptr [rbx + 0x48]
+0x18081c7a6: test rcx, rcx
+0x18081c7a9: je 0x18081c7d9
+0x18081c7ab: mov r9, qword ptr [rip + 0x2618c06]
+0x18081c7b2: mov edx, 0xc
+0x18081c7b7: movss xmm2, dword ptr [rbx + 0xb0]
+0x18081c7bf: mov qword ptr [rsp + 0x20], rsi
+0x18081c7c4: call 0x1808b1db0  ; DesktopCompanionMvp.CharacterAnimationCoordinator::SetSpeed
+0x18081c7c9: jmp 0x18081c7d9  ; 0x81c7d9
+0x18081c7cb: xor r8d, r8d
+0x18081c7ce: mov rdx, r14
+0x18081c7d1: mov rcx, rbx
+0x18081c7d4: call 0x18081e660  ; DesktopCompanionMvp.RewardSceneController::SaveAndApplyScenePose
+0x18081c7d9: mov rdi, qword ptr [rbx + 0x1c8]
+0x18081c7e0: test rdi, rdi
+0x18081c7e3: je 0x18081c801
+0x18081c7e5: xor edx, edx
+0x18081c7e7: mov rcx, r14
+0x18081c7ea: call 0x180822ee0  ; DesktopCompanionMvp.RewardSceneDefinition::get_ExpressionId
+0x18081c7ef: mov r9, qword ptr [rdi + 0x18]
+0x18081c7f3: mov rdx, rax
+0x18081c7f6: mov r8, qword ptr [rdi + 0x28]
+0x18081c7fa: mov rcx, qword ptr [rdi + 0x40]
+0x18081c7fe: call r9
+0x18081c801: mov rcx, qword ptr [r14 + 0xa0]
+0x18081c808: xor edx, edx
+0x18081c80a: call 0x1810c6370  ; System.String::IsNullOrWhiteSpace
+0x18081c80f: test al, al
+0x18081c811: jne 0x18081c834
+0x18081c813: mov rcx, qword ptr [rbx + 0x1b8]
+0x18081c81a: test rcx, rcx
+0x18081c81d: je 0x18081c834
+0x18081c81f: mov rax, qword ptr [rcx + 0x18]
+0x18081c823: mov r8, qword ptr [rcx + 0x28]
+0x18081c827: mov rcx, qword ptr [rcx + 0x40]
+0x18081c82b: mov rdx, qword ptr [r14 + 0xa0]
+0x18081c832: call rax
+0x18081c834: xor r9d, r9d
+0x18081c837: movzx r8d, r12b
+0x18081c83b: mov rdx, r14
+0x18081c83e: mov rcx, rbx
+0x18081c841: call 0x1808188d0  ; DesktopCompanionMvp.RewardSceneController::ApplySceneViewAngle
+0x18081c846: mov rcx, qword ptr [rip + 0x262a273]
+0x18081c84d: mov rdi, qword ptr [r14 + 0x10]
+0x18081c851: cmp dword ptr [rcx + 0xe4], 0
+0x18081c858: jne 0x18081c85f
+0x18081c85a: call 0x18024c110  ; 0x24c110
+0x18081c85f: cmp byte ptr [rip + 0x28533c6], 0
+0x18081c866: jne 0x18081c887
+0x18081c868: lea rcx, [rip + 0x262a251]
+0x18081c86f: call 0x18024bda0  ; 0x24bda0
+0x18081c874: lea rcx, [rip + 0x25c1185]
+0x18081c87b: call 0x18024bda0  ; 0x24bda0
+0x18081c880: mov byte ptr [rip + 0x28533a5], r15b
+0x18081c887: test rdi, rdi
+0x18081c88a: jne 0x18081c89d
+0x18081c88c: mov rax, qword ptr [rip + 0x2866f2d]
+0x18081c893: mov rcx, qword ptr [rax + 0xb8]
+0x18081c89a: mov rdi, qword ptr [rcx]
+0x18081c89d: mov rcx, qword ptr [rip + 0x262a21c]
+0x18081c8a4: cmp dword ptr [rcx + 0xe4], 0
+0x18081c8ab: jne 0x18081c8b2
+0x18081c8ad: call 0x18024c110  ; 0x24c110
+0x18081c8b2: cmp byte ptr [rip + 0x28533a2], 0
+0x18081c8b9: jne 0x18081c8ce
+0x18081c8bb: lea rcx, [rip + 0x262a1fe]
+0x18081c8c2: call 0x18024bda0  ; 0x24bda0
+0x18081c8c7: mov byte ptr [rip + 0x285338d], r15b
+0x18081c8ce: mov rcx, qword ptr [rip + 0x262a1eb]
+0x18081c8d5: cmp dword ptr [rcx + 0xe4], 0
+0x18081c8dc: jne 0x18081c8e3
+0x18081c8de: call 0x18024c110  ; 0x24c110
+0x18081c8e3: mov rax, qword ptr [rip + 0x262a1d6]
+0x18081c8ea: mov rdx, rdi
+0x18081c8ed: mov rcx, qword ptr [rax + 0xb8]
+0x18081c8f4: mov qword ptr [rcx], rdi
+0x18081c8f7: mov rcx, qword ptr [rip + 0x262a1c2]
+0x18081c8fe: mov rcx, qword ptr [rcx + 0xb8]
+0x18081c905: call 0x18024b0d0  ; 0x24b0d0
+0x18081c90a: mov rbp, qword ptr [rsp + 0xd8]
+0x18081c912: xor edx, edx
+0x18081c914: mov rcx, rbp
+0x18081c917: call 0x1810c6370  ; System.String::IsNullOrWhiteSpace
+0x18081c91c: test al, al
+0x18081c91e: mov rdi, rbp
+0x18081c921: cmovne rdi, qword ptr [rip + 0x25c10d7]
+0x18081c929: mov rcx, qword ptr [rip + 0x262a190]
+0x18081c930: cmp dword ptr [rcx + 0xe4], 0
+0x18081c937: jne 0x18081c93e
+0x18081c939: call 0x18024c110  ; 0x24c110
+0x18081c93e: cmp byte ptr [rip + 0x2853317], 0
+0x18081c945: jne 0x18081c95a
+0x18081c947: lea rcx, [rip + 0x262a172]
+0x18081c94e: call 0x18024bda0  ; 0x24bda0
+0x18081c953: mov byte ptr [rip + 0x2853302], r15b
+0x18081c95a: mov rcx, qword ptr [rip + 0x262a15f]
+0x18081c961: cmp dword ptr [rcx + 0xe4], 0
+0x18081c968: jne 0x18081c96f
+0x18081c96a: call 0x18024c110  ; 0x24c110
+0x18081c96f: mov rax, qword ptr [rip + 0x262a14a]
+0x18081c976: mov rdx, rdi
+0x18081c979: mov rcx, qword ptr [rax + 0xb8]
+0x18081c980: mov qword ptr [rcx + 8], rdi
+0x18081c984: mov rax, qword ptr [rip + 0x262a135]
+0x18081c98b: mov rcx, qword ptr [rax + 0xb8]
+0x18081c992: add rcx, 8
+0x18081c996: call 0x18024b0d0  ; 0x24b0d0
+0x18081c99b: xor ecx, ecx
+0x18081c99d: call 0x1823133e0  ; UnityEngine.Time::get_unscaledTime
+0x18081c9a2: movss dword ptr [rbx + 0x16c], xmm0
+0x18081c9aa: mov edx, 5
+0x18081c9af: mov dword ptr [rbx + 0x170], esi
+0x18081c9b5: mov rcx, qword ptr [rip + 0x25db354]
+0x18081c9bc: call 0x18024b150  ; 0x24b150
+0x18081c9c1: mov rdi, rax
+0x18081c9c4: test rax, rax
+0x18081c9c7: je 0x18081cd26
+0x18081c9cd: cmp dword ptr [rax + 0x18], 0
+0x18081c9d1: mov rdx, qword ptr [rip + 0x25e2dd0]
+0x18081c9d8: jbe 0x18081cd20
+0x18081c9de: lea rcx, [rax + 0x20]
+0x18081c9e2: mov qword ptr [rax + 0x20], rdx
+0x18081c9e6: call 0x18024b0d0  ; 0x24b0d0
+0x18081c9eb: mov rdx, qword ptr [r14 + 0x10]
+0x18081c9ef: cmp dword ptr [rdi + 0x18], r15d
+0x18081c9f3: jbe 0x18081cd20
+0x18081c9f9: lea rcx, [rdi + 0x28]
+0x18081c9fd: mov qword ptr [rdi + 0x28], rdx
+0x18081ca01: call 0x18024b0d0  ; 0x24b0d0
+0x18081ca06: cmp dword ptr [rdi + 0x18], 2
+0x18081ca0a: mov rdx, qword ptr [rip + 0x25dbc8f]
+0x18081ca11: jbe 0x18081cd20
+0x18081ca17: lea rcx, [rdi + 0x30]
+0x18081ca1b: mov qword ptr [rdi + 0x30], rdx
+0x18081ca1f: call 0x18024b0d0  ; 0x24b0d0
+0x18081ca24: xor edx, edx
+0x18081ca26: mov rcx, rbp
+0x18081ca29: call 0x1810c6370  ; System.String::IsNullOrWhiteSpace
+0x18081ca2e: test al, al
+0x18081ca30: cmovne rbp, qword ptr [rip + 0x25c0fc8]
+0x18081ca38: cmp dword ptr [rdi + 0x18], 3
+0x18081ca3c: jbe 0x18081cd20
+0x18081ca42: lea rcx, [rdi + 0x38]
+0x18081ca46: mov qword ptr [rdi + 0x38], rbp
+0x18081ca4a: mov rdx, rbp
+0x18081ca4d: call 0x18024b0d0  ; 0x24b0d0
+0x18081ca52: test r13b, r13b
+0x18081ca55: je 0x18081ca60
+0x18081ca57: mov rdx, qword ptr [rip + 0x25d9b5a]
+0x18081ca5e: jmp 0x18081ca71  ; 0x81ca71
+0x18081ca60: mov rax, qword ptr [rip + 0x2866d59]
+0x18081ca67: mov rcx, qword ptr [rax + 0xb8]
+0x18081ca6e: mov rdx, qword ptr [rcx]
+0x18081ca71: cmp dword ptr [rdi + 0x18], 4
+0x18081ca75: jbe 0x18081cd20
+0x18081ca7b: lea rcx, [rdi + 0x40]
+0x18081ca7f: mov qword ptr [rdi + 0x40], rdx
+0x18081ca83: call 0x18024b0d0  ; 0x24b0d0
+0x18081ca88: xor edx, edx
+0x18081ca8a: mov rcx, rdi
+0x18081ca8d: call 0x1810c15e0  ; System.String::Concat
+0x18081ca92: mov rcx, qword ptr [rip + 0x262a497]
+0x18081ca99: mov rdi, rax
+0x18081ca9c: cmp dword ptr [rcx + 0xe4], 0
+0x18081caa3: jne 0x18081caaa
+0x18081caa5: call 0x18024c110  ; 0x24c110
+0x18081caaa: xor edx, edx
+0x18081caac: mov rcx, rdi
+0x18081caaf: call 0x1822a9c50  ; UnityEngine.Debug::Log
+0x18081cab4: mov rcx, qword ptr [rbx + 0x198]
+0x18081cabb: test rcx, rcx
+0x18081cabe: je 0x18081cad1
+0x18081cac0: mov rax, qword ptr [rcx + 0x18]
+0x18081cac4: mov rdx, r14
+0x18081cac7: mov r8, qword ptr [rcx + 0x28]
+0x18081cacb: mov rcx, qword ptr [rcx + 0x40]
+0x18081cacf: call rax
+0x18081cad1: mov ebp, dword ptr [rsp + 0x38]
+0x18081cad5: cmp ebp, dword ptr [rbx + 0xf8]
+0x18081cadb: jne 0x18081cc49
+0x18081cae1: cmp qword ptr [rbx + 0xa0], r14
+0x18081cae8: jne 0x18081cc49
+0x18081caee: cmp byte ptr [rip + 0x28530f8], 0
+0x18081caf5: jne 0x18081cb0a
+0x18081caf7: lea rcx, [rip + 0x2607eda]
+0x18081cafe: call 0x18024bda0  ; 0x24bda0
+0x18081cb03: mov byte ptr [rip + 0x28530e3], r15b
+0x18081cb0a: cmp qword ptr [rbx + 0xa0], 0
+0x18081cb12: je 0x18081cc52
+0x18081cb18: cmp ebp, dword ptr [rbx + 0xf8]
+0x18081cb1e: jne 0x18081cc52
+0x18081cb24: mov rcx, qword ptr [rip + 0x2607ead]
+0x18081cb2b: mov rax, qword ptr [rbx + 0xa0]
+0x18081cb32: cmp dword ptr [rcx + 0xe4], 0
+0x18081cb39: mov rdi, qword ptr [rax + 0x60]
+0x18081cb3d: jne 0x18081cb44
+0x18081cb3f: call 0x18024c110  ; 0x24c110
+0x18081cb44: xor r8d, r8d
+0x18081cb47: xor edx, edx
+0x18081cb49: mov rcx, rdi
+0x18081cb4c: call 0x18230aac0  ; UnityEngine.Object::op_Inequality
+0x18081cb51: test al, al
+0x18081cb53: mov rcx, rbx
+0x18081cb56: mov eax, dword ptr [rsp + 0xb0]
+0x18081cb5d: mov r9, rsi
+0x18081cb60: mov edx, 2
+0x18081cb65: jne 0x18081cb6a
+0x18081cb67: mov edx, r15d
+0x18081cb6a: lea r8d, [rax + r15]
+0x18081cb6e: call 0x18081b450  ; DesktopCompanionMvp.RewardSceneController::EnterPhase
+0x18081cb73: test al, al
+0x18081cb75: je 0x18081cc52
+0x18081cb7b: test r13b, r13b
+0x18081cb7e: jne 0x18081cc3b
+0x18081cb84: cmp byte ptr [rip + 0x2853065], r13b
+0x18081cb8b: jne 0x18081cba0
+0x18081cb8d: lea rcx, [rip + 0x2607e44]
+0x18081cb94: call 0x18024bda0  ; 0x24bda0
+0x18081cb99: mov byte ptr [rip + 0x2853050], r15b
+0x18081cba0: cmp byte ptr [rbx + 0x21c], 0
+0x18081cba7: jne 0x18081cc1e
+0x18081cba9: xor edx, edx
+0x18081cbab: mov rcx, rbx
+0x18081cbae: call 0x18081de50  ; DesktopCompanionMvp.RewardSceneController::ResolveViewRotation
+0x18081cbb3: mov rcx, qword ptr [rip + 0x2607e1e]
+0x18081cbba: mov rdi, rax
+0x18081cbbd: cmp dword ptr [rcx + 0xe4], 0
+0x18081cbc4: jne 0x18081cbcb
+0x18081cbc6: call 0x18024c110  ; 0x24c110
+0x18081cbcb: xor r8d, r8d
+0x18081cbce: xor edx, edx
+0x18081cbd0: mov rcx, rdi
+0x18081cbd3: call 0x18230a930  ; UnityEngine.Object::op_Equality
+0x18081cbd8: test al, al
+0x18081cbda: jne 0x18081cc1e
+0x18081cbdc: lea rcx, [rbx + 0x208]
+0x18081cbe3: mov qword ptr [rbx + 0x208], rdi
+0x18081cbea: mov rdx, rdi
+0x18081cbed: call 0x18024b0d0  ; 0x24b0d0
+0x18081cbf2: test rdi, rdi
+0x18081cbf5: je 0x18081cd26
+0x18081cbfb: movsd xmm0, qword ptr [rdi + 0xd4]
+0x18081cc03: mov eax, dword ptr [rdi + 0xdc]
+0x18081cc09: movsd qword ptr [rbx + 0x210], xmm0
+0x18081cc11: mov dword ptr [rbx + 0x218], eax
+0x18081cc17: mov byte ptr [rbx + 0x21c], r15b
+0x18081cc1e: mov rcx, qword ptr [rbx + 0x1a0]
+0x18081cc25: test rcx, rcx
+0x18081cc28: je 0x18081cc3b
+0x18081cc2a: mov rax, qword ptr [rcx + 0x18]
+0x18081cc2e: mov rdx, r14
+0x18081cc31: mov r8, qword ptr [rcx + 0x28]
+0x18081cc35: mov rcx, qword ptr [rcx + 0x40]
+0x18081cc39: call rax
+0x18081cc3b: xor r8d, r8d
+0x18081cc3e: mov rdx, r14
+0x18081cc41: mov rcx, rbx
+0x18081cc44: call 0x18081f750  ; DesktopCompanionMvp.RewardSceneController::TryStartSceneFeature
+0x18081cc49: movzx eax, r15b
+0x18081cc4d: jmp 0x18081ccf0  ; 0x81ccf0
+0x18081cc52: mov r9d, ebp
+0x18081cc55: mov qword ptr [rsp + 0x20], rsi
+0x18081cc5a: movzx r8d, r15b
+0x18081cc5e: xor edx, edx
+0x18081cc60: mov rcx, rbx
+0x18081cc63: call 0x18081a680  ; DesktopCompanionMvp.RewardSceneController::CompleteScene
+0x18081cc68: jmp 0x18081ccee  ; 0x81ccee
+0x18081cc6d: mov rcx, qword ptr [rip + 0x25beafc]
+0x18081cc74: xor r8d, r8d
+0x18081cc77: jmp 0x18081cc80  ; 0x81cc80
+0x18081cc79: mov rcx, qword ptr [rip + 0x25f40b0]
+0x18081cc80: mov rdx, rdi
+0x18081cc83: call 0x1810c1c20  ; System.String::Concat
+0x18081cc88: mov r8, rax
+0x18081cc8b: xor r9d, r9d
+0x18081cc8e: mov rdx, rbp
+0x18081cc91: mov rcx, rbx
+0x18081cc94: call 0x18081d660  ; DesktopCompanionMvp.RewardSceneController::RejectPlay
+0x18081cc99: jmp 0x18081ccf0  ; 0x81ccf0
+0x18081cc9b: mov rcx, qword ptr [rip + 0x25be9d6]
+0x18081cca2: xor r8d, r8d
+0x18081cca5: mov rdx, rdi
+0x18081cca8: call 0x1810c1c20  ; System.String::Concat
+0x18081ccad: cmp byte ptr [rip + 0x2852f55], 0
+0x18081ccb4: mov rdi, rax
+0x18081ccb7: jne 0x18081cccc
+0x18081ccb9: lea rcx, [rip + 0x2617588]
+0x18081ccc0: call 0x18024bda0  ; 0x24bda0
+0x18081ccc5: mov byte ptr [rip + 0x2852f3d], 1
+0x18081cccc: mov rcx, qword ptr [rbx + 0x48]
+0x18081ccd0: test rcx, rcx
+0x18081ccd3: je 0x18081ccee
+0x18081ccd5: mov r9, qword ptr [rip + 0x261756c]
+0x18081ccdc: xor esi, esi
+0x18081ccde: mov r8, rdi
+0x18081cce1: mov qword ptr [rsp + 0x20], rsi
+0x18081cce6: mov rdx, rbp
+0x18081cce9: call 0x1808b02f0  ; DesktopCompanionMvp.CharacterAnimationCoordinator::RejectRewardRequest
+0x18081ccee: xor al, al
+0x18081ccf0: movaps xmm8, xmmword ptr [rsp + 0x40]
+0x18081ccf6: movaps xmm7, xmmword ptr [rsp + 0x50]
+0x18081ccfb: movaps xmm6, xmmword ptr [rsp + 0x60]
+0x18081cd00: mov r14, qword ptr [rsp + 0x70]
+0x18081cd05: mov r13, qword ptr [rsp + 0x78]
+0x18081cd0a: mov r12, qword ptr [rsp + 0xb8]
+0x18081cd12: add rsp, 0x80
+0x18081cd19: pop r15
+0x18081cd1b: pop rdi
+0x18081cd1c: pop rsi
+0x18081cd1d: pop rbp
+0x18081cd1e: pop rbx
+0x18081cd1f: ret 
+0x18081cd20: call 0x18024c070  ; 0x24c070
+0x18081cd25: int3 
+0x18081cd26: call 0x18024c080  ; 0x24c080
+0x18081cd2b: int3 
+0x18081cd2c: int3 
+0x18081cd2d: int3 
+0x18081cd2e: int3 
+0x18081cd2f: int3 

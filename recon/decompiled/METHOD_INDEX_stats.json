@@ -1,0 +1,4758 @@
+{
+ "types": 16612,
+ "methods": 144127,
+ "fields": 93267,
+ "properties": 28647,
+ "code_methods": 130932,
+ "no_body": 13195,
+ "unique_code_rvas": 103515,
+ "dcmvp_types": 1685,
+ "dcmvp_methods": 22548,
+ "dcmvp_code": 22450,
+ "dcmvp_fields": 24161,
+ "dcmvp_props": 5081,
+ "assemblies": [
+  {
+   "name": "Assembly-CSharp.dll",
+   "types": 2370,
+   "methods": 26564,
+   "code": 26092
+  },
+  {
+   "name": "mscorlib.dll",
+   "types": 1774,
+   "methods": 12858,
+   "code": 10905
+  },
+  {
+   "name": "UnityEngine.UIElementsModule.dll",
+   "types": 1571,
+   "methods": 10909,
+   "code": 9089
+  },
+  {
+   "name": "UnityEngine.CoreModule.dll",
+   "types": 1014,
+   "methods": 6104,
+   "code": 5617
+  },
+  {
+   "name": "System.dll",
+   "types": 841,
+   "methods": 5304,
+   "code": 4883
+  },
+  {
+   "name": "Unity.InferenceEngine.dll",
+   "types": 829,
+   "methods": 8431,
+   "code": 7874
+  },
+  {
+   "name": "Unity.RenderPipelines.Core.Runtime.dll",
+   "types": 722,
+   "methods": 4953,
+   "code": 4117
+  },
+  {
+   "name": "System.Xml.dll",
+   "types": 669,
+   "methods": 6662,
+   "code": 6393
+  },
+  {
+   "name": "System.Core.dll",
+   "types": 658,
+   "methods": 3368,
+   "code": 2721
+  },
+  {
+   "name": "Unity.InputSystem.dll",
+   "types": 653,
+   "methods": 5859,
+   "code": 5361
+  },
+  {
+   "name": "Unity.RenderPipelines.Universal.Runtime.dll",
+   "types": 561,
+   "methods": 3193,
+   "code": 3145
+  },
+  {
+   "name": "Unity.VisualScripting.Core.dll",
+   "types": 558,
+   "methods": 4940,
+   "code": 3746
+  },
+  {
+   "name": "Newtonsoft.Json.dll",
+   "types": 496,
+   "methods": 4181,
+   "code": 3755
+  },
+  {
+   "name": "Unity.AppUI.dll",
+   "types": 447,
+   "methods": 3745,
+   "code": 3335
+  },
+  {
+   "name": "Evo.UI.dll",
+   "types": 393,
+   "methods": 2791,
+   "code": 2777
+  },
+  {
+   "name": "MagicaClothV2.dll",
+   "types": 361,
+   "methods": 1717,
+   "code": 1513
+  },
+  {
+   "name": "Unity.Collections.dll",
+   "types": 342,
+   "methods": 3528,
+   "code": 1456
+  },
+  {
+   "name": "Unity.RenderPipelines.GPUDriven.Runtime.dll",
+   "types": 241,
+   "methods": 952,
+   "code": 937
+  },
+  {
+   "name": "System.Data.dll",
+   "types": 240,
+   "methods": 3325,
+   "code": 3177
+  },
+  {
+   "name": "UnityEngine.UI.dll",
+   "types": 205,
+   "methods": 1906,
+   "code": 1794
+  },
+  {
+   "name": "Unity.TextMeshPro.dll",
+   "types": 197,
+   "methods": 1822,
+   "code": 1749
+  },
+  {
+   "name": "UnityEngine.PropertiesModule.dll",
+   "types": 165,
+   "methods": 839,
+   "code": 526
+  },
+  {
+   "name": "UnityEngine.TextCoreTextEngineModule.dll",
+   "types": 109,
+   "methods": 752,
+   "code": 725
+  },
+  {
+   "name": "Unity.Mathematics.dll",
+   "types": 104,
+   "methods": 9427,
+   "code": 9427
+  },
+  {
+   "name": "Mono.Security.dll",
+   "types": 104,
+   "methods": 557,
+   "code": 548
+  },
+  {
+   "name": "Unity.Burst.dll",
+   "types": 100,
+   "methods": 3667,
+   "code": 3625
+  },
+  {
+   "name": "UnityEngine.ParticleSystemModule.dll",
+   "types": 61,
+   "methods": 987,
+   "code": 987
+  },
+  {
+   "name": "UnityEngine.AnimationModule.dll",
+   "types": 56,
+   "methods": 323,
+   "code": 323
+  },
+  {
+   "name": "UnityEngine.IMGUIModule.dll",
+   "types": 55,
+   "methods": 900,
+   "code": 900
+  },
+  {
+   "name": "UnityEngine.InputForUIModule.dll",
+   "types": 48,
+   "methods": 241,
+   "code": 210
+  },
+  {
+   "name": "UnityEngine.HierarchyCoreModule.dll",
+   "types": 44,
+   "methods": 281,
+   "code": 268
+  },
+  {
+   "name": "System.Xml.Linq.dll",
+   "types": 38,
+   "methods": 236,
+   "code": 220
+  },
+  {
+   "name": "UnityEngine.UnityAnalyticsCommonModule.dll",
+   "types": 35,
+   "methods": 65,
+   "code": 65
+  },
+  {
+   "name": "UnityEngine.XRModule.dll",
+   "types": 34,
+   "methods": 109,
+   "code": 109
+  },
+  {
+   "name": "UnityEngine.AndroidJNIModule.dll",
+   "types": 33,
+   "methods": 294,
+   "code": 282
+  },
+  {
+   "name": "UnityEngine.PhysicsModule.dll",
+   "types": 32,
+   "methods": 334,
+   "code": 334
+  },
+  {
+   "name": "UnityEngine.SharedInternalsModule.dll",
+   "types": 29,
+   "methods": 66,
+   "code": 66
+  },
+  {
+   "name": "UnityEngine.TextCoreFontEngineModule.dll",
+   "types": 24,
+   "methods": 191,
+   "code": 189
+  },
+  {
+   "name": "Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+   "types": 24,
+   "methods": 2,
+   "code": 2
+  },
+  {
+   "name": "UnityEngine.AudioModule.dll",
+   "types": 23,
+   "methods": 204,
+   "code": 204
+  },
+  {
+   "name": "UnityEngine.AccessibilityModule.dll",
+   "types": 21,
+   "methods": 144,
+   "code": 134
+  },
+  {
+   "name": "UnityEngine.UnityWebRequestModule.dll",
+   "types": 19,
+   "methods": 155,
+   "code": 154
+  },
+  {
+   "name": "UnityEngine.TextRenderingModule.dll",
+   "types": 17,
+   "methods": 80,
+   "code": 80
+  },
+  {
+   "name": "UnityEngine.TerrainModule.dll",
+   "types": 17,
+   "methods": 45,
+   "code": 45
+  },
+  {
+   "name": "CFXRRuntime.dll",
+   "types": 16,
+   "methods": 39,
+   "code": 39
+  },
+  {
+   "name": "UnityEngine.VFXModule.dll",
+   "types": 16,
+   "methods": 42,
+   "code": 39
+  },
+  {
+   "name": "UnityEngine.SubsystemsModule.dll",
+   "types": 16,
+   "methods": 38,
+   "code": 32
+  },
+  {
+   "name": "UnityEngine.VideoModule.dll",
+   "types": 16,
+   "methods": 44,
+   "code": 44
+  },
+  {
+   "name": "UnityEngine.TilemapModule.dll",
+   "types": 15,
+   "methods": 59,
+   "code": 59
+  },
+  {
+   "name": "Unity.AppUI.InternalAPIBridge.dll",
+   "types": 14,
+   "methods": 23,
+   "code": 23
+  },
+  {
+   "name": "System.Numerics.dll",
+   "types": 13,
+   "methods": 155,
+   "code": 155
+  },
+  {
+   "name": "UnityEngine.Physics2DModule.dll",
+   "types": 13,
+   "methods": 100,
+   "code": 100
+  },
+  {
+   "name": "UnityEngine.InputLegacyModule.dll",
+   "types": 13,
+   "methods": 90,
+   "code": 90
+  },
+  {
+   "name": "System.Drawing.dll",
+   "types": 12,
+   "methods": 74,
+   "code": 74
+  },
+  {
+   "name": "Evo.dll",
+   "types": 12,
+   "methods": 12,
+   "code": 12
+  },
+  {
+   "name": "UnityEngine.UIModule.dll",
+   "types": 11,
+   "methods": 167,
+   "code": 166
+  },
+  {
+   "name": "UnityEngine.UnityAnalyticsModule.dll",
+   "types": 11,
+   "methods": 12,
+   "code": 12
+  },
+  {
+   "name": "System.Configuration.dll",
+   "types": 10,
+   "methods": 17,
+   "code": 17
+  },
+  {
+   "name": "Unity.InputSystem.ForUI.dll",
+   "types": 9,
+   "methods": 48,
+   "code": 48
+  },
+  {
+   "name": "UnityEngine.DirectorModule.dll",
+   "types": 9,
+   "methods": 27,
+   "code": 25
+  },
+  {
+   "name": "UnityEngine.AIModule.dll",
+   "types": 7,
+   "methods": 24,
+   "code": 24
+  },
+  {
+   "name": "UnityEngine.InputModule.dll",
+   "types": 7,
+   "methods": 20,
+   "code": 20
+  },
+  {
+   "name": "KinoBloom.Runtime.dll",
+   "types": 7,
+   "methods": 22,
+   "code": 22
+  },
+  {
+   "name": "Unity.RenderPipelines.Core.Runtime.Shared.dll",
+   "types": 7,
+   "methods": 3,
+   "code": 3
+  },
+  {
+   "name": "Unity.Collections.LowLevel.ILSupport.dll",
+   "types": 7,
+   "methods": 4,
+   "code": 2
+  },
+  {
+   "name": "UnityEngine.AssetBundleModule.dll",
+   "types": 5,
+   "methods": 0,
+   "code": 0
+  },
+  {
+   "name": "System.Runtime.Serialization.dll",
+   "types": 5,
+   "methods": 6,
+   "code": 6
+  },
+  {
+   "name": "__Generated",
+   "types": 5,
+   "methods": 3,
+   "code": 2
+  },
+  {
+   "name": "UnityEngine.UnityWebRequestAudioModule.dll",
+   "types": 4,
+   "methods": 16,
+   "code": 16
+  },
+  {
+   "name": "Unity.Burst.Unsafe.dll",
+   "types": 4,
+   "methods": 37,
+   "code": 10
+  },
+  {
+   "name": "UnityEngine.VRModule.dll",
+   "types": 3,
+   "methods": 10,
+   "code": 10
+  },
+  {
+   "name": "UnityEngine.JSONSerializeModule.dll",
+   "types": 2,
+   "methods": 9,
+   "code": 8
+  },
+  {
+   "name": "UnityEngine.ImageConversionModule.dll",
+   "types": 2,
+   "methods": 12,
+   "code": 12
+  },
+  {
+   "name": "UnityEngine.GridModule.dll",
+   "types": 2,
+   "methods": 1,
+   "code": 1
+  },
+  {
+   "name": "UnityEngine.ScreenCaptureModule.dll",
+   "types": 2,
+   "methods": 2,
+   "code": 2
+  },
+  {
+   "name": "UnityEngine.SpriteShapeModule.dll",
+   "types": 2,
+   "methods": 0,
+   "code": 0
+  },
+  {
+   "name": "UnityEngine.dll",
+   "types": 1,
+   "methods": 0,
+   "code": 0
+  }
+ ],
+ "systems": {
+  "Bootstrap / 核心状态机": [
+   {
+    "name": "DesktopCompanionBootstrap",
+    "methods": 20,
+    "code": 20,
+    "fields": 16,
+    "props": 0,
+    "rvas": [
+     "0x35be80",
+     "0x485180",
+     "0x6d2930",
+     "0x3ee3a0",
+     "0x908110",
+     "0x908b80",
+     "0x909f50",
+     "0x316750",
+     "0x9083e0",
+     "0x909620"
+    ]
+   },
+   {
+    "name": "WindowsPresentationBootstrap",
+    "methods": 22,
+    "code": 22,
+    "fields": 12,
+    "props": 1,
+    "rvas": [
+     "0x9769b0",
+     "0x974de0",
+     "0x975620",
+     "0x9757c0",
+     "0x9759c0",
+     "0x976670",
+     "0x9765e0",
+     "0x975530",
+     "0x9746d0",
+     "0x9763e0"
+    ]
+   },
+   {
+    "name": "DesktopCompanionRuntimeUtility",
+    "methods": 22,
+    "code": 20,
+    "fields": 6,
+    "props": 3,
+    "rvas": [
+     "0xb565c0",
+     "0xb55e20",
+     "0xb55e80",
+     "0x3e9af0",
+     "0xb55970",
+     "0xb56570",
+     "0xb55910",
+     "0xb559d0",
+     "0xb55270",
+     "0xb55a70"
+    ]
+   },
+   {
+    "name": "SafeTeardown",
+    "methods": 5,
+    "code": 4,
+    "fields": 1,
+    "props": 0,
+    "rvas": [
+     "0xb6a840",
+     "0xb6aa20",
+     "0xb6a8f0",
+     "0xb6a690"
+    ]
+   },
+   {
+    "name": "DesktopCharacterStateController",
+    "methods": 31,
+    "code": 31,
+    "fields": 16,
+    "props": 4,
+    "rvas": [
+     "0x58b4c0",
+     "0x634910",
+     "0x36d220",
+     "0x634920",
+     "0x634860",
+     "0x6349e0",
+     "0x6347b0",
+     "0x634930",
+     "0x633650",
+     "0x633600"
+    ]
+   },
+   {
+    "name": "CharacterEventDirector",
+    "methods": 26,
+    "code": 26,
+    "fields": 17,
+    "props": 7,
+    "rvas": [
+     "0x3ee1c0",
+     "0x3ee380",
+     "0x413b20",
+     "0x88b1e0",
+     "0x889c90",
+     "0x889ab0",
+     "0x88aee0",
+     "0x889d10",
+     "0x88a260",
+     "0x88ace0"
+    ]
+   },
+   {
+    "name": "GameSceneDirector",
+    "methods": 16,
+    "code": 16,
+    "fields": 19,
+    "props": 1,
+    "rvas": [
+     "0x432490",
+     "0x432540",
+     "0x333940",
+     "0x431ba0",
+     "0x4318f0",
+     "0x431cd0",
+     "0x4319d0",
+     "0x431bb0",
+     "0x431750",
+     "0x431850"
+    ]
+   },
+   {
+    "name": "DesktopCompanionInstanceSuffix",
+    "methods": 7,
+    "code": 7,
+    "fields": 3,
+    "props": 2,
+    "rvas": [
+     "0x90b180",
+     "0x90b130",
+     "0x90ae80",
+     "0x90acf0",
+     "0x439e20",
+     "0x90af60",
+     "0x90b0d0"
+    ]
+   },
+   {
+    "name": "StartupCharacterReveal",
+    "methods": 23,
+    "code": 23,
+    "fields": 19,
+    "props": 5,
+    "rvas": [
+     "0xb72130",
+     "0xb72290",
+     "0xb71fb0",
+     "0xb721d0",
+     "0xb72180",
+     "0xb722f0",
+     "0xb72000",
+     "0xb720e0",
+     "0xb72230",
+     "0xb70e20"
+    ]
+   },
+   {
+    "name": "DesktopCompanionStartupWarmup",
+    "methods": 17,
+    "code": 17,
+    "fields": 17,
+    "props": 4,
+    "rvas": [
+     "0xb57e50",
+     "0xb57f80",
+     "0xb57d90",
+     "0xb57e90",
+     "0xb57dd0",
+     "0xb57ed0",
+     "0xb57e10",
+     "0xb57f20",
+     "0xb57860",
+     "0xb572a0"
+    ]
+   }
+  ],
+  "Touch / 触摸交互": [
+   {
+    "name": "CharacterTouchController",
+    "methods": 26,
+    "code": 26,
+    "fields": 35,
+    "props": 1,
+    "rvas": [
+     "0x609320",
+     "0x6093e0",
+     "0x374830",
+     "0x6084c0",
+     "0x607390",
+     "0x607250",
+     "0x607cd0",
+     "0x608d90",
+     "0x607be0",
+     "0x608560"
+    ]
+   },
+   {
+    "name": "CharacterClickTouchProfile",
+    "methods": 94,
+    "code": 94,
+    "fields": 93,
+    "props": 79,
+    "rvas": [
+     "0x571e20",
+     "0x571e60",
+     "0x572170",
+     "0x572350",
+     "0x572380",
+     "0x571e10",
+     "0x42d5b0",
+     "0x3e9610",
+     "0x571df0",
+     "0x571e00"
+    ]
+   },
+   {
+    "name": "CharacterInteractionController",
+    "methods": 115,
+    "code": 115,
+    "fields": 91,
+    "props": 16,
+    "rvas": [
+     "0x5870c0",
+     "0x587b70",
+     "0x5835c0",
+     "0x371ca0",
+     "0x58a760",
+     "0x58a790",
+     "0x58a7d0",
+     "0x58a740",
+     "0x58a720",
+     "0x58a800"
+    ]
+   },
+   {
+    "name": "TouchAfterglowController",
+    "methods": 13,
+    "code": 13,
+    "fields": 14,
+    "props": 2,
+    "rvas": [
+     "0x439c70",
+     "0x74d890",
+     "0x74d330",
+     "0x74d300",
+     "0x74d700",
+     "0x74cfe0",
+     "0x74d1a0",
+     "0x74d120",
+     "0x74d560",
+     "0x74d630"
+    ]
+   },
+   {
+    "name": "CharacterBodyPartHighlightController",
+    "methods": 13,
+    "code": 13,
+    "fields": 24,
+    "props": 1,
+    "rvas": [
+     "0x544900",
+     "0x5458a0",
+     "0x545440",
+     "0x545f30",
+     "0x545f40",
+     "0x5457b0",
+     "0x545760",
+     "0x5454d0",
+     "0x544960",
+     "0x5457f0"
+    ]
+   },
+   {
+    "name": "CharacterTickleController",
+    "methods": 11,
+    "code": 11,
+    "fields": 31,
+    "props": 0,
+    "rvas": [
+     "0x606360",
+     "0x606360",
+     "0x606c90",
+     "0x606580",
+     "0x606770",
+     "0x6067c0",
+     "0x605fb0",
+     "0x606070",
+     "0x606470",
+     "0x606fe0"
+    ]
+   },
+   {
+    "name": "CharacterClickReactionDatabase",
+    "methods": 16,
+    "code": 16,
+    "fields": 6,
+    "props": 5,
+    "rvas": [
+     "0x371cd0",
+     "0x34f560",
+     "0x34f550",
+     "0x36d210",
+     "0x54b1c0",
+     "0x54a6b0",
+     "0x54b0f0",
+     "0x54a8b0",
+     "0x54ad50",
+     "0x54ab60"
+    ]
+   },
+   {
+    "name": "CharacterClickReactionEntry",
+    "methods": 50,
+    "code": 50,
+    "fields": 42,
+    "props": 40,
+    "rvas": [
+     "0x36d0d0",
+     "0x371c00",
+     "0x39e890",
+     "0x437340",
+     "0x36d200",
+     "0x437350",
+     "0x345f70",
+     "0x345f80",
+     "0x3b7ff0",
+     "0x3b8050"
+    ]
+   },
+   {
+    "name": "CharacterTouchReactionMix",
+    "methods": 10,
+    "code": 10,
+    "fields": 7,
+    "props": 2,
+    "rvas": [
+     "0x371cc0",
+     "0x57dcd0",
+     "0x34f540",
+     "0x34f580",
+     "0x60a3e0",
+     "0x60a050",
+     "0x6098d0",
+     "0x6095c0",
+     "0x609ff0",
+     "0x60a770"
+    ]
+   },
+   {
+    "name": "CharacterTouchEvent",
+    "methods": 10,
+    "code": 10,
+    "fields": 8,
+    "props": 9,
+    "rvas": [
+     "0x6094a0",
+     "0x36d690",
+     "0x609520",
+     "0x36d680",
+     "0x6095a0",
+     "0x487f50",
+     "0x34f560",
+     "0x436a80",
+     "0x437350",
+     "0x371cc0"
+    ]
+   },
+   {
+    "name": "TouchPartMix",
+    "methods": 4,
+    "code": 4,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x3159e0",
+     "0x333940",
+     "0x614bb0",
+     "0x614c10"
+    ]
+   },
+   {
+    "name": "CharacterClickEffectController",
+    "methods": 19,
+    "code": 19,
+    "fields": 16,
+    "props": 0,
+    "rvas": [
+     "0x34f5b0",
+     "0x547560",
+     "0x54a280",
+     "0x54a060",
+     "0x548e80",
+     "0x549ff0",
+     "0x548f60",
+     "0x549f50",
+     "0x549720",
+     "0x549bd0"
+    ]
+   },
+   {
+    "name": "MassageInteractionBlocker",
+    "methods": 8,
+    "code": 8,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x34f550",
+     "0x34f590",
+     "0x538b50",
+     "0x7e04e0",
+     "0x7e0580",
+     "0x7e0610",
+     "0x7e04f0",
+     "0x3160c0"
+    ]
+   }
+  ],
+  "Reaction / 反应": [
+   {
+    "name": "CharacterReactionController",
+    "methods": 480,
+    "code": 480,
+    "fields": 356,
+    "props": 121,
+    "rvas": [
+     "0x342c10",
+     "0x371cc0",
+     "0x598540",
+     "0x36d220",
+     "0x39e950",
+     "0x45cb80",
+     "0x3ea660",
+     "0x5785e0",
+     "0x5b28f0",
+     "0x5b1580"
+    ]
+   },
+   {
+    "name": "ReactionExpressionController",
+    "methods": 43,
+    "code": 43,
+    "fields": 20,
+    "props": 5,
+    "rvas": [
+     "0x34f560",
+     "0xb62a70",
+     "0xb62b00",
+     "0x3b85b0",
+     "0x56a750",
+     "0x3b0e10",
+     "0x7c9bd0",
+     "0x35be80",
+     "0xb5ff20",
+     "0xb60ef0"
+    ]
+   },
+   {
+    "name": "CharacterReactionAudioController",
+    "methods": 78,
+    "code": 78,
+    "fields": 35,
+    "props": 17,
+    "rvas": [
+     "0x34f550",
+     "0x5bf700",
+     "0x5bf460",
+     "0x5bf5d0",
+     "0x5bf570",
+     "0x5bc720",
+     "0x5bc790",
+     "0x5bf500",
+     "0x371bc0",
+     "0x5bc840"
+    ]
+   },
+   {
+    "name": "CharacterReactionDatabase",
+    "methods": 5,
+    "code": 5,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x333940",
+     "0x34f560",
+     "0x5bfaf0",
+     "0x5bf720",
+     "0x5bfc00"
+    ]
+   },
+   {
+    "name": "CharacterReactionDefinition",
+    "methods": 15,
+    "code": 15,
+    "fields": 12,
+    "props": 12,
+    "rvas": [
+     "0x36d0d0",
+     "0x371cd0",
+     "0x42e810",
+     "0x34f560",
+     "0x36d200",
+     "0x5bfde0",
+     "0x36d220",
+     "0x36d0c0",
+     "0x5bfe50",
+     "0x439ca0"
+    ]
+   },
+   {
+    "name": "ReactionExpressionDatabase",
+    "methods": 6,
+    "code": 6,
+    "fields": 1,
+    "props": 2,
+    "rvas": [
+     "0x333940",
+     "0x333940",
+     "0xb6a4a0",
+     "0xb6a1f0",
+     "0xb6a3b0",
+     "0xb6a610"
+    ]
+   },
+   {
+    "name": "ReactionExpressionAssignment",
+    "methods": 18,
+    "code": 18,
+    "fields": 13,
+    "props": 14,
+    "rvas": [
+     "0x487fd0",
+     "0x326be0",
+     "0x371cd0",
+     "0x677b40",
+     "0xb69fb0",
+     "0x36d210",
+     "0x36d220",
+     "0x39e950",
+     "0x42e7a0",
+     "0xb69fa0"
+    ]
+   },
+   {
+    "name": "ReactionMonologueController",
+    "methods": 31,
+    "code": 31,
+    "fields": 39,
+    "props": 11,
+    "rvas": [
+     "0x3b7ff0",
+     "0x706260",
+     "0x6023a0",
+     "0x706240",
+     "0x706210",
+     "0x7039f0",
+     "0x7039a0",
+     "0x706110",
+     "0x373810",
+     "0x366010"
+    ]
+   },
+   {
+    "name": "ActivityReactionTable",
+    "methods": 24,
+    "code": 24,
+    "fields": 14,
+    "props": 1,
+    "rvas": [
+     "0x6c5450",
+     "0x6c5f50",
+     "0x6c44a0",
+     "0x6c5770",
+     "0x6c2b50",
+     "0x6c3200",
+     "0x6c3970",
+     "0x6c4600",
+     "0x6c43f0",
+     "0x6c4550"
+    ]
+   },
+   {
+    "name": "CharacterReactionAssetDatabase",
+    "methods": 7,
+    "code": 7,
+    "fields": 4,
+    "props": 0,
+    "rvas": [
+     "0x5bbae0",
+     "0x5bbaf0",
+     "0x5bb710",
+     "0x5bb9b0",
+     "0x5bb330",
+     "0x5bb7f0",
+     "0x5bbb00"
+    ]
+   },
+   {
+    "name": "ReactionExpressionIdEntry",
+    "methods": 4,
+    "code": 4,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x36d0d0",
+     "0x371cd0",
+     "0x5d0ed0",
+     "0x317da0"
+    ]
+   },
+   {
+    "name": "ReactionAnimationIdEntry",
+    "methods": 5,
+    "code": 5,
+    "fields": 4,
+    "props": 4,
+    "rvas": [
+     "0x36d0d0",
+     "0x333940",
+     "0x34f560",
+     "0x34f550",
+     "0x317da0"
+    ]
+   }
+  ],
+  "Expression / 表情": [
+   {
+    "name": "CharacterExpressionController",
+    "methods": 58,
+    "code": 58,
+    "fields": 41,
+    "props": 13,
+    "rvas": [
+     "0x576b10",
+     "0x576af0",
+     "0x3b0f70",
+     "0x3b0f50",
+     "0x576bb0",
+     "0x36d210",
+     "0x576bf0",
+     "0x3493b0",
+     "0x576b20",
+     "0x576b40"
+    ]
+   },
+   {
+    "name": "CharacterExpressionDatabase",
+    "methods": 10,
+    "code": 10,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x333940",
+     "0x5778b0",
+     "0x577800",
+     "0x577650",
+     "0x577720",
+     "0x576db0",
+     "0x576e40",
+     "0x576ef0",
+     "0x577330",
+     "0x5779c0"
+    ]
+   },
+   {
+    "name": "CharacterExpressionDefinition",
+    "methods": 30,
+    "code": 30,
+    "fields": 22,
+    "props": 22,
+    "rvas": [
+     "0x3159e0",
+     "0x578560",
+     "0x578520",
+     "0x36d200",
+     "0x436a90",
+     "0x36d210",
+     "0x36d220",
+     "0x36d0c0",
+     "0x439ca0",
+     "0x5785d0"
+    ]
+   },
+   {
+    "name": "CharacterExpressionLegacyIds",
+    "methods": 4,
+    "code": 4,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x57a7b0",
+     "0x578750",
+     "0x578640",
+     "0x578820"
+    ]
+   },
+   {
+    "name": "FaceRednessPolicy",
+    "methods": 3,
+    "code": 3,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x58c030",
+     "0x58be30",
+     "0x58bf30"
+    ]
+   },
+   {
+    "name": "CharacterExpressionType",
+    "methods": 0,
+    "code": 0,
+    "fields": 16,
+    "props": 0,
+    "rvas": []
+   },
+   {
+    "name": "CharacterExpressionCategory",
+    "methods": 0,
+    "code": 0,
+    "fields": 11,
+    "props": 0,
+    "rvas": []
+   },
+   {
+    "name": "IntimateExpressionProfile",
+    "methods": 4,
+    "code": 4,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x333940",
+     "0x747920",
+     "0x7479d0",
+     "0x747aa0"
+    ]
+   },
+   {
+    "name": "IntimateExpressionPreset",
+    "methods": 5,
+    "code": 5,
+    "fields": 3,
+    "props": 3,
+    "rvas": [
+     "0x3159e0",
+     "0x333940",
+     "0x34f560",
+     "0x747790",
+     "0x7478a0"
+    ]
+   },
+   {
+    "name": "ReactionToneTable",
+    "methods": 4,
+    "code": 4,
+    "fields": 7,
+    "props": 0,
+    "rvas": [
+     "0x706280",
+     "0x706650",
+     "0x7067d0",
+     "0x7068a0"
+    ]
+   }
+  ],
+  "LipSync / 口型": [
+   {
+    "name": "AudioLipSyncController",
+    "methods": 618,
+    "code": 618,
+    "fields": 548,
+    "props": 163,
+    "rvas": [
+     "0x3e87c0",
+     "0x3e8720",
+     "0x3e87c0",
+     "0x3e8720",
+     "0x3e9840",
+     "0x3d2e20",
+     "0x3e84e0",
+     "0x3ea660",
+     "0x3d14b0",
+     "0x3e94c0"
+    ]
+   },
+   {
+    "name": "AudioLipSyncPcmAnalyzer",
+    "methods": 20,
+    "code": 20,
+    "fields": 23,
+    "props": 3,
+    "rvas": [
+     "0x404e70",
+     "0x404e80",
+     "0x365100",
+     "0x403230",
+     "0x404a30",
+     "0x403040",
+     "0x401eb0",
+     "0x4048f0",
+     "0x403f60",
+     "0x404040"
+    ]
+   },
+   {
+    "name": "AudioLipSyncWasapiCapture",
+    "methods": 49,
+    "code": 47,
+    "fields": 43,
+    "props": 7,
+    "rvas": [
+     "0x40c0a0",
+     "0x40c040",
+     "0x40c0b0",
+     "0x40bff0",
+     "0x40c010",
+     "0x40b6c0",
+     "0x408c50",
+     "0x40c030",
+     "0x40c0d0",
+     "0x40c060"
+    ]
+   },
+   {
+    "name": "AudioLipSyncFileSource",
+    "methods": 39,
+    "code": 39,
+    "fields": 22,
+    "props": 14,
+    "rvas": [
+     "0x3edc70",
+     "0x3edd00",
+     "0x3edc80",
+     "0x371ca0",
+     "0x3ee2d0",
+     "0x3edbe0",
+     "0x3b8070",
+     "0x3ee390",
+     "0x31ce80",
+     "0x3ee3a0"
+    ]
+   },
+   {
+    "name": "CharacterLipSyncController",
+    "methods": 16,
+    "code": 16,
+    "fields": 17,
+    "props": 4,
+    "rvas": [
+     "0x40e1b0",
+     "0x40e1a0",
+     "0x40e1f0",
+     "0x38c250",
+     "0x40da50",
+     "0x40dc80",
+     "0x40cdc0",
+     "0x40da40",
+     "0x40d640",
+     "0x40df30"
+    ]
+   },
+   {
+    "name": "AvatarMicLipSync",
+    "methods": 14,
+    "code": 14,
+    "fields": 25,
+    "props": 6,
+    "rvas": [
+     "0x4429e0",
+     "0x439ca0",
+     "0x442b20",
+     "0x439c70",
+     "0x442b30",
+     "0x4354b0",
+     "0x442b10",
+     "0x371bd0",
+     "0x442a80",
+     "0x4426c0"
+    ]
+   },
+   {
+    "name": "AudioLipSyncVocalModel",
+    "methods": 11,
+    "code": 11,
+    "fields": 23,
+    "props": 1,
+    "rvas": [
+     "0x405a40",
+     "0x405410",
+     "0x4053e0",
+     "0x405350",
+     "0x4050a0",
+     "0x405680",
+     "0x404e90",
+     "0x405750",
+     "0x405440",
+     "0x405940"
+    ]
+   },
+   {
+    "name": "AudioLipSyncEmotionProfile",
+    "methods": 7,
+    "code": 7,
+    "fields": 4,
+    "props": 4,
+    "rvas": [
+     "0x3159e0",
+     "0x333940",
+     "0x34f560",
+     "0x34f550",
+     "0x400cf0",
+     "0x400930",
+     "0x4011a0"
+    ]
+   },
+   {
+    "name": "AudioLipSyncCueRecorder",
+    "methods": 28,
+    "code": 28,
+    "fields": 15,
+    "props": 7,
+    "rvas": [
+     "0x3ec470",
+     "0x3ec480",
+     "0x3a3dd0",
+     "0x3ec490",
+     "0x3ec380",
+     "0x3eb710",
+     "0x3ebf40",
+     "0x3ec1e0",
+     "0x3ec350",
+     "0x3ec320"
+    ]
+   },
+   {
+    "name": "AudioLipSyncCueSaveData",
+    "methods": 1,
+    "code": 1,
+    "fields": 3,
+    "props": 0,
+    "rvas": [
+     "0x993eb0"
+    ]
+   },
+   {
+    "name": "AudioLipSyncMath",
+    "methods": 3,
+    "code": 3,
+    "fields": 1,
+    "props": 0,
+    "rvas": [
+     "0x401c50",
+     "0x401c70",
+     "0x401c90"
+    ]
+   },
+   {
+    "name": "AudioLipSyncBlendShapeBinding",
+    "methods": 6,
+    "code": 6,
+    "fields": 4,
+    "props": 4,
+    "rvas": [
+     "0x3159e0",
+     "0x333940",
+     "0x34f560",
+     "0x36d200",
+     "0x4007f0",
+     "0x4008d0"
+    ]
+   },
+   {
+    "name": "AudioLipSyncPanels",
+    "methods": 5,
+    "code": 5,
+    "fields": 0,
+    "props": 0,
+    "rvas": [
+     "0x401e60",
+     "0x401cd0",
+     "0x401e00",
+     "0x401cf0",
+     "0x401d60"
+    ]
+   },
+   {
+    "name": "AudioLipSyncRuntimeState",
+    "methods": 0,
+    "code": 0,
+    "fields": 5,
+    "props": 0,
+    "rvas": []
+   }
+  ],
+  "Gaze / 视线": [
+   {
+    "name": "CharacterGazeController",
+    "methods": 16,
+    "code": 16,
+    "fields": 16,
+    "props": 2,
+    "rvas": [
+     "0x371cc0",
+     "0x39e670",
+     "0x57ce70",
+     "0x57cd90",
+     "0x57cec0",
+     "0x57d500",
+     "0x57dcd0",
+     "0x57dcc0",
+     "0x57dca0",
+     "0x57d6f0"
+    ]
+   },
+   {
+    "name": "MouseLookAtController",
+    "methods": 37,
+    "code": 37,
+    "fields": 40,
+    "props": 10,
+    "rvas": [
+     "0x36d220",
+     "0x638690",
+     "0x6386e0",
+     "0x40cd90",
+     "0x638760",
+     "0x39e680",
+     "0x6387c0",
+     "0x638750",
+     "0x638790",
+     "0x638740"
+    ]
+   },
+   {
+    "name": "GazeMode",
+    "methods": 0,
+    "code": 0,
+    "fields": 4,
+    "props": 0,
+    "rvas": []
+   },
+   {
+    "name": "CharacterClickTouchProfile",
+    "methods": 94,
+    "code": 94,
+    "fields": 93,
+    "props": 79,
+    "rvas": [
+     "0x571e20",
+     "0x571e60",
+     "0x572170",
+     "0x572350",
+     "0x572380",
+     "0x571e10",
+     "0x42d5b0",
+     "0x3e9610",
+     "0x571df0",
+     "0x571e00"
+    ]
+   }
+  ],
+  "Mode / 模式切换": [
+   {
+    "name": "DesktopCompanionModeController",
+    "methods": 27,
+    "code": 27,
+    "fields": 14,
+    "props": 4,
+    "rvas": [
+     "0x40cdb0",
+     "0xb52120",
+     "0xb520f0",
+     "0xb52130",
+     "0xb509a0",
+     "0xb52040",
+     "0xb52170",
+     "0xb50750",
+     "0xb51f10",
+     "0xb50f00"
+    ]
+   },
+   {
+    "name": "DesktopCompanionContentMode",
+    "methods": 16,
+    "code": 16,
+    "fields": 2,
+    "props": 7,
+    "rvas": [
+     "0x5ffaa0",
+     "0xb50470",
+     "0xb50420",
+     "0xb4fdd0",
+     "0xb503e0",
+     "0xb4fd40",
+     "0xb50390",
+     "0xb505f0",
+     "0xb50150",
+     "0xb504e0"
+    ]
+   },
+   {
+    "name": "AvatarModeController",
+    "methods": 133,
+    "code": 133,
+    "fields": 154,
+    "props": 30,
+    "rvas": [
+     "0x44c3a0",
+     "0x452b80",
+     "0x450570",
+     "0x4480b0",
+     "0x44ed20",
+     "0x452c50",
+     "0x453590",
+     "0x44f420",
+     "0x44a430",
+     "0x448ea0"
+    ]
+   },
+   {
+    "name": "BongoModeController",
+    "methods": 56,
+    "code": 56,
+    "fields": 66,
+    "props": 6,
+    "rvas": [
+     "0x540ea0",
+     "0x540bf0",
+     "0x540110",
+     "0x53e070",
+     "0x53cd20",
+     "0x540b20",
+     "0x540ad0",
+     "0x540b80",
+     "0x53f070",
+     "0x53d720"
+    ]
+   },
+   {
+    "name": "ViewingModeController",
+    "methods": 40,
+    "code": 40,
+    "fields": 25,
+    "props": 7,
+    "rvas": [
+     "0x34f560",
+     "0x8fd6b0",
+     "0x374840",
+     "0x4657b0",
+     "0x859f10",
+     "0x85a000",
+     "0x371bc0",
+     "0x8fd540",
+     "0x8fd6c0",
+     "0x8fd600"
+    ]
+   },
+   {
+    "name": "WindowModeController",
+    "methods": 154,
+    "code": 154,
+    "fields": 128,
+    "props": 7,
+    "rvas": [
+     "0x967be0",
+     "0x9708a0",
+     "0x970800",
+     "0x970990",
+     "0x970a30",
+     "0x9709e0",
+     "0x970a90",
+     "0x962ec0",
+     "0x968830",
+     "0x36d200"
+    ]
+   },
+   {
+    "name": "CharacterPlacementModeController",
+    "methods": 19,
+    "code": 19,
+    "fields": 22,
+    "props": 3,
+    "rvas": [
+     "0x5b4a00",
+     "0x5b4ca0",
+     "0x5b4ab0",
+     "0x5b4d50",
+     "0x5b4c60",
+     "0x5b4c80",
+     "0x5b4b60",
+     "0x5b4010",
+     "0x5b4290",
+     "0x5b4510"
+    ]
+   },
+   {
+    "name": "DesktopCharacterMode",
+    "methods": 0,
+    "code": 0,
+    "fields": 5,
+    "props": 0,
+    "rvas": []
+   },
+   {
+    "name": "ModeToolPalette",
+    "methods": 179,
+    "code": 179,
+    "fields": 199,
+    "props": 22,
+    "rvas": [
+     "0xafaad0",
+     "0xafab70",
+     "0xaf0b20",
+     "0xaf80c0",
+     "0xb046c0",
+     "0xb01670",
+     "0xb015d0",
+     "0xb01620",
+     "0xaf19b0",
+     "0xaf9a40"
+    ]
+   },
+   {
+    "name": "DesktopCompanionMuteMode",
+    "methods": 22,
+    "code": 22,
+    "fields": 6,
+    "props": 6,
+    "rvas": [
+     "0xb52f00",
+     "0xb533e0",
+     "0xb52b20",
+     "0xb53110",
+     "0xb530c0",
+     "0xb53440",
+     "0xb52e60",
+     "0xb53320",
+     "0xb52eb0",
+     "0xb53380"
+    ]
+   },
+   {
+    "name": "AmaeModeCatalog",
+    "methods": 6,
+    "code": 6,
+    "fields": 6,
+    "props": 1,
+    "rvas": [
+     "0x5356d0",
+     "0x5351d0",
+     "0x534870",
+     "0x5349e0",
+     "0x534a40",
+     "0x5355f0"
+    ]
+   },
+   {
+    "name": "AmaeModeStage",
+    "methods": 13,
+    "code": 13,
+    "fields": 19,
+    "props": 1,
+    "rvas": [
+     "0x538380",
+     "0x537200",
+     "0x536c10",
+     "0x537190",
+     "0x536d70",
+     "0x538070",
+     "0x538010",
+     "0x536380",
+     "0x5376b0",
+     "0x537d60"
+    ]
+   },
+   {
+    "name": "FeatureStageTakeover",
+    "methods": 2,
+    "code": 2,
+    "fields": 0,
+    "props": 0,
+    "rvas": [
+     "0xb581f0",
+     "0xb57fc0"
+    ]
+   },
+   {
+    "name": "ViewingPresetSaveData",
+    "methods": 2,
+    "code": 2,
+    "fields": 13,
+    "props": 0,
+    "rvas": [
+     "0x9ae030",
+     "0x9ae190"
+    ]
+   }
+  ],
+  "FeatureUI / 主界面": [
+   {
+    "name": "DesktopCompanionFeatureUIController",
+    "methods": 961,
+    "code": 961,
+    "fields": 508,
+    "props": 107,
+    "rvas": [
+     "0x49fdb0",
+     "0x49fa50",
+     "0x492e80",
+     "0x492d80",
+     "0x4a03c0",
+     "0x51c150",
+     "0x50ded0",
+     "0x521b60",
+     "0x5269a0",
+     "0x4d7a50"
+    ]
+   },
+   {
+    "name": "DesktopCompanionUIController",
+    "methods": 215,
+    "code": 215,
+    "fields": 125,
+    "props": 56,
+    "rvas": [
+     "0xa4a130",
+     "0xa49c50",
+     "0xa4a770",
+     "0xa4a0e0",
+     "0xa49f80",
+     "0x54c590",
+     "0xa4a620",
+     "0xa49f10",
+     "0x459d40",
+     "0xa4a750"
+    ]
+   },
+   {
+    "name": "DesktopCompanionUITheme",
+    "methods": 95,
+    "code": 95,
+    "fields": 88,
+    "props": 26,
+    "rvas": [
+     "0xa57970",
+     "0xa572d0",
+     "0xa57900",
+     "0xa574a0",
+     "0xa57400",
+     "0xa57610",
+     "0xa57210",
+     "0x385340",
+     "0xa57890",
+     "0xa57c80"
+    ]
+   },
+   {
+    "name": "DesktopCompanionUiSkin",
+    "methods": 19,
+    "code": 19,
+    "fields": 7,
+    "props": 8,
+    "rvas": [
+     "0xa58db0",
+     "0xa59250",
+     "0xa58eb0",
+     "0xa58300",
+     "0xa58ca0",
+     "0xa592b0",
+     "0xa58190",
+     "0xa58e00",
+     "0xa58240",
+     "0x68c120"
+    ]
+   },
+   {
+    "name": "FeatureHelpPanel",
+    "methods": 70,
+    "code": 70,
+    "fields": 57,
+    "props": 15,
+    "rvas": [
+     "0x6c2550",
+     "0x3f9ed0",
+     "0x7b4c50",
+     "0xae2150",
+     "0xae22a0",
+     "0x364e90",
+     "0xae21f0",
+     "0xae0660",
+     "0xadd130",
+     "0xadf3e0"
+    ]
+   },
+   {
+    "name": "ModeToolPalette",
+    "methods": 179,
+    "code": 179,
+    "fields": 199,
+    "props": 22,
+    "rvas": [
+     "0xafaad0",
+     "0xafab70",
+     "0xaf0b20",
+     "0xaf80c0",
+     "0xb046c0",
+     "0xb01670",
+     "0xb015d0",
+     "0xb01620",
+     "0xaf19b0",
+     "0xaf9a40"
+    ]
+   },
+   {
+    "name": "AffectionHoverUIController",
+    "methods": 171,
+    "code": 171,
+    "fields": 279,
+    "props": 26,
+    "rvas": [
+     "0xa17fd0",
+     "0xa17d20",
+     "0xa17c70",
+     "0xa17e80",
+     "0xa11e90",
+     "0xa17de0",
+     "0xa17b40",
+     "0xa17a90",
+     "0x40c030",
+     "0xa17980"
+    ]
+   },
+   {
+    "name": "DesktopCompanionUiAction",
+    "methods": 6,
+    "code": 6,
+    "fields": 5,
+    "props": 5,
+    "rvas": [
+     "0xad4730",
+     "0x82b080",
+     "0x538a70",
+     "0x36d0d0",
+     "0x371d70",
+     "0x58c840"
+    ]
+   },
+   {
+    "name": "DesktopCompanionUIAudioController",
+    "methods": 20,
+    "code": 20,
+    "fields": 8,
+    "props": 3,
+    "rvas": [
+     "0xa3a090",
+     "0xa3a170",
+     "0xa39c00",
+     "0x34f560",
+     "0x34f550",
+     "0x40cdb0",
+     "0x437360",
+     "0xa39460",
+     "0xa39e10",
+     "0xa39810"
+    ]
+   },
+   {
+    "name": "DesktopCompanionDialogPlacement",
+    "methods": 18,
+    "code": 18,
+    "fields": 4,
+    "props": 0,
+    "rvas": [
+     "0xa34a70",
+     "0xa35700",
+     "0xa35ac0",
+     "0xa35060",
+     "0xa355b0",
+     "0xa35e80",
+     "0xa35c50",
+     "0xa35310",
+     "0xa34eb0",
+     "0xa348b0"
+    ]
+   },
+   {
+    "name": "DesktopCompanionLoadingScreen",
+    "methods": 18,
+    "code": 18,
+    "fields": 29,
+    "props": 3,
+    "rvas": [
+     "0xa38d60",
+     "0xa39270",
+     "0xa39110",
+     "0xa39130",
+     "0xa38cd0",
+     "0xa375f0",
+     "0xa37b70",
+     "0xa37790",
+     "0xa38030",
+     "0xa38e50"
+    ]
+   },
+   {
+    "name": "EvoUiRoot",
+    "methods": 69,
+    "code": 69,
+    "fields": 44,
+    "props": 12,
+    "rvas": [
+     "0xad3bf0",
+     "0xad4040",
+     "0xacb270",
+     "0xacc6c0",
+     "0xacf5a0",
+     "0xacab10",
+     "0xacc5a0",
+     "0xacb110",
+     "0xaccfa0",
+     "0xaccea0"
+    ]
+   },
+   {
+    "name": "EvoMainMenuPanel",
+    "methods": 79,
+    "code": 79,
+    "fields": 63,
+    "props": 12,
+    "rvas": [
+     "0xa92ba0",
+     "0xa92d90",
+     "0xa92cd0",
+     "0xa92c10",
+     "0xa92ae0",
+     "0xa92a20",
+     "0xa929b0",
+     "0x3e9af0",
+     "0xa92970",
+     "0xa92960"
+    ]
+   },
+   {
+    "name": "EvoSettingsPanel",
+    "methods": 118,
+    "code": 118,
+    "fields": 98,
+    "props": 18,
+    "rvas": [
+     "0x3e9af0",
+     "0xab4020",
+     "0xab3f40",
+     "0xab3fb0",
+     "0xab42c0",
+     "0xab3cd0",
+     "0xab4170",
+     "0xab3c60",
+     "0xab4330",
+     "0xab3b80"
+    ]
+   },
+   {
+    "name": "EvoPanelBase",
+    "methods": 56,
+    "code": 56,
+    "fields": 22,
+    "props": 18,
+    "rvas": [
+     "0x365100",
+     "0x366010",
+     "0x366010",
+     "0xaa1f70",
+     "0x342c10",
+     "0x342c10",
+     "0x342c10",
+     "0x342c10",
+     "0x342c10",
+     "0x316750"
+    ]
+   }
+  ],
+  "Reward / 奖励演出": [
+   {
+    "name": "RewardSceneController",
+    "methods": 149,
+    "code": 149,
+    "fields": 114,
+    "props": 37,
+    "rvas": [
+     "0x34f560",
+     "0x331480",
+     "0x42d600",
+     "0x46ee50",
+     "0x470b20",
+     "0x81bb90",
+     "0x6745d0",
+     "0x821710",
+     "0x756850",
+     "0x364e90"
+    ]
+   },
+   {
+    "name": "RewardSceneDefinition",
+    "methods": 46,
+    "code": 46,
+    "fields": 34,
+    "props": 41,
+    "rvas": [
+     "0x36d0d0",
+     "0x333940",
+     "0x823000",
+     "0x822f70",
+     "0x36d0c0",
+     "0x371ca0",
+     "0x364e90",
+     "0x31ce80",
+     "0x365100",
+     "0x365120"
+    ]
+   },
+   {
+    "name": "RewardSceneDatabase",
+    "methods": 7,
+    "code": 7,
+    "fields": 4,
+    "props": 2,
+    "rvas": [
+     "0x8228f0",
+     "0x333940",
+     "0x8225c0",
+     "0x8225f0",
+     "0x822530",
+     "0x822440",
+     "0x822820"
+    ]
+   },
+   {
+    "name": "RewardLoopController",
+    "methods": 33,
+    "code": 33,
+    "fields": 9,
+    "props": 6,
+    "rvas": [
+     "0x31ce80",
+     "0x8182a0",
+     "0x818210",
+     "0x36d220",
+     "0x34f560",
+     "0x818100",
+     "0x818190",
+     "0x816ca0",
+     "0x816fa0",
+     "0x817c40"
+    ]
+   },
+   {
+    "name": "RewardResultPanel",
+    "methods": 14,
+    "code": 14,
+    "fields": 24,
+    "props": 1,
+    "rvas": [
+     "0x5785d0",
+     "0xa1c560",
+     "0xa1c090",
+     "0xa1c0b0",
+     "0x3fcd00",
+     "0xa1c150",
+     "0xa1bf60",
+     "0xa1b670",
+     "0xa1b860",
+     "0xa1bbd0"
+    ]
+   },
+   {
+    "name": "RewardVoiceController",
+    "methods": 22,
+    "code": 22,
+    "fields": 9,
+    "props": 2,
+    "rvas": [
+     "0x82ae40",
+     "0x8295b0",
+     "0x82a130",
+     "0x8295c0",
+     "0x829d90",
+     "0x829d50",
+     "0x82ae30",
+     "0x829db0",
+     "0x82aef0",
+     "0x829ef0"
+    ]
+   },
+   {
+    "name": "RewardScenePlaybackState",
+    "methods": 10,
+    "code": 10,
+    "fields": 3,
+    "props": 3,
+    "rvas": [
+     "0x823830",
+     "0x8238d0",
+     "0x823880",
+     "0x823940",
+     "0x823460",
+     "0x8237a0",
+     "0x8232c0",
+     "0x8235b0",
+     "0x8231a0",
+     "0x823700"
+    ]
+   },
+   {
+    "name": "RewardSensitivityMeterController",
+    "methods": 38,
+    "code": 38,
+    "fields": 54,
+    "props": 11,
+    "rvas": [
+     "0x826170",
+     "0x828cd0",
+     "0x828cc0",
+     "0x572050",
+     "0x5d0a80",
+     "0x828cf0",
+     "0x828da0",
+     "0x8271f0",
+     "0x824410",
+     "0x8243f0"
+    ]
+   },
+   {
+    "name": "RewardSensitivityConfig",
+    "methods": 20,
+    "code": 20,
+    "fields": 17,
+    "props": 14,
+    "rvas": [
+     "0x824350",
+     "0x824330",
+     "0x8243b0",
+     "0x824360",
+     "0x824340",
+     "0x824370",
+     "0x34f550",
+     "0x36d210",
+     "0x36d220",
+     "0x8243c0"
+    ]
+   },
+   {
+    "name": "RewardSensitivitySourceRegistry",
+    "methods": 5,
+    "code": 5,
+    "fields": 1,
+    "props": 0,
+    "rvas": [
+     "0x829290",
+     "0x8291b0",
+     "0x829350",
+     "0x828fd0",
+     "0x8293e0"
+    ]
+   },
+   {
+    "name": "TreasureChestOpeningController",
+    "methods": 116,
+    "code": 116,
+    "fields": 83,
+    "props": 27,
+    "rvas": [
+     "0xa258a0",
+     "0xa21470",
+     "0xa21410",
+     "0xa21520",
+     "0xa28d50",
+     "0x5b1a40",
+     "0xa28e80",
+     "0xa28da0",
+     "0xa28e40",
+     "0xa28f60"
+    ]
+   },
+   {
+    "name": "DesktopCompanionTreasureController",
+    "methods": 96,
+    "code": 96,
+    "fields": 30,
+    "props": 21,
+    "rvas": [
+     "0x34f560",
+     "0x34f550",
+     "0x9d5a80",
+     "0x9d54c0",
+     "0x9d52f0",
+     "0x9d5180",
+     "0x9d54b0",
+     "0x6c24a0",
+     "0x9d56e0",
+     "0x9d5320"
+    ]
+   },
+   {
+    "name": "DesktopCompanionRewardCatalog",
+    "methods": 7,
+    "code": 7,
+    "fields": 4,
+    "props": 2,
+    "rvas": [
+     "0xb54930",
+     "0x333940",
+     "0x8225c0",
+     "0xb54630",
+     "0xb545a0",
+     "0xb544e0",
+     "0xb54860"
+    ]
+   },
+   {
+    "name": "DesktopCompanionRewardCatalogEntry",
+    "methods": 15,
+    "code": 15,
+    "fields": 12,
+    "props": 12,
+    "rvas": [
+     "0x36d0d0",
+     "0x371c00",
+     "0xa18fd0",
+     "0xa18d30",
+     "0x39e890",
+     "0xa18f80",
+     "0x371cc0",
+     "0x39e670",
+     "0xa19120",
+     "0xa18f60"
+    ]
+   },
+   {
+    "name": "LevelUpRewardController",
+    "methods": 18,
+    "code": 18,
+    "fields": 22,
+    "props": 1,
+    "rvas": [
+     "0xa1b090",
+     "0xa1b1a0",
+     "0xa1afd0",
+     "0xa1b0e0",
+     "0xa1a0d0",
+     "0x60b740",
+     "0xa1a420",
+     "0xa1a410",
+     "0xa1a180",
+     "0xa1a7c0"
+    ]
+   }
+  ],
+  "Conversation / 对话与 AI": [
+   {
+    "name": "ConversationController",
+    "methods": 61,
+    "code": 61,
+    "fields": 45,
+    "props": 12,
+    "rvas": [
+     "0x6c9850",
+     "0x6d45b0",
+     "0x3b0e10",
+     "0x34f560",
+     "0x371bc0",
+     "0x3a3d70",
+     "0x6d42f0",
+     "0x545f30",
+     "0x6d4220",
+     "0x640580"
+    ]
+   },
+   {
+    "name": "ConversationDatabase",
+    "methods": 4,
+    "code": 4,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x333940",
+     "0x6d4ba0",
+     "0x6d45d0",
+     "0x6d4c90"
+    ]
+   },
+   {
+    "name": "ConversationDefinition",
+    "methods": 16,
+    "code": 16,
+    "fields": 12,
+    "props": 10,
+    "rvas": [
+     "0x36d0d0",
+     "0x333940",
+     "0x34f560",
+     "0x36d200",
+     "0x436a90",
+     "0x6dd9e0",
+     "0x6dd9f0",
+     "0x36d210",
+     "0x36d220",
+     "0x6dd8e0"
+    ]
+   },
+   {
+    "name": "ConversationTsvLoader",
+    "methods": 5,
+    "code": 5,
+    "fields": 1,
+    "props": 0,
+    "rvas": [
+     "0x34f5b0",
+     "0x6df150",
+     "0x6defe0",
+     "0x6df090",
+     "0x3160c0"
+    ]
+   },
+   {
+    "name": "ConversationChoiceDefinition",
+    "methods": 10,
+    "code": 10,
+    "fields": 7,
+    "props": 7,
+    "rvas": [
+     "0x36d0d0",
+     "0x333940",
+     "0x39e890",
+     "0x34f550",
+     "0x36d210",
+     "0x36d220",
+     "0x371bd0",
+     "0x6dd050",
+     "0x6dcf40",
+     "0x6dd150"
+    ]
+   },
+   {
+    "name": "ConversationReactionController",
+    "methods": 35,
+    "code": 35,
+    "fields": 14,
+    "props": 5,
+    "rvas": [
+     "0x6d6fb0",
+     "0x34f560",
+     "0x371ca0",
+     "0x3ee2d0",
+     "0x3a3dd0",
+     "0x3ec490",
+     "0x6d4d10",
+     "0x6d53f0",
+     "0x6d5340",
+     "0x6d66d0"
+    ]
+   },
+   {
+    "name": "ConversationReactionDatabase",
+    "methods": 12,
+    "code": 12,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x333940",
+     "0x6d7d40",
+     "0x35d620",
+     "0x35d620",
+     "0x6d7c00",
+     "0x6d78a0",
+     "0x6d7740",
+     "0x6d7260",
+     "0x6d7000",
+     "0x6d73d0"
+    ]
+   },
+   {
+    "name": "ConversationReactionSpeaker",
+    "methods": 14,
+    "code": 14,
+    "fields": 6,
+    "props": 3,
+    "rvas": [
+     "0x6dedc0",
+     "0x6deeb0",
+     "0x6dee10",
+     "0x6def20",
+     "0x6dee60",
+     "0x6def80",
+     "0x6de440",
+     "0x6de740",
+     "0x6de2f0",
+     "0x6de5b0"
+    ]
+   },
+   {
+    "name": "DialogueView",
+    "methods": 34,
+    "code": 34,
+    "fields": 60,
+    "props": 3,
+    "rvas": [
+     "0x6e3c40",
+     "0x6e3bf0",
+     "0x6e2800",
+     "0x6dfd90",
+     "0x6e2850",
+     "0x6e3c90",
+     "0x6df770",
+     "0x6e12b0",
+     "0x6e1240",
+     "0x6e2b40"
+    ]
+   },
+   {
+    "name": "AutoConversationScheduler",
+    "methods": 331,
+    "code": 329,
+    "fields": 410,
+    "props": 57,
+    "rvas": [
+     "0x6ae190",
+     "0x6983e0",
+     "0x6c26d0",
+     "0x6c24a0",
+     "0x6b0210",
+     "0x6ace20",
+     "0x6bc940",
+     "0x6c24d0",
+     "0x6add60",
+     "0x6bcec0"
+    ]
+   },
+   {
+    "name": "CompanionVoiceLine",
+    "methods": 9,
+    "code": 9,
+    "fields": 3,
+    "props": 0,
+    "rvas": [
+     "0x40ed70",
+     "0x40ec20",
+     "0x40ef10",
+     "0x40f470",
+     "0x40f130",
+     "0x40eba0",
+     "0x40eb20",
+     "0x40edf0",
+     "0x40f540"
+    ]
+   },
+   {
+    "name": "VoiceArbiter",
+    "methods": 7,
+    "code": 7,
+    "fields": 3,
+    "props": 0,
+    "rvas": [
+     "0x43fa20",
+     "0x43fa40",
+     "0x43f950",
+     "0x43fa60",
+     "0x43faa0",
+     "0x43fa90",
+     "0x43fab0"
+    ]
+   },
+   {
+    "name": "IntimateVoiceManager",
+    "methods": 49,
+    "code": 49,
+    "fields": 34,
+    "props": 9,
+    "rvas": [
+     "0x34f560",
+     "0x371cc0",
+     "0x34f540",
+     "0x36d220",
+     "0x7c0300",
+     "0x7c0410",
+     "0x34f550",
+     "0x7c0350",
+     "0x35be80",
+     "0x7bbf10"
+    ]
+   },
+   {
+    "name": "VoiceText",
+    "methods": 3,
+    "code": 3,
+    "fields": 1,
+    "props": 0,
+    "rvas": [
+     "0x43fca0",
+     "0x43fe20",
+     "0x43fce0"
+    ]
+   },
+   {
+    "name": "RecordedVoiceLibrary",
+    "methods": 14,
+    "code": 14,
+    "fields": 11,
+    "props": 0,
+    "rvas": [
+     "0x43c1b0",
+     "0x43bfb0",
+     "0x43bf20",
+     "0x43b9e0",
+     "0x43b8b0",
+     "0x43bbb0",
+     "0x43be00",
+     "0x43c460",
+     "0x43be60",
+     "0x43c530"
+    ]
+   }
+  ],
+  "Affection / 好感度": [
+   {
+    "name": "AffectionLevelController",
+    "methods": 59,
+    "code": 59,
+    "fields": 39,
+    "props": 10,
+    "rvas": [
+     "0x97a900",
+     "0x97aa40",
+     "0x97a9a0",
+     "0x97acc0",
+     "0x97a630",
+     "0x97af80",
+     "0x97a6e0",
+     "0x97b030",
+     "0x97a570",
+     "0x97aec0"
+    ]
+   },
+   {
+    "name": "AffectionHoverUIController",
+    "methods": 171,
+    "code": 171,
+    "fields": 279,
+    "props": 26,
+    "rvas": [
+     "0xa17fd0",
+     "0xa17d20",
+     "0xa17c70",
+     "0xa17e80",
+     "0xa11e90",
+     "0xa17de0",
+     "0xa17b40",
+     "0xa17a90",
+     "0x40c030",
+     "0xa17980"
+    ]
+   },
+   {
+    "name": "AffectionMilestones",
+    "methods": 7,
+    "code": 7,
+    "fields": 4,
+    "props": 2,
+    "rvas": [
+     "0x97b900",
+     "0x97ba40",
+     "0x97b5a0",
+     "0x97b7e0",
+     "0x97b890",
+     "0x97b4c0",
+     "0x97b2f0"
+    ]
+   },
+   {
+    "name": "AffectionMilestone",
+    "methods": 8,
+    "code": 8,
+    "fields": 7,
+    "props": 7,
+    "rvas": [
+     "0x97b250",
+     "0x3159e0",
+     "0x333940",
+     "0x848600",
+     "0x36d210",
+     "0x36d220",
+     "0x36d0c0",
+     "0x371ca0"
+    ]
+   },
+   {
+    "name": "AffectionPanelFollowSolver",
+    "methods": 21,
+    "code": 21,
+    "fields": 12,
+    "props": 0,
+    "rvas": [
+     "0xa2d390",
+     "0xa2df90",
+     "0xa2d980",
+     "0xa2dab0",
+     "0xa2d9a0",
+     "0xa2d8d0",
+     "0xa2d3d0",
+     "0xa2ce50",
+     "0xa2e170",
+     "0xa2cc70"
+    ]
+   },
+   {
+    "name": "AffectionPanelFollowState",
+    "methods": 9,
+    "code": 9,
+    "fields": 8,
+    "props": 2,
+    "rvas": [
+     "0x572460",
+     "0xa2ecb0",
+     "0xa2e500",
+     "0xa2e4c0",
+     "0xa2e6a0",
+     "0xa2e780",
+     "0xa2e560",
+     "0xa2e570",
+     "0xa2eca0"
+    ]
+   },
+   {
+    "name": "AffectionBigGainSfx",
+    "methods": 8,
+    "code": 8,
+    "fields": 8,
+    "props": 3,
+    "rvas": [
+     "0x977b20",
+     "0x977be0",
+     "0x977ae0",
+     "0x977ba0",
+     "0x977b60",
+     "0x977c20",
+     "0x9779d0",
+     "0x977640"
+    ]
+   },
+   {
+    "name": "LifeAffectionRewardSaveData",
+    "methods": 1,
+    "code": 1,
+    "fields": 5,
+    "props": 0,
+    "rvas": [
+     "0x8e64d0"
+    ]
+   }
+  ],
+  "Avatar / 角色与换装": [
+   {
+    "name": "AvatarModeController",
+    "methods": 133,
+    "code": 133,
+    "fields": 154,
+    "props": 30,
+    "rvas": [
+     "0x44c3a0",
+     "0x452b80",
+     "0x450570",
+     "0x4480b0",
+     "0x44ed20",
+     "0x452c50",
+     "0x453590",
+     "0x44f420",
+     "0x44a430",
+     "0x448ea0"
+    ]
+   },
+   {
+    "name": "AvatarBodyRetargeter",
+    "methods": 106,
+    "code": 106,
+    "fields": 138,
+    "props": 22,
+    "rvas": [
+     "0x426110",
+     "0x42d600",
+     "0x42d840",
+     "0x40c030",
+     "0x42d5a0",
+     "0x42d7e0",
+     "0x42d5b0",
+     "0x42d7f0",
+     "0x3e9610",
+     "0x42d640"
+    ]
+   },
+   {
+    "name": "AvatarPoseEstimator",
+    "methods": 73,
+    "code": 73,
+    "fields": 89,
+    "props": 21,
+    "rvas": [
+     "0x459c90",
+     "0x459de0",
+     "0x459d10",
+     "0x459e40",
+     "0x459cf0",
+     "0x459e20",
+     "0x459ce0",
+     "0x459e10",
+     "0x459d00",
+     "0x459e30"
+    ]
+   },
+   {
+    "name": "AvatarPoseGame",
+    "methods": 33,
+    "code": 33,
+    "fields": 41,
+    "props": 10,
+    "rvas": [
+     "0x40cdb0",
+     "0x45cb60",
+     "0x347c00",
+     "0x371bc0",
+     "0x45cbd0",
+     "0x45cbb0",
+     "0x45cb90",
+     "0x35e8d0",
+     "0x38c250",
+     "0x45cbc0"
+    ]
+   },
+   {
+    "name": "AvatarSelfTouch",
+    "methods": 44,
+    "code": 44,
+    "fields": 82,
+    "props": 8,
+    "rvas": [
+     "0x465800",
+     "0x4657d0",
+     "0x4657b0",
+     "0x465830",
+     "0x4656e0",
+     "0x4657b0",
+     "0x4657c0",
+     "0x4656c0",
+     "0x4615d0",
+     "0x460db0"
+    ]
+   },
+   {
+    "name": "AvatarFollowTuning",
+    "methods": 2,
+    "code": 2,
+    "fields": 44,
+    "props": 0,
+    "rvas": [
+     "0x440940",
+     "0x4409d0"
+    ]
+   },
+   {
+    "name": "AvatarVoiceChanger",
+    "methods": 17,
+    "code": 17,
+    "fields": 35,
+    "props": 3,
+    "rvas": [
+     "0x371bd0",
+     "0x46ee50",
+     "0x46ee60",
+     "0x46ee30",
+     "0x46e410",
+     "0x46df40",
+     "0x34f5b0",
+     "0x46d870",
+     "0x46e940",
+     "0x46e7a0"
+    ]
+   },
+   {
+    "name": "AvatarVoicePitchShifter",
+    "methods": 18,
+    "code": 18,
+    "fields": 42,
+    "props": 5,
+    "rvas": [
+     "0x470620",
+     "0x470b40",
+     "0x470b60",
+     "0x470b10",
+     "0x470b50",
+     "0x3159e0",
+     "0x470b20",
+     "0x470b30",
+     "0x470060",
+     "0x46fef0"
+    ]
+   },
+   {
+    "name": "AvatarGpuCropper",
+    "methods": 11,
+    "code": 11,
+    "fields": 10,
+    "props": 2,
+    "rvas": [
+     "0x441a70",
+     "0x441700",
+     "0x441c70",
+     "0x441bd0",
+     "0x440cf0",
+     "0x440e90",
+     "0x441620",
+     "0x441470",
+     "0x441570",
+     "0x441380"
+    ]
+   },
+   {
+    "name": "AvatarRestPose",
+    "methods": 15,
+    "code": 15,
+    "fields": 7,
+    "props": 3,
+    "rvas": [
+     "0x333940",
+     "0x34f5a0",
+     "0x34f560",
+     "0x34f5b0",
+     "0x45e840",
+     "0x45e160",
+     "0x45cbe0",
+     "0x45da90",
+     "0x45cf20",
+     "0x45e010"
+    ]
+   },
+   {
+    "name": "AvatarAffine2",
+    "methods": 6,
+    "code": 6,
+    "fields": 6,
+    "props": 0,
+    "rvas": [
+     "0x440810",
+     "0x4407f0",
+     "0x440780",
+     "0x440850",
+     "0x440390",
+     "0x4403d0"
+    ]
+   },
+   {
+    "name": "OutfitSetController",
+    "methods": 126,
+    "code": 126,
+    "fields": 46,
+    "props": 13,
+    "rvas": [
+     "0x3a8b40",
+     "0x3adf70",
+     "0x3a7b80",
+     "0x3a75f0",
+     "0x3a62c0",
+     "0x3b0ed0",
+     "0x3a84d0",
+     "0x3a7ef0",
+     "0x3a81b0",
+     "0x3a84b0"
+    ]
+   },
+   {
+    "name": "OutfitDatabase",
+    "methods": 3,
+    "code": 3,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x333940",
+     "0x3a3980",
+     "0x3a3ae0"
+    ]
+   },
+   {
+    "name": "CostumeController",
+    "methods": 25,
+    "code": 25,
+    "fields": 12,
+    "props": 4,
+    "rvas": [
+     "0x34f550",
+     "0x365100",
+     "0x36d210",
+     "0x36d220",
+     "0x370340",
+     "0x370540",
+     "0x3703f0",
+     "0x3705f0",
+     "0x3704a0",
+     "0x3706a0"
+    ]
+   },
+   {
+    "name": "CostumeDatabase",
+    "methods": 6,
+    "code": 6,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x371790",
+     "0x333940",
+     "0x3715f0",
+     "0x371540",
+     "0x370740",
+     "0x3716d0"
+    ]
+   },
+   {
+    "name": "BodyShapeController",
+    "methods": 71,
+    "code": 71,
+    "fields": 73,
+    "props": 22,
+    "rvas": [
+     "0x361200",
+     "0x364880",
+     "0x3651f0",
+     "0x365140",
+     "0x362cd0",
+     "0x362910",
+     "0x364f30",
+     "0x362c70",
+     "0x365110",
+     "0x362960"
+    ]
+   },
+   {
+    "name": "SkinColorController",
+    "methods": 56,
+    "code": 56,
+    "fields": 43,
+    "props": 18,
+    "rvas": [
+     "0x3fa4a0",
+     "0x3fa240",
+     "0x371bf0",
+     "0x371cc0",
+     "0x34f540",
+     "0x34f830",
+     "0x3f9ee0",
+     "0x3f80e0",
+     "0x3f7f60",
+     "0x3fa780"
+    ]
+   },
+   {
+    "name": "HairStyleController",
+    "methods": 34,
+    "code": 34,
+    "fields": 9,
+    "props": 7,
+    "rvas": [
+     "0x388bb0",
+     "0x34f550",
+     "0x371ca0",
+     "0x36d210",
+     "0x36d210",
+     "0x364e90",
+     "0x388aa0",
+     "0x34f5b0",
+     "0x386720",
+     "0x388560"
+    ]
+   },
+   {
+    "name": "EyeColorController",
+    "methods": 26,
+    "code": 26,
+    "fields": 14,
+    "props": 5,
+    "rvas": [
+     "0x34f560",
+     "0x37a560",
+     "0x37a570",
+     "0x36d0c0",
+     "0x37a590",
+     "0x34f5b0",
+     "0x3792d0",
+     "0x379ee0",
+     "0x3797e0",
+     "0x3797b0"
+    ]
+   },
+   {
+    "name": "PantyController",
+    "methods": 73,
+    "code": 73,
+    "fields": 32,
+    "props": 15,
+    "rvas": [
+     "0x3b8000",
+     "0x36d220",
+     "0x34f560",
+     "0x3b7f70",
+     "0x3b7ff0",
+     "0x3b8050",
+     "0x36d0c0",
+     "0x3b7f80",
+     "0x3b7f90",
+     "0x3b3e20"
+    ]
+   },
+   {
+    "name": "CharacterRotationController",
+    "methods": 190,
+    "code": 190,
+    "fields": 157,
+    "props": 58,
+    "rvas": [
+     "0x3f9ed0",
+     "0x5d0430",
+     "0x5c91f0",
+     "0x5c8f10",
+     "0x5c8fd0",
+     "0x5c9170",
+     "0x345f60",
+     "0x5d0ac0",
+     "0x34f560",
+     "0x5d0af0"
+    ]
+   },
+   {
+    "name": "CharacterWindowSitController",
+    "methods": 250,
+    "code": 250,
+    "fields": 381,
+    "props": 39,
+    "rvas": [
+     "0x5f8450",
+     "0x5f8ce0",
+     "0x5f74e0",
+     "0x5f7130",
+     "0x5f70f0",
+     "0x5f72a0",
+     "0x5f8c00",
+     "0x5f73f0",
+     "0x5f1950",
+     "0x5ffb00"
+    ]
+   }
+  ],
+  "Webcam / 摄像头与视频": [
+   {
+    "name": "CameraShot",
+    "methods": 16,
+    "code": 16,
+    "fields": 12,
+    "props": 2,
+    "rvas": [
+     "0x622380",
+     "0x622500",
+     "0x364f30",
+     "0x621a90",
+     "0x620f50",
+     "0x6210b0",
+     "0x620fa0",
+     "0x620b20",
+     "0x621690",
+     "0x620f20"
+    ]
+   },
+   {
+    "name": "CameraShotSpec",
+    "methods": 3,
+    "code": 3,
+    "fields": 7,
+    "props": 0,
+    "rvas": [
+     "0x620a30",
+     "0x620a50",
+     "0x620aa0"
+    ]
+   },
+   {
+    "name": "PhotoShotCamera",
+    "methods": 17,
+    "code": 17,
+    "fields": 6,
+    "props": 2,
+    "rvas": [
+     "0x688270",
+     "0x688280",
+     "0x685c10",
+     "0x687150",
+     "0x687dd0",
+     "0x688060",
+     "0x6867b0",
+     "0x686850",
+     "0x686d90",
+     "0x687aa0"
+    ]
+   },
+   {
+    "name": "PhotoShotFraming",
+    "methods": 15,
+    "code": 15,
+    "fields": 5,
+    "props": 0,
+    "rvas": [
+     "0x688980",
+     "0x688c40",
+     "0x688c60",
+     "0x688ac0",
+     "0x688bb0",
+     "0x6889d0",
+     "0x6882a0",
+     "0x688b40",
+     "0x688520",
+     "0x688780"
+    ]
+   },
+   {
+    "name": "PhotoModeController",
+    "methods": 95,
+    "code": 95,
+    "fields": 58,
+    "props": 22,
+    "rvas": [
+     "0x683180",
+     "0x684710",
+     "0x67fe10",
+     "0x683fb0",
+     "0x685950",
+     "0x685bd0",
+     "0x685c00",
+     "0x685970",
+     "0x633520",
+     "0x6335e0"
+    ]
+   },
+   {
+    "name": "PhotoMemoryCapturer",
+    "methods": 32,
+    "code": 32,
+    "fields": 32,
+    "props": 4,
+    "rvas": [
+     "0x67d190",
+     "0x67d1b0",
+     "0x67d1a0",
+     "0x67d200",
+     "0x54c150",
+     "0x67d1e0",
+     "0x67b560",
+     "0x67a900",
+     "0x67afb0",
+     "0x67b580"
+    ]
+   },
+   {
+    "name": "JpegFrameCodec",
+    "methods": 19,
+    "code": 19,
+    "fields": 7,
+    "props": 0,
+    "rvas": [
+     "0x66c000",
+     "0x66b9e0",
+     "0x66b3a0",
+     "0x66caa0",
+     "0x66c810",
+     "0x66c3b0",
+     "0x66c470",
+     "0x66c700",
+     "0x66c560",
+     "0x66c670"
+    ]
+   },
+   {
+    "name": "Mp4ClipWriter",
+    "methods": 25,
+    "code": 25,
+    "fields": 15,
+    "props": 2,
+    "rvas": [
+     "0x487fd0",
+     "0x6709c0",
+     "0x66f630",
+     "0x66fb20",
+     "0x6708e0",
+     "0x66ff60",
+     "0x66ed50",
+     "0x66ec70",
+     "0x66df30",
+     "0x66f510"
+    ]
+   },
+   {
+    "name": "ClipCaptureManager",
+    "methods": 119,
+    "code": 119,
+    "fields": 79,
+    "props": 28,
+    "rvas": [
+     "0x576b10",
+     "0x62dac0",
+     "0x62db20",
+     "0x62db40",
+     "0x62dad0",
+     "0x62dcb0",
+     "0x62b6b0",
+     "0x62db70",
+     "0x545f30",
+     "0x62db30"
+    ]
+   },
+   {
+    "name": "ClipAudioRecorder",
+    "methods": 9,
+    "code": 9,
+    "fields": 8,
+    "props": 3,
+    "rvas": [
+     "0x623a80",
+     "0x36d210",
+     "0x60b740",
+     "0x623aa0",
+     "0x623700",
+     "0x623300",
+     "0x623210",
+     "0x623210",
+     "0x6239f0"
+    ]
+   },
+   {
+    "name": "DesktopFrameGrabber",
+    "methods": 25,
+    "code": 25,
+    "fields": 20,
+    "props": 6,
+    "rvas": [
+     "0x6630a0",
+     "0x36d0c0",
+     "0x663f70",
+     "0x3159e0",
+     "0x326be0",
+     "0x371d70",
+     "0x58c840",
+     "0x663a10",
+     "0x663490",
+     "0x663b40"
+    ]
+   },
+   {
+    "name": "ClipRecordingSession",
+    "methods": 18,
+    "code": 18,
+    "fields": 44,
+    "props": 6,
+    "rvas": [
+     "0x65e3a0",
+     "0x65e570",
+     "0x65e550",
+     "0x65e530",
+     "0x36d220",
+     "0x65e590",
+     "0x371bf0",
+     "0x65df20",
+     "0x65c440",
+     "0x65e030"
+    ]
+   },
+   {
+    "name": "ClipReplayController",
+    "methods": 25,
+    "code": 25,
+    "fields": 35,
+    "props": 5,
+    "rvas": [
+     "0x342c10",
+     "0x342c10",
+     "0x661100",
+     "0x661120",
+     "0x6612a0",
+     "0x6608c0",
+     "0x65e7d0",
+     "0x65ebc0",
+     "0x65e720",
+     "0x6602a0"
+    ]
+   }
+  ],
+  "Admin / 调试与管理": [
+   {
+    "name": "DesktopCompanionCheats",
+    "methods": 2,
+    "code": 2,
+    "fields": 0,
+    "props": 0,
+    "rvas": [
+     "0x981400",
+     "0x981370"
+    ]
+   },
+   {
+    "name": "DesktopCompanionDebugDialog",
+    "methods": 16,
+    "code": 16,
+    "fields": 30,
+    "props": 4,
+    "rvas": [
+     "0x342c10",
+     "0x342c10",
+     "0x342c10",
+     "0x54e750",
+     "0xa341c0",
+     "0x316750",
+     "0x316750",
+     "0x316750",
+     "0x342c10",
+     "0x316750"
+    ]
+   },
+   {
+    "name": "BugReportSender",
+    "methods": 12,
+    "code": 12,
+    "fields": 3,
+    "props": 0,
+    "rvas": [
+     "0x903250",
+     "0x902800",
+     "0x901060",
+     "0x901490",
+     "0x9025c0",
+     "0x9023c0",
+     "0x9029d0",
+     "0x902cf0",
+     "0x902c80",
+     "0x903300"
+    ]
+   },
+   {
+    "name": "BugReportDialog",
+    "methods": 33,
+    "code": 33,
+    "fields": 50,
+    "props": 1,
+    "rvas": [
+     "0xa33bb0",
+     "0xa32ed0",
+     "0xa32940",
+     "0xa31960",
+     "0xa31bc0",
+     "0x3fcd00",
+     "0xa32490",
+     "0xa331c0",
+     "0xa31a80",
+     "0xa33130"
+    ]
+   },
+   {
+    "name": "BugReportSnapshot",
+    "methods": 40,
+    "code": 40,
+    "fields": 17,
+    "props": 12,
+    "rvas": [
+     "0x36d0d0",
+     "0x905e40",
+     "0x371d70",
+     "0x905e60",
+     "0x34f560",
+     "0x905e50",
+     "0x34f550",
+     "0x34f590",
+     "0x36d210",
+     "0x60b740"
+    ]
+   },
+   {
+    "name": "BugReportLogFilter",
+    "methods": 9,
+    "code": 9,
+    "fields": 8,
+    "props": 0,
+    "rvas": [
+     "0x900560",
+     "0x900830",
+     "0x900590",
+     "0x900460",
+     "0x900cf0",
+     "0x900f90",
+     "0x900b20",
+     "0x900ac0",
+     "0x900500"
+    ]
+   },
+   {
+    "name": "GameModeDiagnosticsLog",
+    "methods": 11,
+    "code": 11,
+    "fields": 13,
+    "props": 2,
+    "rvas": [
+     "0x412080",
+     "0x412800",
+     "0x412890",
+     "0x412850",
+     "0x412540",
+     "0x412480",
+     "0x411a20",
+     "0x4118d0",
+     "0x4122f0",
+     "0x412190"
+    ]
+   },
+   {
+    "name": "ErrorLogFile",
+    "methods": 12,
+    "code": 12,
+    "fields": 15,
+    "props": 1,
+    "rvas": [
+     "0x915d30",
+     "0x9144a0",
+     "0x915340",
+     "0x914a60",
+     "0x9150a0",
+     "0x914200",
+     "0x913ef0",
+     "0x914010",
+     "0x913d10",
+     "0x913df0"
+    ]
+   },
+   {
+    "name": "ErrorLogRetention",
+    "methods": 4,
+    "code": 4,
+    "fields": 3,
+    "props": 0,
+    "rvas": [
+     "0x915d80",
+     "0x915e90",
+     "0x9163c0",
+     "0x916530"
+    ]
+   },
+   {
+    "name": "DesktopCompanionEventHistoryEntry",
+    "methods": 1,
+    "code": 1,
+    "fields": 4,
+    "props": 0,
+    "rvas": [
+     "0x317da0"
+    ]
+   },
+   {
+    "name": "FrameRateProbe",
+    "methods": 51,
+    "code": 51,
+    "fields": 52,
+    "props": 15,
+    "rvas": [
+     "0x928b90",
+     "0x928cf0",
+     "0x928c90",
+     "0x9267f0",
+     "0x3a3d70",
+     "0x587600",
+     "0x45cb80",
+     "0x3ea660",
+     "0x54c260",
+     "0x6c28e0"
+    ]
+   },
+   {
+    "name": "FrameStallWatchdog",
+    "methods": 17,
+    "code": 17,
+    "fields": 21,
+    "props": 2,
+    "rvas": [
+     "0x92aeb0",
+     "0x92b6c0",
+     "0x92b760",
+     "0x92b710",
+     "0x92aba0",
+     "0x92aac0",
+     "0x92a9e0",
+     "0x316750",
+     "0x92a170",
+     "0x92b220"
+    ]
+   }
+  ],
+  "ContentPack / 内容包与授权": [
+   {
+    "name": "ContentPackDefinition",
+    "methods": 9,
+    "code": 9,
+    "fields": 7,
+    "props": 7,
+    "rvas": [
+     "0x677bf0",
+     "0x677b60",
+     "0x677b40",
+     "0x388cf0",
+     "0x677c10",
+     "0x677bb0",
+     "0x677bd0",
+     "0x677940",
+     "0x677a70"
+    ]
+   },
+   {
+    "name": "ContentPackCatalog",
+    "methods": 6,
+    "code": 6,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x333940",
+     "0x333940",
+     "0x677860",
+     "0x677770",
+     "0x677620",
+     "0x6778c0"
+    ]
+   },
+   {
+    "name": "ContentPackFilter`1",
+    "methods": 3,
+    "code": 0,
+    "fields": 5,
+    "props": 0,
+    "rvas": []
+   },
+   {
+    "name": "IContentPackMember",
+    "methods": 1,
+    "code": 0,
+    "fields": 0,
+    "props": 1,
+    "rvas": []
+   },
+   {
+    "name": "ContentEntitlementController",
+    "methods": 15,
+    "code": 15,
+    "fields": 5,
+    "props": 4,
+    "rvas": [
+     "0x36d220",
+     "0x34f560",
+     "0x371cc0",
+     "0x676a20",
+     "0x6760e0",
+     "0x6763e0",
+     "0x676310",
+     "0x676220",
+     "0x676190",
+     "0x676650"
+    ]
+   },
+   {
+    "name": "ContentEntitlement",
+    "methods": 14,
+    "code": 14,
+    "fields": 4,
+    "props": 4,
+    "rvas": [
+     "0x677420",
+     "0x6775c0",
+     "0x677250",
+     "0x6774c0",
+     "0x677470",
+     "0x6773d0",
+     "0x677350",
+     "0x676a30",
+     "0x6770e0",
+     "0x676e60"
+    ]
+   },
+   {
+    "name": "IContentEntitlementService",
+    "methods": 3,
+    "code": 0,
+    "fields": 0,
+    "props": 1,
+    "rvas": []
+   },
+   {
+    "name": "LocalContentEntitlementService",
+    "methods": 7,
+    "code": 7,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x678300",
+     "0x677e70",
+     "0x316750",
+     "0x677c30",
+     "0x677f20",
+     "0x678110",
+     "0x678210"
+    ]
+   },
+   {
+    "name": "BaseGameEntitlementService",
+    "methods": 4,
+    "code": 4,
+    "fields": 0,
+    "props": 1,
+    "rvas": [
+     "0x675ef0",
+     "0x675e90",
+     "0x316750",
+     "0x317da0"
+    ]
+   },
+   {
+    "name": "AllContentEntitlementService",
+    "methods": 4,
+    "code": 4,
+    "fields": 0,
+    "props": 1,
+    "rvas": [
+     "0x675e60",
+     "0x3e9af0",
+     "0x316750",
+     "0x317da0"
+    ]
+   },
+   {
+    "name": "TrialFeatureGate",
+    "methods": 7,
+    "code": 7,
+    "fields": 1,
+    "props": 3,
+    "rvas": [
+     "0x68af90",
+     "0x342c10",
+     "0x68aff0",
+     "0x68ada0",
+     "0x68adf0",
+     "0x68ae30",
+     "0x68af00"
+    ]
+   },
+   {
+    "name": "TrialContentWhitelist",
+    "methods": 5,
+    "code": 5,
+    "fields": 3,
+    "props": 0,
+    "rvas": [
+     "0x68a8c0",
+     "0x68a870",
+     "0x68a910",
+     "0x68a7e0",
+     "0x68a960"
+    ]
+   },
+   {
+    "name": "TrialEditionSimulation",
+    "methods": 1,
+    "code": 1,
+    "fields": 0,
+    "props": 1,
+    "rvas": [
+     "0x342c10"
+    ]
+   },
+   {
+    "name": "AllAgesEditionSimulation",
+    "methods": 1,
+    "code": 1,
+    "fields": 0,
+    "props": 1,
+    "rvas": [
+     "0x342c10"
+    ]
+   },
+   {
+    "name": "AllAgesCoverageGuard",
+    "methods": 32,
+    "code": 32,
+    "fields": 26,
+    "props": 3,
+    "rvas": [
+     "0x354cf0",
+     "0x354de0",
+     "0x354d90",
+     "0x354ec0",
+     "0x354d40",
+     "0x354e50",
+     "0x3543d0",
+     "0x353160",
+     "0x3532c0",
+     "0x352350"
+    ]
+   }
+  ],
+  "Save / 存档与设置": [
+   {
+    "name": "DesktopCompanionSaveManager",
+    "methods": 59,
+    "code": 59,
+    "fields": 26,
+    "props": 17,
+    "rvas": [
+     "0x371ca0",
+     "0x3ee2d0",
+     "0x371ca0",
+     "0x9a0820",
+     "0x347c00",
+     "0x347c10",
+     "0x371bd0",
+     "0x442b10",
+     "0x9a08f0",
+     "0x9a07d0"
+    ]
+   },
+   {
+    "name": "DesktopCompanionSaveData",
+    "methods": 41,
+    "code": 41,
+    "fields": 217,
+    "props": 0,
+    "rvas": [
+     "0x997c40",
+     "0x9980f0",
+     "0x998e80",
+     "0x996a30",
+     "0x9970a0",
+     "0x99ce30",
+     "0x99cfc0",
+     "0x996b50",
+     "0x997b20",
+     "0x99c980"
+    ]
+   },
+   {
+    "name": "DesktopCompanionPersistenceCoordinator",
+    "methods": 30,
+    "code": 30,
+    "fields": 14,
+    "props": 0,
+    "rvas": [
+     "0x9945c0",
+     "0x994220",
+     "0x995020",
+     "0x995220",
+     "0x995010",
+     "0x995bb0",
+     "0x9940d0",
+     "0x994cd0",
+     "0x9948d0",
+     "0x9948d0"
+    ]
+   },
+   {
+    "name": "DesktopCompanionSettings",
+    "methods": 27,
+    "code": 27,
+    "fields": 24,
+    "props": 24,
+    "rvas": [
+     "0x333940",
+     "0x36d6d0",
+     "0x437340",
+     "0x388cf0",
+     "0x437350",
+     "0x39e8a0",
+     "0x4354b0",
+     "0x40cdb0",
+     "0x34f820",
+     "0x40cd90"
+    ]
+   },
+   {
+    "name": "DesktopCompanionUserSettingsData",
+    "methods": 6,
+    "code": 6,
+    "fields": 194,
+    "props": 0,
+    "rvas": [
+     "0x9a1940",
+     "0x9a1900",
+     "0x9a1900",
+     "0x9a0b10",
+     "0x9a0b40",
+     "0x9a1970"
+    ]
+   },
+   {
+    "name": "FavoriteAppearanceController",
+    "methods": 71,
+    "code": 71,
+    "fields": 49,
+    "props": 6,
+    "rvas": [
+     "0x382df0",
+     "0x37d910",
+     "0x37fa50",
+     "0x382d50",
+     "0x37fc80",
+     "0x382c90",
+     "0x382d30",
+     "0x382be0",
+     "0x3830b0",
+     "0x37cd00"
+    ]
+   },
+   {
+    "name": "FavoriteAppearanceSaveData",
+    "methods": 1,
+    "code": 1,
+    "fields": 50,
+    "props": 0,
+    "rvas": [
+     "0x9a1f10"
+    ]
+   },
+   {
+    "name": "CharacterTransformPersistence",
+    "methods": 24,
+    "code": 24,
+    "fields": 15,
+    "props": 0,
+    "rvas": [
+     "0x97ef00",
+     "0x980320",
+     "0x97fc00",
+     "0x97fbf0",
+     "0x5ec8f0",
+     "0x980300",
+     "0x980630",
+     "0x97f8a0",
+     "0x980500",
+     "0x980700"
+    ]
+   },
+   {
+    "name": "ScheduleController",
+    "methods": 24,
+    "code": 24,
+    "fields": 17,
+    "props": 2,
+    "rvas": [
+     "0x895240",
+     "0x8952a0",
+     "0x893dc0",
+     "0x892800",
+     "0x893a70",
+     "0x893520",
+     "0x892ac0",
+     "0x892c60",
+     "0x8938c0",
+     "0x8936e0"
+    ]
+   },
+   {
+    "name": "MemoryExchange",
+    "methods": 9,
+    "code": 9,
+    "fields": 4,
+    "props": 3,
+    "rvas": [
+     "0x9894b0",
+     "0x989350",
+     "0x9894a0",
+     "0x988e10",
+     "0x989100",
+     "0x988d80",
+     "0x989170",
+     "0x988ed0",
+     "0x988cc0"
+    ]
+   },
+   {
+    "name": "DesktopCompanionCrashRecovery",
+    "methods": 5,
+    "code": 5,
+    "fields": 5,
+    "props": 0,
+    "rvas": [
+     "0x981470",
+     "0x981420",
+     "0x981850",
+     "0x981610",
+     "0x981cc0"
+    ]
+   }
+  ],
+  "Input / 输入与快捷键": [
+   {
+    "name": "ShortcutKeyController",
+    "methods": 47,
+    "code": 47,
+    "fields": 40,
+    "props": 6,
+    "rvas": [
+     "0x954d40",
+     "0x954dd0",
+     "0x954ce0",
+     "0x951dc0",
+     "0x950dd0",
+     "0x371bd0",
+     "0x371ca0",
+     "0x953050",
+     "0x952f90",
+     "0x952df0"
+    ]
+   },
+   {
+    "name": "MouseGestureController",
+    "methods": 35,
+    "code": 35,
+    "fields": 20,
+    "props": 7,
+    "rvas": [
+     "0x948680",
+     "0x948820",
+     "0x9485d0",
+     "0x948770",
+     "0x434ad0",
+     "0x7c9c00",
+     "0x34f530",
+     "0x948750",
+     "0x42e790",
+     "0x34f540"
+    ]
+   },
+   {
+    "name": "MouseGestureActionDispatcher",
+    "methods": 53,
+    "code": 53,
+    "fields": 42,
+    "props": 0,
+    "rvas": [
+     "0x940ee0",
+     "0x940110",
+     "0x93ffb0",
+     "0x940f00",
+     "0x93efb0",
+     "0x93f140",
+     "0x944510",
+     "0x943f20",
+     "0x944260",
+     "0x93f690"
+    ]
+   },
+   {
+    "name": "MouseGestureRecognizer",
+    "methods": 11,
+    "code": 11,
+    "fields": 10,
+    "props": 4,
+    "rvas": [
+     "0x410be0",
+     "0x410c00",
+     "0x326be0",
+     "0x948dc0",
+     "0x948ce0",
+     "0x34f530",
+     "0x9488d0",
+     "0x948ac0",
+     "0x948a10",
+     "0x948980"
+    ]
+   },
+   {
+    "name": "MouseGestureActionCatalog",
+    "methods": 42,
+    "code": 42,
+    "fields": 3,
+    "props": 2,
+    "rvas": [
+     "0x93b760",
+     "0x93b750",
+     "0x93b390",
+     "0x93b520",
+     "0x93c530",
+     "0x93b180",
+     "0x93afb0",
+     "0x93b770",
+     "0x93b900",
+     "0x93b870"
+    ]
+   },
+   {
+    "name": "GlobalKeyStrokeHook",
+    "methods": 21,
+    "code": 21,
+    "fields": 29,
+    "props": 1,
+    "rvas": [
+     "0x931ce0",
+     "0x931e50",
+     "0x931df0",
+     "0x930090",
+     "0x931700",
+     "0x930cd0",
+     "0x9305f0",
+     "0x930650",
+     "0x930f80",
+     "0x930760"
+    ]
+   },
+   {
+    "name": "DesktopInputActivityTracker",
+    "methods": 37,
+    "code": 37,
+    "fields": 23,
+    "props": 4,
+    "rvas": [
+     "0x34f830",
+     "0x34f850",
+     "0x34f530",
+     "0x90e000",
+     "0x90dc90",
+     "0x90e0a0",
+     "0x90dde0",
+     "0x90e1f0",
+     "0x90dd30",
+     "0x90e140"
+    ]
+   },
+   {
+    "name": "InputSystemPointerSync",
+    "methods": 3,
+    "code": 3,
+    "fields": 2,
+    "props": 0,
+    "rvas": [
+     "0x931f60",
+     "0x9321e0",
+     "0x9320c0"
+    ]
+   },
+   {
+    "name": "BossKeyMode",
+    "methods": 7,
+    "code": 7,
+    "fields": 2,
+    "props": 1,
+    "rvas": [
+     "0x8e5a90",
+     "0x8e5bb0",
+     "0x8e59b0",
+     "0x8e5ad0",
+     "0x8e55a0",
+     "0x8e5960",
+     "0x8e5620"
+    ]
+   },
+   {
+    "name": "BossKeyScreenBlanker",
+    "methods": 10,
+    "code": 10,
+    "fields": 4,
+    "props": 0,
+    "rvas": [
+     "0x8e5f40",
+     "0x8e5bf0",
+     "0x8e5d00",
+     "0x8e6060",
+     "0x8e6250",
+     "0x8e5c90",
+     "0x8e5e80",
+     "0x8e5ec0",
+     "0x8e62d0",
+     "0x8e6290"
+    ]
+   },
+   {
+    "name": "EmergencyEscapeHatch",
+    "methods": 19,
+    "code": 19,
+    "fields": 12,
+    "props": 3,
+    "rvas": [
+     "0x9135f0",
+     "0x913730",
+     "0x913900",
+     "0x913860",
+     "0x9137a0",
+     "0x913ba0",
+     "0x6f4d40",
+     "0x913b90",
+     "0x913300",
+     "0x912f40"
+    ]
+   }
+  ],
+  "Show / 演出与舞蹈": [
+   {
+    "name": "ShowDirector",
+    "methods": 81,
+    "code": 80,
+    "fields": 78,
+    "props": 8,
+    "rvas": [
+     "0x9adaa0",
+     "0x9abf70",
+     "0x4657b0",
+     "0x3b0e10",
+     "0x9ad970",
+     "0x9ad9a0",
+     "0x9adb80",
+     "0x9adab0",
+     "0x9ad8b0",
+     "0x9add90"
+    ]
+   },
+   {
+    "name": "WatchDirector",
+    "methods": 156,
+    "code": 156,
+    "fields": 136,
+    "props": 45,
+    "rvas": [
+     "0x634910",
+     "0xb4a1e0",
+     "0x365100",
+     "0x485180",
+     "0x9d54b0",
+     "0xb41600",
+     "0xb3fdd0",
+     "0xb42220",
+     "0xb41f80",
+     "0xb44ef0"
+    ]
+   },
+   {
+    "name": "WatchStateEstimator",
+    "methods": 46,
+    "code": 46,
+    "fields": 34,
+    "props": 16,
+    "rvas": [
+     "0xb677c0",
+     "0xb67720",
+     "0x39e890",
+     "0x39e960",
+     "0xb67840",
+     "0xb678e0",
+     "0x371cc0",
+     "0x57dcd0",
+     "0x34f540",
+     "0x34f580"
+    ]
+   },
+   {
+    "name": "DanceController",
+    "methods": 60,
+    "code": 60,
+    "fields": 41,
+    "props": 11,
+    "rvas": [
+     "0x34f560",
+     "0x45cb80",
+     "0x459db0",
+     "0x8eaa70",
+     "0x8eaa50",
+     "0x3b85b0",
+     "0x58a880",
+     "0x5b29b0",
+     "0x8ea8e0",
+     "0x8eab10"
+    ]
+   },
+   {
+    "name": "PoseController",
+    "methods": 46,
+    "code": 46,
+    "fields": 31,
+    "props": 9,
+    "rvas": [
+     "0x34f560",
+     "0x3a3d70",
+     "0x8f1080",
+     "0x8f10b0",
+     "0x8f1090",
+     "0x8f0f10",
+     "0x8f1150",
+     "0x8f0fd0",
+     "0x8f1210",
+     "0x8eee80"
+    ]
+   },
+   {
+    "name": "ShowTemplateCatalog",
+    "methods": 4,
+    "code": 4,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x9bc160",
+     "0x9bc050",
+     "0x9bbce0",
+     "0x9bbf90"
+    ]
+   },
+   {
+    "name": "ShowTemplateRunner",
+    "methods": 31,
+    "code": 31,
+    "fields": 20,
+    "props": 7,
+    "rvas": [
+     "0x9bdd20",
+     "0x9bdce0",
+     "0x9bdb60",
+     "0x9bdc90",
+     "0x9bdc50",
+     "0x9bdbf0",
+     "0x9bc1e0",
+     "0x9bc9a0",
+     "0x9bc880",
+     "0x9bd780"
+    ]
+   },
+   {
+    "name": "ShowBuildContext",
+    "methods": 55,
+    "code": 55,
+    "fields": 18,
+    "props": 19,
+    "rvas": [
+     "0x31ce80",
+     "0x3ee3a0",
+     "0x365100",
+     "0x485180",
+     "0x365120",
+     "0x56a770",
+     "0x371bc0",
+     "0x45cbd0",
+     "0x3a3d70",
+     "0x587600"
+    ]
+   },
+   {
+    "name": "ShowSequence",
+    "methods": 21,
+    "code": 21,
+    "fields": 18,
+    "props": 11,
+    "rvas": [
+     "0x36d0d0",
+     "0x371cd0",
+     "0x9bacf0",
+     "0x9bb2b0",
+     "0x9bb1e0",
+     "0x410970",
+     "0x9bb500",
+     "0x9bb3e0",
+     "0x9b9df0",
+     "0x9b9c00"
+    ]
+   },
+   {
+    "name": "ShowStep",
+    "methods": 11,
+    "code": 11,
+    "fields": 12,
+    "props": 0,
+    "rvas": [
+     "0x9bb900",
+     "0x9bb650",
+     "0x9bb780",
+     "0x9bba50",
+     "0x9bb9b0",
+     "0x9bbaf0",
+     "0x9bbc30",
+     "0x9bbb80",
+     "0x9bb850",
+     "0x9bb5b0"
+    ]
+   },
+   {
+    "name": "DanceDatabase",
+    "methods": 9,
+    "code": 9,
+    "fields": 4,
+    "props": 4,
+    "rvas": [
+     "0x8eb600",
+     "0x333940",
+     "0x34f560",
+     "0x34f550",
+     "0x8eb140",
+     "0x8eac80",
+     "0x8eb280",
+     "0x8eaf50",
+     "0x8eb3a0"
+    ]
+   },
+   {
+    "name": "PoseDatabase",
+    "methods": 6,
+    "code": 6,
+    "fields": 2,
+    "props": 2,
+    "rvas": [
+     "0x8f1760",
+     "0x333940",
+     "0x8f15b0",
+     "0x8f14c0",
+     "0x8f12c0",
+     "0x8f16a0"
+    ]
+   },
+   {
+    "name": "ViewingModeDatabase",
+    "methods": 4,
+    "code": 4,
+    "fields": 1,
+    "props": 1,
+    "rvas": [
+     "0x333940",
+     "0x8fdac0",
+     "0x8fd830",
+     "0x8fdba0"
+    ]
+   },
+   {
+    "name": "AutomaticEventDefinition",
+    "methods": 65,
+    "code": 65,
+    "fields": 51,
+    "props": 53,
+    "rvas": [
+     "0x6c9a20",
+     "0x6c99c0",
+     "0x6c9700",
+     "0x6c9870",
+     "0x6c9210",
+     "0x6c9a40",
+     "0x6c9a30",
+     "0x6c95e0",
+     "0x5b1a40",
+     "0x5b1a50"
+    ]
+   },
+   {
+    "name": "AutomaticEventTimeline",
+    "methods": 9,
+    "code": 9,
+    "fields": 6,
+    "props": 0,
+    "rvas": [
+     "0x316750",
+     "0x316750",
+     "0x316750",
+     "0x316750",
+     "0x316750",
+     "0x316750",
+     "0x316750",
+     "0x316750",
+     "0x316750"
+    ]
+   },
+   {
+    "name": "AutoMasturbationController",
+    "methods": 66,
+    "code": 66,
+    "fields": 56,
+    "props": 19,
+    "rvas": [
+     "0x832d80",
+     "0x4657b0",
+     "0x832e40",
+     "0x67d1a0",
+     "0x832df0",
+     "0x832d00",
+     "0x832ca0",
+     "0x832f50",
+     "0x832e80",
+     "0x832ca0"
+    ]
+   },
+   {
+    "name": "MiniActionController",
+    "methods": 242,
+    "code": 242,
+    "fields": 249,
+    "props": 59,
+    "rvas": [
+     "0x3b0f80",
+     "0x7fc6a0",
+     "0x7fc2a0",
+     "0x378cb0",
+     "0x7fc580",
+     "0x459cd0",
+     "0x7fc560",
+     "0x459cc0",
+     "0x7fc570",
+     "0x38e4f0"
+    ]
+   },
+   {
+    "name": "MiniActionCatalog",
+    "methods": 12,
+    "code": 12,
+    "fields": 3,
+    "props": 4,
+    "rvas": [
+     "0x7eaff0",
+     "0x7eae20",
+     "0x7ea480",
+     "0x7eae10",
+     "0x7ead60",
+     "0x7eab60",
+     "0x7eac60",
+     "0x6cbbb0",
+     "0x7eac30",
+     "0x7eaf80"
+    ]
+   },
+   {
+    "name": "ThrowGameController",
+    "methods": 89,
+    "code": 89,
+    "fields": 85,
+    "props": 27,
+    "rvas": [
+     "0x9c43b0",
+     "0x793f70",
+     "0x795fc0",
+     "0x5bf6f0",
+     "0x9c4ad0",
+     "0x821970",
+     "0x9c4b20",
+     "0x7ea420",
+     "0x9c4b10",
+     "0x638740"
+    ]
+   },
+   {
+    "name": "BongoFeature",
+    "methods": 14,
+    "code": 14,
+    "fields": 5,
+    "props": 6,
+    "rvas": [
+     "0x53ab70",
+     "0x53ae70",
+     "0x53b090",
+     "0x53b120",
+     "0x53a7f0",
+     "0x53a8c0",
+     "0x53b270",
+     "0x53b1b0",
+     "0x53aaa0",
+     "0x53a990"
+    ]
+   }
+  ],
+  "DesktopIntegration / 桌面集成": [
+   {
+    "name": "DesktopCompanionMonitors",
+    "methods": 17,
+    "code": 17,
+    "fields": 11,
+    "props": 2,
+    "rvas": [
+     "0x90cee0",
+     "0x90cf80",
+     "0x90cf30",
+     "0x90cfe0",
+     "0x90b270",
+     "0x90c7f0",
+     "0x90be00",
+     "0x90cb90",
+     "0x90b690",
+     "0x90c190"
+    ]
+   },
+   {
+    "name": "WindowModeController",
+    "methods": 154,
+    "code": 154,
+    "fields": 128,
+    "props": 7,
+    "rvas": [
+     "0x967be0",
+     "0x9708a0",
+     "0x970800",
+     "0x970990",
+     "0x970a30",
+     "0x9709e0",
+     "0x970a90",
+     "0x962ec0",
+     "0x968830",
+     "0x36d200"
+    ]
+   },
+   {
+    "name": "BackgroundProtector",
+    "methods": 39,
+    "code": 39,
+    "fields": 63,
+    "props": 5,
+    "rvas": [
+     "0x61f310",
+     "0x61e150",
+     "0x3a3d70",
+     "0x45cb80",
+     "0x620990",
+     "0x61f230",
+     "0x61f1e0",
+     "0x538b50",
+     "0x3159e0",
+     "0x61e390"
+    ]
+   },
+   {
+    "name": "DesktopResizeCursor",
+    "methods": 25,
+    "code": 25,
+    "fields": 13,
+    "props": 1,
+    "rvas": [
+     "0x910440",
+     "0x90f310",
+     "0x90ef70",
+     "0x90f4d0",
+     "0x90f410",
+     "0x90f740",
+     "0x90fd90",
+     "0x90f070",
+     "0x90e340",
+     "0x90ee30"
+    ]
+   },
+   {
+    "name": "DesktopCompanionFrameRateLimit",
+    "methods": 9,
+    "code": 9,
+    "fields": 5,
+    "props": 2,
+    "rvas": [
+     "0x90a9f0",
+     "0x90a7e0",
+     "0x90a700",
+     "0x90a840",
+     "0x90a650",
+     "0x90a510",
+     "0x90ac70",
+     "0x90a370",
+     "0x90a940"
+    ]
+   },
+   {
+    "name": "FullScreenStateProbe",
+    "methods": 32,
+    "code": 32,
+    "fields": 12,
+    "props": 3,
+    "rvas": [
+     "0x3159e0",
+     "0x3232f0",
+     "0x92d970",
+     "0x92d4a0",
+     "0x92d980",
+     "0x92d9d0",
+     "0x92cd00",
+     "0x92d400",
+     "0x92d020",
+     "0x92baf0"
+    ]
+   },
+   {
+    "name": "WindowsAutoStart",
+    "methods": 17,
+    "code": 17,
+    "fields": 7,
+    "props": 2,
+    "rvas": [
+     "0x3e9af0",
+     "0x973210",
+     "0x973c80",
+     "0x9741e0",
+     "0x972ff0",
+     "0x973350",
+     "0x973e70",
+     "0x972d60",
+     "0x972cd0",
+     "0x973140"
+    ]
+   },
+   {
+    "name": "DesktopTrayIcon",
+    "methods": 12,
+    "code": 12,
+    "fields": 12,
+    "props": 0,
+    "rvas": [
+     "0x910740",
+     "0x910610",
+     "0x910930",
+     "0x910700",
+     "0x9106c0",
+     "0x910b60",
+     "0x9104f0",
+     "0x910a00",
+     "0x9104a0",
+     "0x910880"
+    ]
+   },
+   {
+    "name": "DesktopWorkAreaProvider",
+    "methods": 9,
+    "code": 9,
+    "fields": 6,
+    "props": 0,
+    "rvas": [
+     "0x6648d0",
+     "0x664ab0",
+     "0x663f80",
+     "0x664270",
+     "0x664840",
+     "0x664330",
+     "0x664580",
+     "0x664fb0",
+     "0x664ff0"
+    ]
+   },
+   {
+    "name": "DesktopCompanionDisplaySync",
+    "methods": 5,
+    "code": 5,
+    "fields": 2,
+    "props": 1,
+    "rvas": [
+     "0x90a270",
+     "0x90a310",
+     "0x90a120",
+     "0x90a1e0",
+     "0x90a2d0"
+    ]
+   },
+   {
+    "name": "WatchForegroundProbe",
+    "methods": 33,
+    "code": 33,
+    "fields": 17,
+    "props": 8,
+    "rvas": [
+     "0x39e950",
+     "0x95c1d0",
+     "0x371ca0",
+     "0x3ee2d0",
+     "0x347c00",
+     "0x347c10",
+     "0x31ce80",
+     "0x3ee3a0",
+     "0x6f4e70",
+     "0x6f4e90"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+﻿next sym 0x81cd30 ['DesktopCompanionMvp.RewardSceneController::Play']
+ins 749 ret count 1
+---- ret block ----
+0x18081cd00: mov r14, qword ptr [rsp + 0x70]
+0x18081cd05: mov r13, qword ptr [rsp + 0x78]
+0x18081cd0a: mov r12, qword ptr [rsp + 0xb8]
+0x18081cd12: add rsp, 0x80
+0x18081cd19: pop r15
+0x18081cd1b: pop rdi
+0x18081cd1c: pop rsi
+0x18081cd1d: pop rbp
+0x18081cd1e: pop rbx
+0x18081cd1f: ret 

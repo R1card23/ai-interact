@@ -1,0 +1,60 @@
+
+===== MouseGestureOperation T1761 =====
+ENUM: value__, CharacterScaleLargest, CharacterScaleNormal, CharacterScaleSmallest, CycleWindowMonitor, IdleEvents, IdleEventVoice, IdleEventDialogue, AutoOutfitChange, AdultIdleEvents, AutoRotation, CycleAutoRotationMode, CycleUiSize, InvertVerticalRotation, InvertHorizontalRotation, VerticalSync, AffectionMeter, ResetAffectionMeterPosition, CursorLookAt, ResetRotation, UnlockAllFeatures, ContentModeSafe, ContentModeSexy, ContentModeAdult, StartConversation, ToggleTimer, ToggleRecording, PhotoShotFullBody, PhotoShotUpperBody, PhotoShotBustUp, PhotoShotFace, PhotoShotCrotch, PhotoShotChest, PhotoShotButt, UiBack, UiClose, UiForward, ScreenshotInstant, RecordingInstant, PhotoInstant, LanguageJapanese, LanguageEnglish, LanguageTraditionalChinese, CycleLanguage, LanguageRussian, LanguageSpanishSpain, LanguageSpanishLatinAmerica, LanguagePortugueseBrazil, LanguageGerman, LanguageFrench, LanguageKorean, LanguagePolish, LanguageSimplifiedChinese, HVoiceClimax, HVoiceNormal, TodayEcchi, ResetDialoguePosition, ToggleBongo
+
+===== MouseGestureActionDispatcher T1764 =====
+  ResolvePlacementMode() -> DesktopCompanionMvp.CharacterPlacementModeController rva=0x940ee0
+  OnEnable() -> void rva=0x940110
+  OnDisable() -> void rva=0x93ffb0
+  ResolveReferences() -> void rva=0x940f00
+  Dispatch(DesktopCompanionMvp.MouseGestureAction action, DesktopCompanionMvp.FeaturePanel panel, int option) -> void rva=0x93efb0
+  HandleGesture(DesktopCompanionMvp.MouseGestureAction action, DesktopCompanionMvp.FeaturePanel panel, int option) -> void rva=0x93f140
+  ToggleContextMenu() -> void rva=0x944510
+  ToggleAdultTool(int option) -> void rva=0x943f20
+  ToggleBandage() -> void rva=0x944260
+  IsFeatureUnlocked(DesktopCompanionMvp.DesktopCompanionFeatureId feature) -> bool rva=0x93f690
+  SpeakUnavailable(string line) -> void rva=0x9436e0
+  NotNowLine() -> string rva=0x93fe90
+  ShowOperationResult(string line) -> void rva=0x943570
+  ShowToggleResult(string label, bool on) -> void rva=0x943590
+  IsPanelUsable(DesktopCompanionMvp.FeaturePanel panel) -> bool rva=0x93f770
+  ToggleMute() -> void rva=0x944ac0
+  RunOperation(int option) -> void rva=0x941580
+  SetCharacterScale(DesktopCompanionMvp.MouseGestureOperation operation) -> void rva=0x942f50
+  CycleWindowMonitor() -> void rva=0x93ed50
+  RunAffectionMeterOperation(DesktopCompanionMvp.MouseGestureOperation operation) -> void rva=0x9411b0
+  SetContentMode(DesktopCompanionMvp.ContentMode mode, string label) -> void rva=0x943270
+  StartConversation() -> void rva=0x9438f0
+  ToggleTimer() -> void rva=0x944f50
+  ToggleRecording() -> void rva=0x944de0
+  ToggleRecordingInstant() -> void rva=0x944c30
+  TakePhoto(DesktopCompanionMvp.PhotoShotSize shot) -> void rva=0x943dd0
+  RunSettingOperation(DesktopCompanionMvp.MouseGestureOperation operation) -> void rva=0x942480
+  SetLanguage(DesktopCompanionMvp.DesktopCompanionUIController owner, int index) -> void rva=0x943460
+  RunMiniAction(int option) -> void rva=0x9413b0
+  LoadFavorite(int option) -> void rva=0x93fd00
+  OpenFeaturePanel(DesktopCompanionMvp.FeaturePanel panel, int option) -> void rva=0x940270
+  ResolvePanelGuiPosition(DesktopCompanionMvp.FeaturePanel panel) -> UnityEngine.Vector2 rva=0x940e90
+  TryPerformAdultTool(DesktopCompanionMvp.FeaturePanel panel) -> bool rva=0x9450d0
+  TryTogglePlacedToolLikePalette(DesktopCompanionMvp.FeaturePanel panel) -> bool rva=0x9457c0
+  GetPlacedToolPaletteLabel(DesktopCompanionMvp.FeaturePanel panel) -> string rva=0x93f010
+  IsPlacedToolOn(DesktopCompanionMvp.FeaturePanel panel) -> bool rva=0x93f810
+  IsAdultToolPanel(DesktopCompanionMvp.FeaturePanel panel) -> bool rva=0x93f620
+  ToggleWhip() -> void rva=0x944fe0
+  ToggleLotion() -> void rva=0x9449c0
+  ToggleBukkake() -> void rva=0x9443e0
+  SayGestureHandToolLine(DesktopCompanionMvp.FeaturePanel panel) -> void rva=0x942e80
+  PlaceFixedVibe() -> void rva=0x9407e0
+  PlaceAnalVibe() -> void rva=0x940460
+  PlaceNippleRotor() -> void rva=0x9409a0
+  PlaceEnema() -> void rva=0x940620
+  StartMasturbationMachine() -> void rva=0x943ba0
+  StartPenis() -> void rva=0x943c50
+  StartFellatio() -> void rva=0x943a20
+  StartAnalPenis() -> void rva=0x943780
+  ApplyPanelOption(DesktopCompanionMvp.FeaturePanel panel, int option) -> void rva=0x93eca0
+  ResolveCharacterSideGuiPosition() -> UnityEngine.Vector2 rva=0x940b60
+  ToggleDance() -> void rva=0x9445a0
+  .ctor() -> void rva=0x945a00
+
+===== MouseGestureAction T1765 =====

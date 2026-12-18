@@ -1,0 +1,123 @@
+== dotnet build -c Release -v m ==
+MSBuild version 17.3.4+a400405ba for .NET
+  正在确定要还原的项目…
+  所有项目均是最新的，无法还原。
+  DesktopHeart.Reconstructed -> H:\F261216R3-rework\ai_emotion\reconstructed\bin\Release\net6.0\DesktopHeart.Reconstructed.dll
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:01.52
+
+BUILD_EXIT=0
+== dotnet run -c Release --no-build ==
+DesktopHeart.Reconstructed self-test (no Unity / no network)
+Engine: clean-room-csharp-1.0
+
+-- baseline / touch impulse --
+PASS  vector has 10 dimensions
+PASS  engine initialises 10 values
+PASS  baseline affection=0.3
+PASS  baseline energy=0.8
+PASS  baseline anger=0.0
+PASS  held/travel/clicks intensity formula
+PASS  Head click raises affection
+PASS  Head click affection impulse exact
+PASS  TouchRouter recorded Head event
+PASS  strong Head Stroke affection impulse
+PASS  Head + Stroke shyness impulse
+PASS  Head valence impulse
+PASS  touch event queued for LLM
+-- exponential decay toward baseline --
+PASS  shyness decay over 30s uses tau=60s
+PASS  decay dt capped at 30s
+PASS  affection tau=900s decay
+PASS  negative dt does not decay
+PASS  many decay ticks converge to baseline
+-- same-part repetition / router window --
+PASS  router returns 9 for the ninth same-part touch
+PASS  repeat window boundary is inclusive
+PASS  events older than window are pruned
+PASS  per-part counts are isolated
+PASS  ninth repeat adds fatigue 0.01
+PASS  engine/router repeat count stays in sync
+PASS  tenth repeat accumulates fatigue over=0.25
+-- rule tier expression switching --
+PASS  strong Head Stroke crosses shy threshold
+PASS  shy keyword resolves to Shy expression
+PASS  one rule action on first threshold crossing
+PASS  rule emits expression Shy for 3.5s
+PASS  rule cooldown suppresses re-trigger at t=1
+PASS  cooldown boundary t=4 is eligible again
+PASS  no expression database means no rule action
+PASS  Face Stroke also raises shyness
+PASS  below-threshold Face touch emits no rule action
+PASS  Crotch Stroke can trigger Shy
+PASS  Crotch Stroke triggers Aroused rule
+-- clamp / unknown part fallback / delta --
+PASS  apply_delta clamps positive overflow to +1
+PASS  apply_delta treats NaN as 0
+PASS  apply_delta ignores unknown dimensions
+PASS  unknown part uses default_part valence
+PASS  unknown part uses default_part pleasure
+PASS  negative held/travel/clicks clamp to zero
+PASS  arousal remains inside [-1,1]
+PASS  pleasure remains inside [-1,1]
+-- takeover / native suppression policy --
+PASS  AiMode && SuppressNative blocks native by default
+PASS  Harmony prefix would skip native by default
+PASS  AllowAiDialogue lets the AI's own dialogue pass
+PASS  WithAiDialogue opens the gate inside the callback
+PASS  WithAiDialogue restores BlockNative afterwards
+PASS  AiMode off leaves native behaviour untouched
+PASS  SuppressNative off leaves native voice/dialogue untouched
+PASS  both switches on block again
+PASS  nested callback runs with gate open
+PASS  previous AllowAiDialogue=true is restored, not forced false
+-- Chat Completions URL normalisation --
+PASS  normalize: https://api.openai.com/v1
+PASS  normalize: https://api.openai.com/v1/
+PASS  normalize: http://127.0.0.1:1234
+PASS  normalize: http://127.0.0.1:1234/
+PASS  normalize: https://example.com/chat/completions
+PASS  normalize: https://example.com/v1/chat/completions/
+PASS  normalize: https://example.com/api
+PASS  normalize: https://example.com/openai/v1/
+PASS  normalize: https://api.openai.com/v1/
+PASS  empty api_base throws ArgumentException
+-- Chat Completions request body / headers --
+PASS  body model copied
+PASS  body temperature copied
+PASS  custom max-token field used
+PASS  default max_tokens key not emitted when renamed
+PASS  json_mode adds response_format json_object
+PASS  extra_body merged
+PASS  extra_body string merged
+PASS  two messages serialized
+PASS  first role is system
+PASS  Unicode content preserved
+PASS  Content-Type header
+PASS  Accept header
+PASS  Bearer token trimmed
+PASS  extra header copied
+PASS  HTTP method is POST
+PASS  request URI normalized
+PASS  request has a body
+PASS  request body carries model
+PASS  request content type is application/json
+PASS  null max_tokens omitted
+PASS  json_mode=false omits response_format
+-- pending queue / reset --
+PASS  pending LLM event queue bounded to 12
+PASS  TakePendingLlmEvents drains queue
+PASS  snapshot contains 10 dimensions
+PASS  snapshot rounds to 3 decimals
+PASS  reset restores baseline
+PASS  reset clears pending LLM events
+PASS  reset preserves available expression catalog
+PASS  reset preserves recent-event repetition history
+
+SELFTEST PASS assertions=93 failed=0
+
+RUN_EXIT=0

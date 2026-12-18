@@ -1,0 +1,23 @@
+# binary=H:\F261216R3-verify\GameAssembly.dll sha256=dbd1511b8d0347fb07a4d0b7deec5af3935e59636c451a52fa46b96573a686d3 imagebase=0x180000000
+# linear disassembly, stop at first ret/int3; static only, not runtime-verified
+file	requested_rva	description	file_offset	first_va	last_va	instructions	extra_blocks	stop_reason
+CharacterTouchController_Emit.asm	0x607460	CharacterTouchController::Emit	0x605e60	0x180607460	0x180607651	118	0	ret
+CharacterTouchController_RegisterClick.asm	0x607ce0	CharacterTouchController::RegisterClick	0x6066e0	0x180607ce0	0x180607f86	144	4	ret
+CharacterTouchController_FlushPendingSingleClick.asm	0x607670	CharacterTouchController::FlushPendingSingleClick(bool)	0x606070	0x180607670	0x18060776b	55	0	ret
+CompanionVoiceLine_Say.asm	0x40f470	CompanionVoiceLine::Say	0x40de70	0x18040f470	0x18040f539	48	0	ret
+CompanionVoiceLine_SayShown.asm	0x40f130	CompanionVoiceLine::SayShown	0x40db30	0x18040f130	0x18040f45a	188	2	ret
+CompanionVoiceLine_SayOneOf.asm	0x40ef10	CompanionVoiceLine::SayOneOf	0x40d910	0x18040ef10	0x18040f126	130	0	ret
+Presentation_ShowDialogue_string.asm	0xb53db0	DesktopCompanionPresentationController::ShowDialogue(string)	0xb527b0	0x180b53db0	0x180b53e96	60	1	ret
+Presentation_ShowDialogue_string_audio_voice_float.asm	0xb53bc0	DesktopCompanionPresentationController::ShowDialogue(string, AudioClip, VoiceCategory, float)	0xb525c0	0x180b53bc0	0x180b53d9b	122	1	ret
+Presentation_ShowDialogueFor.asm	0xb53ac0	DesktopCompanionPresentationController::ShowDialogueFor(string, float)	0xb524c0	0x180b53ac0	0x180b53bb7	64	1	ret
+ConversationReactionSpeaker_Say_filter.asm	0x6de740	ConversationReactionSpeaker::Say(..., ConversationReactionFilter&, ...)	0x6dd140	0x1806de740	0x1806ded2f	349	1	ret
+ConversationReactionSpeaker_Say_emotion.asm	0x6de5b0	ConversationReactionSpeaker::Say(..., ReactionEmotion, ...)	0x6dcfb0	0x1806de5b0	0x1806de73b	94	0	ret
+CharacterReactionAudioController_RequestVoice.asm	0x5bdd60	CharacterReactionAudioController::RequestVoice(AudioClip, VoiceCategory, float)	0x5bc760	0x1805bdd60	0x1805bde42	44	0	ret
+CharacterReactionAudioController_RequestVoice_struct.asm	0x5bdbe0	CharacterReactionAudioController::RequestVoice(VoiceRequest&)	0x5bc5e0	0x1805bdbe0	0x1805bdcf8	73	3	ret
+CharacterExpressionController_ApplyTemporaryExpressionById.asm	0x5735a0	CharacterExpressionController::ApplyTemporaryExpressionById(string, float)	0x571fa0	0x1805735a0	0x18057361a	29	1	ret
+CharacterExpressionController_ApplyTemporaryExpressionById4.asm	0x573630	CharacterExpressionController::ApplyTemporaryExpressionById(string, float, float, float)	0x572030	0x180573630	0x1805736cb	37	1	ret
+CharacterExpressionController_SetPriorityExpression.asm	0x575f50	CharacterExpressionController::SetPriorityExpression(string, string)	0x574950	0x180575f50	0x180575f82	9	0	ret
+CharacterExpressionController_ClearPriorityExpression.asm	0x573ae0	CharacterExpressionController::ClearPriorityExpression(string)	0x5724e0	0x180573ae0	0x180573b4a	28	1	ret
+CharacterExpressionController_TriggerBlink.asm	0x576210	CharacterExpressionController::TriggerBlink()	0x574c10	0x180576210	0x18057622d	9	0	ret
+CharacterExpressionController_ResetExpression.asm	0x5754f0	CharacterExpressionController::ResetExpression()	0x573ef0	0x1805754f0	0x1805755a4	36	0	ret
+ReactionMonologueController_TrySpeak.asm	0x704db0	ReactionMonologueController::TrySpeak()	0x7037b0	0x180704db0	0x180704e3b	44	1	ret

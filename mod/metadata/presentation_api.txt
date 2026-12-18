@@ -1,0 +1,97 @@
+
+===== VoiceCategory (T857) =====
+FIELDS: value__, Self, IntimateAmbient, Notice, IntimateClimax, UserAction
+
+===== ConversationController (T1270) =====
+FIELDS: database, modeController, affectionLevels, expressionController, audioController, saveManager, tsvLoader, stateController, activityTracker, tsvConversations, current, replyText, state, inReplyPhase, choiceResolved, lastConversationId, promptCallback, promptChoiceIndex, promptUsesChoiceAffection, RecentStartWindowSeconds, recentStartTimes, recentStartCursor, lastClosedConversationId, lastClosedAt, currentStartedAt, <LastStartSource>k__BackingField, Changed, StateChanged, ChoiceNudgeSeconds, ChoiceNudgeLines, ClosedWithoutChoiceLines, AutoChooseSeconds, AutoChosenReplyHoldSeconds, phaseVoice, choicesWaitingForVoice, choiceNudged, choicesShownAt, autoChoiceDisabled, autoChose, replyCloseDeferred, autoChooseRoutine, autoCloseReplyRoutine, presentation, pendingPhaseVoice, phaseVoiceStarted
+  get_LastStartSource() -> string rva=0x6c9850
+  set_LastStartSource(string value) -> void rva=0x6d45b0
+  get_LastClosedConversationId() -> string rva=0x3b0e10
+  get_Database() -> DesktopCompanionMvp.ConversationDatabase rva=0x34f560
+  get_Current() -> DesktopCompanionMvp.ConversationDefinition rva=0x371bc0
+  get_ReplyText() -> string rva=0x3a3d70
+  get_IsActive() -> bool rva=0x6d42f0
+  get_State() -> DesktopCompanionMvp.DialogueState rva=0x545f30
+  get_CurrentText() -> string rva=0x6d4220
+  get_InReplyPhase() -> bool rva=0x640580
+  get_IsPrompt() -> bool rva=0x6d4430
+  add_Changed(System.Action value) -> void rva=0x6d40b0
+  remove_Changed(System.Action value) -> void rva=0x6d4440
+  add_StateChanged(System.Action<DesktopCompanionMvp.DialogueState> value) -> void rva=0x6d4160
+  remove_StateChanged(System.Action<DesktopCompanionMvp.DialogueState> value) -> void rva=0x6d44f0
+  StartPrompt(DesktopCompanionMvp.ConversationDefinition prompt, System.Action<int> onChoice, string source) -> bool rva=0x6d32d0
+  StartPrompt(DesktopCompanionMvp.ConversationDefinition prompt, System.Action<int> onChoice, string source, bool useChoiceAffection) -> bool rva=0x6d3390
+  StartPrompt(DesktopCompanionMvp.ConversationDefinition prompt, System.Action<int> onChoice, string source, bool useChoiceAffection, UnityEngine.AudioClip questionVoice) -> bool rva=0x6d3210
+  Configure(DesktopCompanionMvp.ConversationDatabase source, DesktopCompanionMvp.DesktopCompanionModeController modes, DesktopCompanionMvp.AffectionLevelController levels, DesktopCompanionMvp.CharacterExpressionController expressions, DesktopCompanionMvp.CharacterReactionAudioController audio, DesktopCompanionMvp.DesktopCompanionSaveManager persistence, DesktopCompanionMvp.DesktopCharacterStateController state) -> void rva=0x6d10d0
+  SetTsvLoader(DesktopCompanionMvp.ConversationTsvLoader loader) -> void rva=0x6d2930
+  Start() -> void rva=0x6d39d0
+  OnDisable() -> void rva=0x6d20b0
+  OnEnable() -> void rva=0x6d2180
+  OnModeChanged(DesktopCompanionMvp.DesktopCompanionFeatureMode previous, DesktopCompanionMvp.DesktopCompanionFeatureMode next) -> void rva=0x6d2280
+  StartConversation(string id, string source) -> bool rva=0x6d2b90
+  StartDefinition(DesktopCompanionMvp.ConversationDefinition item, UnityEngine.AudioClip questionVoice, bool recordViewed, string source) -> bool rva=0x6d2eb0
+  NoteStarted(DesktopCompanionMvp.ConversationDefinition item, string source) -> void rva=0x6d1d30
+  NoteClosed(DesktopCompanionMvp.ConversationDefinition item, bool prompt, int chosenIndex) -> void rva=0x6d1a50
+  FormatStartLine(string id, bool prompt, string source, string previousClosedId, float secondsSincePreviousClose, int startsInWindow) -> string rva=0x6d1580
+  FormatCloseLine(string id, bool prompt, int chosenIndex, float shownSeconds) -> string rva=0x6d12f0
+  CountRecentStarts(float[] startTimes, float now, float windowSeconds) -> int rva=0x6d1260
+  SetState(DesktopCompanionMvp.DialogueState next) -> void rva=0x6d28f0
+  NotifyTypingComplete() -> void rva=0x6d1fa0
+  CloseReplyAfterHold() -> void rva=0x6d0db0
+  RequestAdvance() -> void rva=0x6d2370
+  get_CurrentVoiceSeconds() -> float rva=0x6d4260
+  get_IsPhaseVoicePlaying() -> bool rva=0x6d4300
+  ResetVoicePhase() -> void rva=0x6d2670
+  RequestPhaseVoice(UnityEngine.AudioClip clip, DesktopCompanionMvp.VoiceCategory category) -> void rva=0x6d2430
+  HandlePhaseVoiceStarted() -> void rva=0x6d1900
+  CancelPendingPhaseVoice() -> void rva=0x6d08b0
+  NotePhaseVoice(UnityEngine.AudioClip clip) -> void rva=0x6d1bf0
+  StopPhaseVoice() -> void rva=0x6d3bc0
+  ShowChoicesNow() -> void rva=0x6d2940
+  DisableAutoChoiceForCurrent() -> void rva=0x6d12d0
+  PickAutoChoiceIndex(System.Collections.Generic.IReadOnlyList<DesktopCompanionMvp.ConversationChoiceDefinition> choices) -> int rva=0x6d22a0
+  AutoChooseAfterIdle() -> System.Collections.IEnumerator rva=0x6d07c0
+  AutoCloseReplyAfterHold(float seconds) -> System.Collections.IEnumerator rva=0x6d0830
+  StopAutoChoiceTimers() -> void rva=0x6d3b40
+  StartAutoCloseReply() -> void rva=0x6d2a50
+  Update() -> void rva=0x6d3c50
+  SayFarewellLine() -> void rva=0x6d26b0
+  StartRandom(bool automaticOnly, string source) -> bool rva=0x6d3450
+  Choose(int index) -> void rva=0x6d0d00
+  ChooseCore(int index, bool byUser) -> void rva=0x6d0970
+  CloseByUser() -> void rva=0x6d0d10
+  Close() -> void rva=0x6d0e00
+  AddViewed(string id) -> void rva=0x6d06e0
+  .ctor() -> void rva=0x6d3fa0
+  .cctor() -> void rva=0x6d3db0
+  <StartRandom>b__109_0(DesktopCompanionMvp.ConversationDefinition item) -> bool rva=0x6d3c20
+
+===== ConversationReactionPriority (T1277) =====
+FIELDS: value__, Monologue, Backchannel, TalkTo, Reply, Event
+
+===== DesktopCompanionPresentationController (T2252) =====
+FIELDS: voiceSource, voiceVolume, voiceOutputGain, notificationStrength, characterAudio, voiceTailSeconds, currentDialogue, dialogueHeldForVoice, characterAudioSearched, dialogueExpiresAt, dialogueDurationOverride, voiceGainFilter, DialogueChanged
+  get_CurrentDialogue() -> string rva=0x371ca0
+  get_IsDialogueVisible() -> bool rva=0xb54170
+  get_VoiceVolume() -> float rva=0x436a80
+  add_DialogueChanged(System.Action value) -> void rva=0xb540d0
+  remove_DialogueChanged(System.Action value) -> void rva=0xb541b0
+  Awake() -> void rva=0xb53580
+  OnValidate() -> void rva=0xb53950
+  Configure(UnityEngine.AudioSource source) -> void rva=0xb53620
+  ApplyUserSettings(DesktopCompanionMvp.DesktopCompanionUserSettingsData userSettings) -> void rva=0xb534a0
+  SetVoiceVolume(float volume) -> void rva=0xb53a80
+  SetNotificationStrength(DesktopCompanionMvp.NotificationStrength strength) -> void rva=0x57dcd0
+  ShowDialogue(string dialogue) -> void rva=0xb53db0
+  ShowDialogueFor(string dialogue, float seconds) -> void rva=0xb53ac0
+  ShowDialogue(string dialogue, UnityEngine.AudioClip voice, DesktopCompanionMvp.VoiceCategory category, float volumeMultiplier) -> DesktopCompanionMvp.VoiceResult rva=0xb53bc0
+  HideDialogue() -> void rva=0xb535c0
+  ClearDialogue() -> void rva=0xb535c0
+  SetDialogueDuration(float seconds) -> void rva=0x6495b0
+  Update() -> void rva=0xb53ea0
+  GetVoiceRemainingSeconds() -> float rva=0xb537c0
+  ResolveCharacterAudio() -> DesktopCompanionMvp.CharacterReactionAudioController rva=0xb539d0
+  GetRemainingSeconds(UnityEngine.AudioSource source) -> float rva=0xb53690
+  ApplyVolume() -> void rva=0xb534e0
+  GetDialogueDuration() -> float rva=0xb53650
+  .ctor() -> void rva=0xb540a0

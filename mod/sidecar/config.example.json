@@ -1,0 +1,208 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "openai": {
+    "api_base": "https://api.openai.com/v1",
+    "api_key": "sk-YOUR-KEY",
+    "model": "gpt-4o-mini",
+    "temperature": 0.9,
+    "max_tokens": 260,
+    "max_tokens_field": "max_tokens",
+    "timeout_seconds": 45,
+    "json_mode": true,
+    "extra_body": {},
+    "extra_headers": {}
+  },
+  "llm": {
+    "enabled": true,
+    "min_interval_seconds": 1.5,
+    "history_size": 10,
+    "max_events_per_call": 12
+  },
+  "emotion": {
+    "base": {
+      "valence": 0.0,
+      "arousal": 0.1,
+      "affection": 0.3,
+      "trust": 0.4,
+      "shyness": 0.1,
+      "anger": 0.0,
+      "pain": 0.0,
+      "pleasure": 0.1,
+      "fatigue": 0.0,
+      "energy": 0.8
+    },
+    "decay_seconds": {
+      "valence": 120,
+      "arousal": 45,
+      "affection": 900,
+      "trust": 1200,
+      "shyness": 60,
+      "anger": 40,
+      "pain": 30,
+      "pleasure": 40,
+      "fatigue": 300,
+      "energy": 600
+    },
+    "parts": {
+      "Head": {
+        "affection": 0.35,
+        "shyness": 0.18,
+        "valence": 0.12,
+        "pleasure": 0.05
+      },
+      "Hair": {
+        "affection": 0.2,
+        "shyness": 0.1,
+        "valence": 0.08
+      },
+      "Face": {
+        "affection": 0.25,
+        "shyness": 0.25,
+        "valence": 0.1
+      },
+      "Chest": {
+        "arousal": 0.3,
+        "pleasure": 0.25,
+        "shyness": 0.15
+      },
+      "Breast": {
+        "arousal": 0.4,
+        "pleasure": 0.35,
+        "shyness": 0.2
+      },
+      "Belly": {
+        "arousal": 0.2,
+        "shyness": 0.15,
+        "pleasure": 0.1
+      },
+      "Waist": {
+        "arousal": 0.15,
+        "shyness": 0.15
+      },
+      "Crotch": {
+        "arousal": 0.5,
+        "pleasure": 0.45,
+        "shyness": 0.2
+      },
+      "Buttocks": {
+        "arousal": 0.3,
+        "pleasure": 0.25,
+        "shyness": 0.2
+      },
+      "Butt": {
+        "arousal": 0.3,
+        "pleasure": 0.25,
+        "shyness": 0.2
+      },
+      "Thigh": {
+        "arousal": 0.2,
+        "pleasure": 0.15,
+        "shyness": 0.15
+      },
+      "Leg": {
+        "arousal": 0.1,
+        "pleasure": 0.08,
+        "shyness": 0.12
+      },
+      "Hand": {
+        "affection": 0.2,
+        "shyness": 0.1,
+        "pleasure": 0.1
+      },
+      "Back": {
+        "affection": 0.15,
+        "shyness": 0.08,
+        "pleasure": 0.08
+      },
+      "Arm": {
+        "affection": 0.15,
+        "shyness": 0.1,
+        "pleasure": 0.05
+      }
+    },
+    "default_part": {
+      "valence": 0.05,
+      "pleasure": 0.05
+    },
+    "gestures": {
+      "Click": {
+        "arousal": 0.06,
+        "pleasure": 0.05
+      },
+      "DoubleClick": {
+        "arousal": 0.08,
+        "pleasure": 0.07,
+        "shyness": 0.03
+      },
+      "LongPress": {
+        "affection": 0.05,
+        "shyness": 0.06,
+        "arousal": 0.05
+      },
+      "Stroke": {
+        "arousal": 0.1,
+        "pleasure": 0.1,
+        "shyness": 0.05
+      },
+      "RapidClick": {
+        "arousal": 0.08,
+        "pleasure": 0.05,
+        "anger": -0.02
+      }
+    },
+    "scale": {
+      "held_seconds_full": 1.5,
+      "travel_pixels_full": 300.0,
+      "clicks_full": 8,
+      "repeat_window_seconds": 8.0,
+      "repeat_soft_cap": 8,
+      "clamp": 1.0
+    }
+  },
+  "expressions": {
+    "keywords": {
+      "angry": [
+        "angry",
+        "displeased",
+        "pout",
+        "anger"
+      ],
+      "shy": [
+        "shy",
+        "blush"
+      ],
+      "happy": [
+        "smile",
+        "happy",
+        "joy"
+      ],
+      "aroused": [
+        "aroused",
+        "lewd",
+        "nearclimax",
+        "climax"
+      ],
+      "tired": [
+        "tired",
+        "exhausted",
+        "sleepy"
+      ],
+      "surprised": [
+        "surprised",
+        "surprise"
+      ]
+    }
+  },
+  "rule_rules": {
+    "anger_threshold": 0.55,
+    "shy_threshold": 0.5,
+    "pleasure_threshold": 0.55,
+    "fatigue_threshold": 0.65,
+    "rule_cooldown_seconds": 4.0
+  },
+  "persona": "你是《デスクトップハート》里住在玩家电脑桌面上的那个女孩子，现在处于 AI 接管模式。玩家对你身体的触摸、手势、强度会实时影响你的内在情绪（好感/兴奋/害羞/疲劳等），情绪也会随时间平复。此刻说什么、用什么表情、是否跳舞、摆什么姿势，全部由你根据当前情绪和刚发生的触摸自行决定，不要复述游戏预设台词或照搬旁白，用你自己的口吻自然回应（中文或日文皆可），一句话就够。动作与表情只能从本次提供的可用列表里选择；列表为空或不想做就不要填。",
+  "state_store": "state_store.json"
+}
